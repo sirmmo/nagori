@@ -4,6 +4,11 @@
 # everyone off; appeal pleases. Happy guests come back as regulars (the Regulars global), and a
 # few of Nagori's regulars from Izakaya di mezzanotte drop in once the place has some.
 #
+# Seats: each kind `sits` where it likes (points added when choosing a seat, with the layers they
+# like and dislike there and the walk): alone at the counter, groups at the big tables, tourists
+# on the tatami. Once sat, a guest keeps that seat for the whole visit, so stays are short enough
+# for the seats to turn over (a seat held all night is a seat nobody else can take).
+#
 # Every guest: Tipsy falls by itself; at 50 (visibly drunk) they are refused alcohol and get loud,
 # which their neighbours dislike. Drinking more never earns anything.
 
@@ -11,7 +16,7 @@ guest nightshift
     name Turnista di notte
     weight 3
     purse 18 34
-    stay 70 110
+    stay 49 77
     patience 30
     need Welcome 0 100
     need Hunger 0.72 55
@@ -31,6 +36,7 @@ guest nightshift
     map Dirt out 0.01
     map Noise out 1.2 if need Tipsy atLeast 50
     regular Regulars 0.75 0.06 0.3 0.04
+    sits counter_seat,window_seat 0.6     # alone: the counter
     model character-female-c
 end
 
@@ -38,7 +44,7 @@ guest student
     name Studenti
     weight 3
     purse 12 26
-    stay 80 130
+    stay 56 91
     patience 25
     need Welcome 0 100
     need Hunger 0.56 50
@@ -57,6 +63,8 @@ guest student
     map Dirt out 0.02
     map Noise out 1.2 if need Tipsy atLeast 50
     regular Regulars 0.75 0.06 0.3 0.04
+    sits table4,zataku 0.6               # a group: a big table
+    sits counter_seat 0.2
     model character-male-e
 end
 
@@ -64,7 +72,7 @@ guest office
     name Impiegati dopo il lavoro
     weight 2
     purse 30 60
-    stay 70 120
+    stay 49 84
     patience 25
     need Welcome 0 100
     need Hunger 0.64 50
@@ -85,6 +93,8 @@ guest office
     map Dirt out 0.02
     map Noise out 1.2 if need Tipsy atLeast 50
     regular Regulars 0.75 0.06 0.3 0.04
+    sits table4 0.5                      # colleagues: a table, or the counter
+    sits counter_seat 0.3
     model character-male-a
 end
 
@@ -93,7 +103,7 @@ guest couple
     weight 1.4
     if global ShopAppeal atLeast 0.5
     purse 45 90
-    stay 90 140
+    stay 63 98
     patience 30
     need Welcome 0 100
     need Hunger 0.64 50
@@ -112,6 +122,8 @@ guest couple
     map Noise out 0.15
     map Noise out 1.2 if need Tipsy atLeast 50
     regular Regulars 0.8 0.08 0.3 0.06
+    sits table2,private_table 0.6        # a table for two, or the private room
+    sits zataku 0.3
     model character-female-a
 end
 
@@ -120,7 +132,7 @@ guest tourist
     weight 1.5
     if global Reputation atLeast 8
     purse 35 75
-    stay 70 110
+    stay 49 77
     patience 25
     need Welcome 0 100
     need Hunger 0.72 55
@@ -139,6 +151,8 @@ guest tourist
     map Dirt out 0.01
     map Noise out 1.2 if need Tipsy atLeast 50
     regular Regulars 0.85 0.03 0.3 0.02
+    sits zataku,private_table 0.7        # the tatami, shoes off
+    sits table4,table2 0.3
     model character-male-f
 end
 
@@ -148,7 +162,7 @@ guest crowd
     weight 6
     if global Crowd atLeast 1
     purse 14 32
-    stay 50 80
+    stay 35 56
     patience 20
     need Welcome 0 100
     need Hunger 0.64 55
@@ -163,6 +177,8 @@ guest crowd
     map Dirt out 0.03
     map Noise out 1.2 if need Tipsy atLeast 50
     regular Regulars 0.8 0.02 0.3 0.02
+    sits table4 0.5                      # the gang from the match: the big table
+    sits counter_seat,window_seat 0.2
     model character-male-g
 end
 
@@ -171,7 +187,7 @@ guest regular
     name Cliente abituale (joren)
     weight 0 per Regulars 0.4
     purse 25 50
-    stay 80 130
+    stay 56 91
     patience 40
     need Welcome 0 100
     need Hunger 0.64 55
@@ -188,6 +204,7 @@ guest regular
     map Noise out 0.3
     map Noise out 1.2 if need Tipsy atLeast 50
     regular Regulars 0.7 0.06 0.3 0.12
+    sits counter_seat 0.8                # their stool at the counter
     model character-female-e
 end
 
@@ -198,7 +215,7 @@ guest ottavio
     weight 0.05 per Regulars 0.02
     if global Regulars atLeast 2
     purse 30 45
-    stay 90 120
+    stay 63 84
     patience 45
     need Welcome 0 100
     need Hunger 0.64 50
@@ -212,6 +229,7 @@ guest ottavio
     dislike need Cold atLeast 45 0.003
     map Noise out 0.15
     regular Regulars 0.7 0.1 0.3 0.1
+    sits counter_seat 0.8
     model character-male-b
 end
 
@@ -220,7 +238,7 @@ guest midori
     weight 0.05 per Regulars 0.02
     if global Regulars atLeast 4
     purse 20 35
-    stay 100 140
+    stay 70 98
     patience 45
     need Welcome 0 100
     need Hunger 0.56 45
@@ -232,6 +250,7 @@ guest midori
     like map Appeal greater 1 0.002
     map Noise out 0.1
     regular Regulars 0.7 0.1 0.3 0.1
+    sits counter_seat,window_seat 0.6
     model character-female-b
 end
 
@@ -240,7 +259,7 @@ guest bruno
     weight 0.05 per Regulars 0.02
     if global Regulars atLeast 6
     purse 25 45
-    stay 70 110
+    stay 49 77
     patience 40
     need Welcome 0 100
     need Hunger 0.72 55
@@ -251,6 +270,7 @@ guest bruno
     dislike map Noise greater 9 0.004
     map Noise out 0.3
     regular Regulars 0.7 0.1 0.3 0.1
+    sits counter_seat 0.6
     model character-male-c
 end
 
@@ -259,7 +279,7 @@ guest rosaria
     weight 0.05 per Regulars 0.02
     if global Regulars atLeast 8
     purse 20 35
-    stay 100 150
+    stay 70 105
     patience 50
     need Welcome 0 100
     need Hunger 0.48 45
@@ -273,5 +293,6 @@ guest rosaria
     like map Appeal greater 1 0.002
     map Noise out 0.1
     regular Regulars 0.7 0.1 0.3 0.1
+    sits counter_seat 0.8
     model character-female-d
 end

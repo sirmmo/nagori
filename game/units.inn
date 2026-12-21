@@ -1,7 +1,9 @@
 # Nagori's furniture, stations and decor. Model hints are models/izakaya/<name>.glb, as
 # `name:x:z:degrees:scale:y` (x, z and y in cells from the cell's centre; the wall behind is -z).
 # Stations, shelves, fridges and the shoe cabinet `block`: guests walk round them, so leave an
-# aisle (the ASL checks that every seat can reach the door).
+# aisle (the ASL checks that every seat can reach the door). The seats `hold`: a guest sits down
+# for the otoshi and keeps that seat all night; the food and drink come to them there. Who likes
+# which seat is in guests.inn (`sits`); the look's `seats-` lines put them on the chairs.
 
 # ---------- seats ----------
 
@@ -10,6 +12,7 @@ unit counter_seat
     in counter
     cost 450
     seats 2
+    hold                                 # a guest keeps their seat here all night
     model counter:0:0.3 stool:-0.22:-0.34:0 stool:0.22:-0.34:0 teacup:-0.2:0.22:0:1:0.54
     text Two stools at the counter, facing the kitchen. Close to the stations the food comes hot;
     text by the oden pot it is warm on a cold night.
@@ -20,6 +23,7 @@ unit window_seat
     in counter tables
     cost 520
     seats 2
+    hold                                 # a guest keeps their seat here all night
     model counter:0:-0.3:180 stool:-0.22:0.34:180 stool:0.22:0.34:180 teacup:0.2:-0.22:0:1:0.54
     text Two stools at a counter along the front: passers-by under the portico see the shop full.
 end
@@ -29,6 +33,7 @@ unit table2
     in tables upstairs
     cost 380
     seats 2
+    hold                                 # a guest keeps their seat here all night
     model table chair:0:-0.32:0 chair:0:0.32:180 teacup:0.12:0:0:1:0.39 maki:-0.1:0.05:0:1:0.39
     text A table for two: couples like it quiet.
 end
@@ -38,6 +43,7 @@ unit table4
     in tables upstairs
     cost 650
     seats 4
+    hold                                 # a guest keeps their seat here all night
     model tablebig chair:-0.2:-0.38:0 chair:0.2:-0.38:0 chair:-0.2:0.38:180 chair:0.2:0.38:180 bowl:0:0:0:1:0.39
     text Four seats for a group: they order a lot and make noise. Tables side by side are cramped.
 end
@@ -47,6 +53,7 @@ unit zataku
     in zashiki private
     cost 900
     seats 4
+    hold                                 # a guest keeps their seat here all night
     model chabudai zaisu:-0.33:0:90 zaisu:0.33:0:270 zaisu:0:-0.33:0 zaisu:0:0.33:180 teacup:0.05:0:0:1:0.24
     text A low table on the tatami, four floor chairs: shoes off at the getabako. Quiet, and dear.
 end
@@ -56,6 +63,7 @@ unit private_table
     in private
     cost 1200
     seats 4
+    hold                                 # a guest keeps their seat here all night
     model chabudai zaisu:-0.33:0:90 zaisu:0.33:0:270 zaisu:0:-0.33:0 zaisu:0:0.33:180 andon:0.38:-0.38
     text A private table upstairs: the dearest seats in the house.
 end

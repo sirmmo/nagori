@@ -22,4 +22,15 @@ look nagori
     wallname Parete
     doorname Porta scorrevole
     achievements achievements.json triggers.json
+    # Where guests sit when served (x:z:degrees:y, in cells, as the chairs in units.inn): one
+    # anchor per seat, facing the counter or the table. Measured from models/izakaya: stool seats
+    # 1.43 high, chairs 0.95, zaisu 0.2, the bench 0.75, the toilet 0.7 (a cell is 4).
+    seats-counter_seat -0.22:-0.34:0:0.357 0.22:-0.34:0:0.357
+    seats-window_seat -0.22:0.34:180:0.357 0.22:0.34:180:0.357
+    seats-table2 0:-0.32:0:0.237 0:0.32:180:0.237
+    seats-table4 -0.2:-0.38:0:0.237 0.2:-0.38:0:0.237 -0.2:0.38:180:0.237 0.2:0.38:180:0.237
+    seats-zataku -0.33:0:90:0.05 0.33:0:270:0.05 0:-0.33:0:0.05 0:0.33:180:0.05
+    seats-private_table -0.33:0:90:0.05 0.33:0:270:0.05 0:-0.33:0:0.05 0:0.33:180:0.05
+    seats-ashtray -0.11:-0.25:0:0.19 0:-0.25:0:0.19 0.11:-0.25:0:0.19
+    seats-toilet -0.15:-0.17:0:0.175
 end

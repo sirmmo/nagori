@@ -32,6 +32,7 @@ inn izakaya
     upkeep 110 4                 # every morning: rent and bills, 110 and 4 a cell
     move 5                       # moving a piece of furniture
     refund 0.6                   # selling a piece back
+    seating 0.05 100             # choosing a seat: -0.05 a step away, +100 per mood a tick there (guests.inn `sits` adds taste)
 end
 
 # ---------- phases: the afternoon and the night ----------
