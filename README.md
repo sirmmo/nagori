@@ -51,6 +51,35 @@ hook: `git config core.hooksPath tools/hooks`) refuses them. The page loads the 
 `<meta name="nagori-pak-base">` (`dist/` here; `https://packs.fantasymaps.org/nagori/` when
 published). Without it the game draws stand-ins.
 
+## Wavedash
+
+Nagori is on [Wavedash](https://wavedash.com) as project `j97escdgqngs2a0vkn02ekdcx58mh7kw`
+(Developer Portal: https://wavedash.com/dev-portal/sirmmo/nagori; the id is in `wavedash.toml`).
+
+```sh
+sh tools/wavedash.sh                       # build _wavedash/, check it, push it as a new build
+WAVEDASH_DRY_RUN=1 sh tools/wavedash.sh    # build and check only
+~/.wavedash/bin/wavedash publish <build id> --title "Nagori 0.x" --summary "…" --added "…"
+```
+
+`tools/wavedash.sh` assembles the build as for the site (`tools/assemble.sh`), then makes it a
+Wavedash build: the bought art goes inside, packed (`dist/nagori-art.pak` and `pak.json`, built
+first with `node tools/build-pak.mjs` if missing; the page's `nagori-pak-base` points at the
+build's own `dist/`), and `js/wavedash.js` is added to the page, which calls `Wavedash.init()` once
+the game is shown. It checks that every path the pages name is in the build, that no test, tool,
+store file or raw pack file is, and the size (at most 900 files and 500 MB; about 120 files and
+12 MB), then runs `wavedash build push` with the CLI's login (or `WAVEDASH_TOKEN`). Run it from a
+clean checkout (`git clone . /tmp/nagori && sh /tmp/nagori/tools/wavedash.sh`), so that work in
+progress does not go up.
+
+The achievements and stats on Wavedash are those of `game/achievements.json`, with the same
+identifiers (openachievements reports them by id): after changing the manifest, create the new ones
+with `wavedash stat create` / `wavedash achievement create --image game/achievements/<icon>.png`
+(`--triggered-by-stat-id` for those with a stat and threshold), or `openachievements wavedash
+game/achievements.json` for the portal's Import JSON and `openachievements wavedash-icons` for the
+icons. The store page (cover, preview, description) is filled in by hand in the portal, from
+`/srv/games/wavedash-store/nagori/`.
+
 ## Tests
 
 ```sh
