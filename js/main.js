@@ -163,12 +163,32 @@ function save() {
 
 // ---------- commands ----------
 
+/** The engine's messages, in the page's language (the engine writes English). */
+function localize(err) {
+  const en = getLang() === 'en';
+  const m = /^not enough (\w+): ([\d.]+) needed/.exec(err);
+  if (m) return en ? `Not enough money: €${m[2]} needed.` : `Non bastano i soldi: servono €${m[2]}.`;
+  const b = /^an? (.+) belongs in: (.+)$/.exec(err);
+  if (b) return en ? `That goes in: ${b[2]}.` : `Va messo in: ${b[2]}.`;
+  const table = {
+    'something already stands there': ['C\'è già qualcosa lì.', 'Something already stands there.'],
+    'dig there first': ['Prima aggiungi quella casella al locale.', 'Add that square to the shop first.'],
+    'dig next to the inn': ['Si amplia solo accanto al locale.', 'You can only add squares next to the shop.'],
+    'that is already dug': ['Quella casella è già del locale.', 'That square is already part of the shop.'],
+    'that is outside the inn': ['Fuori dal locale.', 'Outside the shop.'],
+    'nothing stands there': ['Lì non c\'è niente.', 'Nothing stands there.'],
+  };
+  if (table[err]) return table[err][en ? 1 : 0];
+  if (/while (building|the doors are shut)/.test(err)) return en ? 'Only while the doors are shut.' : 'Solo a porte chiuse.';
+  return err;
+}
+
 function send(command, quiet = false) {
   const before = S;
   const money = game.money;
   const r = game.apply(command);
   if (r.error) {
-    if (!quiet) toast(plain(r.error));
+    if (!quiet) toast(localize(plain(r.error)));
     return false;
   }
   S = game.view;
@@ -470,7 +490,7 @@ function renderPreview() {
       html += `<div style="margin-top:6px"><b>${t('combosHere')}</b>${list || `<div class="small">${seat ? t('noCombos') : t('noCombosDecor')}</div>`}</div>`;
     }
   } else if (cmd && after?.error) {
-    html = `<h4>${t('previewThere')}</h4><p class="small down">${esc(plain(after.error))}</p>${rows(b)}`;
+    html = `<h4>${t('previewThere')}</h4><p class="small down">${esc(localize(plain(after.error)))}</p>${rows(b)}`;
   } else if (cmd && cmd.do === 'dig') {
     const room = catalog.rooms.find((r) => r.id === cmd.room);
     html = `<h4>${rich(N('room', cmd.room))}</h4><p class="small">${rich(textOf('room', cmd.room))}</p><div class="kv"><span>${t('cost')}</span><b>${euro(room.cost)}</b><span></span><span>${t('rentBills')}</span><b>+${euro(catalog.inn.upkeep[1])}</b><span class="small">/${t('day').toLowerCase()}</span></div>`;

@@ -49,7 +49,7 @@ export async function startAchievements(look, catalog) {
   // Icons are named from the manifest's folder; the library resolves them from the page's.
   for (const a of manifest.achievements || []) if (a.icon) a.icon = new URL(a.icon, new URL(base, document.baseURI)).href;
   const coarse = window.matchMedia && matchMedia('(pointer: coarse)').matches;
-  const oa = window.OpenAchievements.start({ manifest, wasm: WASM, toastPosition: coarse ? 'top' : 'bottom-left' });
+  const oa = window.OpenAchievements.start({ manifest, wasm: WASM, toastPosition: 'top' });
   return new Achievements(oa, manifest, triggers, catalog);
 }
 

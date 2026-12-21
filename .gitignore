@@ -8,5 +8,6 @@ node_modules/
 _site/
 _wavedash/
 shots/
+shots2/
 sim/target/
 test-results/
