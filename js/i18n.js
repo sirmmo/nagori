@@ -157,6 +157,7 @@ const UI = {
   placements: ['Dove ha funzionato e dove no', 'What worked where, and what did not'],
   placementsNone: ['Nessun posto ha scontentato nessuno stanotte.', 'No seat upset anyone tonight.'],
   seatLine: ['{0} ({1}): {2} scontenti per {3}; circa {4} € persi', '{0} ({1}): {2} unhappy because of {3}; about €{4} lost'],
+  seatLine0: ['{0} ({1}): {2} scontenti per {3}', '{0} ({1}): {2} unhappy because of {3}'],
   seatBest: ['Il posto che ha reso di più: {0} ({1}), {2} €', 'The best seat: {0} ({1}), €{2}'],
   causes: { Noise: ['il rumore', 'the noise'], Heat: ['il caldo', 'the heat'], Smoke: ['il fumo', 'the smoke'], Dirt: ['lo sporco', 'the dirt'], Cold: ['il freddo', 'the cold'], Tipsy: ['un vicino ubriaco', 'a drunk neighbour'], wait: ['l\'attesa', 'the wait'] },
   whyLeft: { 'time to go': ['ora di andare', 'time to go'], 'closing time': ['chiusura', 'closing time'], 'shown the door': ['accompagnato alla porta', 'shown the door'] },

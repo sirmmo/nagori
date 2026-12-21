@@ -14,7 +14,7 @@
     "OTTAVIO": { "on": "leave", "where": { "kind": "ottavio", "mood": ">= 0.5" } },
     "TATAMI": { "when": { "units.zataku": ">= 1", "combos.shoesoff": ">= 1" } },
     "STREET": { "when": { "units.noren": ">= 1", "units.lantern": ">= 1" } },
-    "TEA": { "night": {}, "tonight": { "served.hojicha": ">= 5" } },
+    "TEA": { "night": {}, "tonight": { "served.hojicha": ">= 10" } },
     "QUIET": { "when": { "combos.quiet": ">= 1" } },
     "UPSTAIRS": { "when": { "cells.upstairs": ">= 1" } }
   }

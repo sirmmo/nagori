@@ -869,7 +869,7 @@ function placementLines(r) {
     const cause = Object.entries(s.causes).sort((a, b) => b[1] - a[1])[0]?.[0];
     const because = [cause ? t(`causes.${cause}`) : null, ...near.map((n) => n.toLowerCase())].filter(Boolean).join(', ') || '—';
     const lost = Math.max(0, Math.round(avg * s.n - s.spent));
-    return `<li>${esc(t('seatLine', where, near.length ? near.join(', ') : roomHere(x, y, z), s.n, because, lost))}</li>`;
+    return `<li>${esc(t(lost > 0 ? 'seatLine' : 'seatLine0', where, near.length ? near.join(', ') : roomHere(x, y, z), s.n, because, lost))}</li>`;
   });
   const best = Object.entries(r.seats).sort((a, b) => b[1] - a[1])[0];
   let bestLine = '';
