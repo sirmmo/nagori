@@ -100,10 +100,10 @@ async function boot() {
   view.sync(S);
   hideGems();
   view.focus(S.cells);
-  view.cam.dist *= matchMedia('(max-width: 760px)').matches ? 1.5 : 0.95;
   render();
   $('loading').hidden = true;
   $('hud').hidden = false;
+  frame();
   window.__nagori = { send, state: () => S, game: () => game, view, setSpeed, setTab, setTool, forecast: (c) => forecast(c), guide: () => guideStep, options: () => options, report: () => report, skipGuide };
   if (!commands && options.guide) startGuide();
   else guideStep = null;
@@ -148,7 +148,7 @@ async function restart(opts = options, seed = newSeed()) {
   $('log').innerHTML = '';
   S = game.view;
   view.sync(S);
-  view.focus(S.cells);
+  frame();
   setTool(null);
   save();
   if (options.guide) startGuide(); else guideStep = null;
@@ -388,10 +388,29 @@ function clock() {
   return `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
 }
 
+/** Frames the shop in the part of the screen the panels leave free. */
+function frame() {
+  view.focus(S.cells.filter((c) => c.z === view.level));
+  const phone = matchMedia('(max-width: 760px)').matches;
+  view.cam.dist *= phone ? 1.75 : 0.95;
+  view.updateCamera();
+  // Move the shop's middle to the middle of the free area (between the guide and the panel).
+  const top = document.getElementById('guide').getBoundingClientRect().bottom;
+  const bottom = phone ? document.getElementById('layers').getBoundingClientRect().top : innerHeight;
+  const left = phone ? 0 : document.getElementById('panel').getBoundingClientRect().right;
+  const right = phone ? innerWidth : innerWidth - 310;
+  const r = $('scene').getBoundingClientRect();
+  const dx = (left + right) / 2 - (r.left + r.width / 2);
+  const dy = (top + bottom) / 2 - (r.top + r.height / 2);
+  view.pan(dx, dy);
+}
+
 /** OpenInn's view floats a gem over furniture whose combo holds; Nagori shows combos in the
  * tooltip and the preview instead (the gems read as stray squares from this angle). */
 function hideGems() {
   for (const u of view.units.values()) { u.mark.visible = false; u.combos = []; }
+  // Guests a little larger than OpenInn draws them, to stand out above the counter.
+  for (const g of view.guests.values()) if (!g.big) { g.body.scale.multiplyScalar(1.45); g.big = true; }
 }
 
 // ---------- the forecast (placement preview) ----------
@@ -525,10 +544,13 @@ function setupHud() {
   $('bGlossary').onclick = () => showGlossary();
   $('bMenu').onclick = () => { $('menu').hidden = !$('menu').hidden; renderMenu(); };
   $('guideSkip').onclick = () => skipGuide();
+  // On a phone the goal line is cut to one line: a tap on the guide shows it whole.
+  $('guide').addEventListener('click', (e) => { if (!e.target.closest('button, .jp')) $('guide').classList.toggle('open'); });
   document.addEventListener('click', (e) => {
     if (!$('menu').hidden && !e.target.closest('#menu') && !e.target.closest('#bMenu')) $('menu').hidden = true;
     const j = e.target.closest('.jp');
-    if (j && !e.target.closest('#modal')) showGlossary(j.dataset.term);
+    // A glossed word opens the glossary, except inside a button (the button wins).
+    if (j && !e.target.closest('#modal, button, label, .tool')) showGlossary(j.dataset.term);
   });
   $('loadFile').onchange = async (e) => {
     const f = e.target.files[0];
@@ -673,12 +695,12 @@ function panelMenu(body) {
     const st = DISH_STATION[s.id];
     const needs = DISH_NEEDS[s.id] || [];
     const stock = needs.map((i) => `${plain(N('ingredient', i))} ${num(stockOf(S, i), 0)}`).join(', ');
-    const missing = st && !units.has(st) ? `<span class="warn">${t('missingStation', plain(N('unit', st)))}</span>` : '';
+    const missing = st && !units.has(st) ? `<span class="warn">${t('needsStation', rich(N('unit', st)))}</span>` : '';
     const out = needs.some((i) => stockOf(S, i) < 1) ? '<span class="warn">⚠</span> ' : '';
     const alcohol = s.limited ? '' : (s.need === 'Thirst' ? ` · <span class="ok">${t('alcoholFree')}</span>` : '');
     const seasonal = s.seasonal ? ` · ${t('seasonal')}` : '';
     const cls = m.price > m.base + 1e-9 ? 'dear' : m.price < m.base - 1e-9 ? 'cheap' : '';
-    return `<div class="item ${m.on ? '' : 'off'}">
+    return `<div class="item ${m.on || (st && !units.has(st)) ? '' : 'off'}">
       <span data-icon="${s.id}"></span>
       <div><div class="name">${rich(N('service', s.id))}</div>
         <div class="sub">${st ? `${t('station')}: ${rich(N('unit', st))}` : t('pouredAtSeat')}${alcohol}${seasonal}${missing ? ` · ${missing}` : ''}</div>
@@ -1235,7 +1257,9 @@ function showTip(e) {
     }).join('');
     tip.innerHTML = `<b>${rich(N('unit', u.unit))}</b>${combos}`;
   } else {
-    const vals = layer ? ` · ${t(`layers.${layer}`)} ${num(c.maps[S.layers.indexOf(layer)] || 0, 1)}` : '';
+    const cells = S.build ? baseForecast().cells : S.cells;
+    const cc = cells.find((x) => x.x === c.x && x.y === c.y && x.z === c.z) || c;
+    const vals = layer ? ` · ${t(`layers.${layer}`)} ${num(cc.maps[S.layers.indexOf(layer)] || 0, 1)}` : '';
     tip.innerHTML = `<b>${rich(N('room', c.room))}</b>${vals}`;
   }
   tip.style.left = `${e.clientX + 14}px`;

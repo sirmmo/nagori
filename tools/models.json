@@ -1,64 +1,65 @@
 {
- "_about": "What tools/models.py builds into models/izakaya/. k: world units per source unit (2.6 for packs in metres; 4 for Kenney's Furniture Kit; 1 for walls and floors, which the look block scales by 4). sx/sz: stretch to this width/depth. fit: the larger of width and depth becomes this. rot: degrees about y.",
+ "_about": "What tools/models.py builds into models/izakaya/. k: world units per source unit (2.0 for packs in metres (Kenney's Mini Characters, the guests, are about 1.4 m at that scale); 4 for Kenney's Furniture Kit; 1 for walls and floors, which the look block scales by 4). sx/sz: stretch to this width/depth. fit: the larger of width and depth becomes this. rot: degrees about y.",
  "models": {
   "counter": {
    "src": "vinish-3d/bar-and-pub/pub-bar-counter.glb",
-   "k": 2.6,
+   "k": 2.03,
    "sx": 4.0,
-   "credit": "vinish.dev, CC BY 4.0"
+   "credit": "vinish.dev, CC BY 4.0",
+   "sz": 1.5
   },
   "stool": {
    "src": "vinish-3d/bar-stools-and-counters/wooden-bar-stool-with-back.glb",
-   "k": 2.4,
+   "k": 1.87,
    "credit": "vinish.dev, CC BY 4.0"
   },
   "table": {
    "src": "kenney_furniture-kit/Models/GLTF format/table.glb",
-   "k": 6,
-   "sx": 2.6,
-   "sz": 1.9,
+   "k": 4.68,
+   "sx": 2.21,
+   "sz": 1.61,
    "credit": "Kenney Furniture Kit, CC0"
   },
   "tablebig": {
    "src": "kenney_furniture-kit/Models/GLTF format/table.glb",
-   "k": 6,
-   "sx": 3.4,
-   "sz": 2.4,
+   "k": 4.68,
+   "sx": 2.89,
+   "sz": 2.04,
    "credit": "Kenney Furniture Kit, CC0"
   },
   "chair": {
    "src": "kenney_furniture-kit/Models/GLTF format/chair.glb",
-   "k": 5,
+   "k": 3.9,
    "credit": "Kenney Furniture Kit, CC0"
   },
   "chabudai": {
    "src": "vinish-3d/japanese-furniture/round-chabudai-table.glb",
-   "k": 2.8,
+   "k": 2.18,
    "credit": "vinish.dev, CC BY 4.0"
   },
   "zaisu": {
    "src": "vinish-3d/japanese-furniture/zaisu-floor-chair.glb",
-   "k": 2.6,
+   "k": 2.03,
    "credit": "vinish.dev, CC BY 4.0"
   },
   "grill": {
    "src": "vinish-3d/restaurant-kitchen/char-broiler.glb",
-   "k": 2.6,
+   "k": 2.03,
    "credit": "vinish.dev, CC BY 4.0"
   },
   "fryer": {
    "src": "vinish-3d/restaurant-kitchen/twin-basket-fryer.glb",
-   "k": 2.6,
+   "k": 2.03,
    "credit": "vinish.dev, CC BY 4.0"
   },
   "odenpot": {
    "src": "vinish-3d/restaurant-kitchen/stock-pot-range.glb",
-   "k": 2.6,
+   "k": 2.03,
    "credit": "vinish.dev, CC BY 4.0"
   },
   "cabinet": {
    "src": "kenney_furniture-kit/Models/GLTF format/kitchenCabinet.glb",
-   "k": 4,
+   "k": 3.12,
    "credit": "Kenney Furniture Kit, CC0"
   },
   "pot": {
@@ -73,7 +74,7 @@
   },
   "prep": {
    "src": "vinish-3d/restaurant-kitchen/stainless-prep-table.glb",
-   "k": 2.6,
+   "k": 2.03,
    "sx": 3.6,
    "credit": "vinish.dev, CC BY 4.0"
   },
@@ -89,80 +90,80 @@
   },
   "fridge": {
    "src": "vinish-3d/restaurant-kitchen/reach-in-refrigerator.glb",
-   "k": 2.6,
+   "k": 2.03,
    "credit": "vinish.dev, CC BY 4.0"
   },
   "coldroom": {
    "src": "kenney_furniture-kit/Models/GLTF format/kitchenFridgeLarge.glb",
-   "k": 4.2,
+   "k": 3.28,
    "credit": "Kenney Furniture Kit, CC0"
   },
   "sink": {
    "src": "vinish-3d/restaurant-kitchen/three-compartment-sink.glb",
-   "k": 2.6,
+   "k": 2.03,
    "sx": 3.6,
    "credit": "vinish.dev, CC BY 4.0"
   },
   "hood": {
    "src": "vinish-3d/restaurant-kitchen/canopy-extraction-hood.glb",
-   "k": 2.6,
+   "k": 2.03,
    "sx": 3.6,
    "credit": "vinish.dev, CC BY 4.0"
   },
   "toilet": {
    "src": "kenney_furniture-kit/Models/GLTF format/toilet.glb",
-   "k": 4,
+   "k": 3.12,
    "credit": "Kenney Furniture Kit, CC0"
   },
   "washbasin": {
    "src": "kenney_furniture-kit/Models/GLTF format/bathroomSink.glb",
-   "k": 4,
+   "k": 3.12,
    "credit": "Kenney Furniture Kit, CC0"
   },
   "bench": {
    "src": "kenney_furniture-kit/Models/GLTF format/bench.glb",
-   "k": 4,
+   "k": 3.12,
    "credit": "Kenney Furniture Kit, CC0"
   },
   "bin": {
    "src": "kenney_furniture-kit/Models/GLTF format/trashcan.glb",
-   "k": 3,
+   "k": 2.34,
    "credit": "Kenney Furniture Kit, CC0"
   },
   "plant": {
    "src": "kenney_furniture-kit/Models/GLTF format/pottedPlant.glb",
-   "k": 4,
+   "k": 3.12,
    "credit": "Kenney Furniture Kit, CC0"
   },
   "plantsmall": {
    "src": "kenney_furniture-kit/Models/GLTF format/plantSmall2.glb",
-   "k": 4,
+   "k": 3.12,
    "credit": "Kenney Furniture Kit, CC0"
   },
   "screen": {
    "src": "vinish-3d/japanese-furniture/shoji-folding-screen.glb",
-   "fit": 3.4,
+   "fit": 2.89,
    "credit": "vinish.dev, CC BY 4.0"
   },
   "andon": {
    "src": "vinish-3d/japanese-furniture/andon-paper-lamp.glb",
-   "k": 2.6,
+   "k": 2.03,
    "credit": "vinish.dev, CC BY 4.0"
   },
   "getabako": {
    "src": "vinish-3d/japanese-furniture/getabako-shoe-cabinet.glb",
-   "k": 2.6,
+   "k": 2.03,
    "credit": "vinish.dev, CC BY 4.0"
   },
   "shelf": {
    "src": "vinish-3d/bar-and-pub/back-bar-shelves.glb",
-   "k": 2.6,
+   "k": 2.03,
    "sx": 3.8,
    "credit": "vinish.dev, CC BY 4.0"
   },
   "stairs": {
    "src": "kenney_furniture-kit/Models/GLTF format/stairs.glb",
-   "fit": 3.8,
+   "fit": 3.23,
    "credit": "Kenney Furniture Kit, CC0"
   },
   "teacup": {

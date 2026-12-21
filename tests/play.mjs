@@ -39,6 +39,10 @@ const shot = async (name) => {
   if (bad.wide) errors.push(`${name}: the page scrolls sideways`);
 };
 const N = (f, ...a) => page.evaluate(f, ...a);
+const onCanvas = async (p, what) => {
+  const id = await page.evaluate(([x, y]) => document.elementFromPoint(x, y)?.id || document.elementFromPoint(x, y)?.className, p);
+  if (id !== 'scene') errors.push(`${what}: the square to tap is under "${id}", not on the scene`);
+};
 
 await shot('welcome');
 await page.click('#mStart');
@@ -56,6 +60,7 @@ const at = await N(() => {
   const p = (x, y) => { const v = { x: x * 4 + 2, y: 0, z: y * 4 + 2 }; const w = view.camera; const r = document.getElementById('scene').getBoundingClientRect(); const THREEv = view.scene.position.clone().set(v.x, v.y, v.z).project(w); return [r.left + ((THREEv.x + 1) / 2) * r.width, r.top + ((1 - THREEv.y) / 2) * r.height]; };
   return { portico: p(3, 0) };
 });
+await onCanvas(at.portico, 'portico');
 if (phone) { await page.touchscreen.tap(...at.portico); await page.waitForTimeout(300); await page.touchscreen.tap(...at.portico); } else { await page.mouse.move(...at.portico); await page.mouse.click(...at.portico); }
 await page.waitForTimeout(300);
 await page.click('#build-lantern');
@@ -65,6 +70,7 @@ const at2 = await N(() => {
   const r = document.getElementById('scene').getBoundingClientRect();
   return [r.left + ((v.x + 1) / 2) * r.width, r.top + ((1 - v.y) / 2) * r.height];
 });
+await onCanvas(at2, 'lantern');
 if (phone) await page.touchscreen.tap(...at2); else await page.mouse.move(...at2);
 await shot('lantern-preview');
 if (phone) await page.touchscreen.tap(...at2); else await page.mouse.click(...at2);

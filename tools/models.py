@@ -2,7 +2,8 @@
 """Builds models/izakaya/*.glb from the free 3D packs in /srv/games/assets (or $ASSETS).
 
 Each model is made self-contained (external textures embedded) and wrapped in one node that
-scales it to OpenInn's world, where a cell is 4 units (about 1.5 m: 2.6 units a metre), centres
+scales it to OpenInn's world, where a cell is 4 units (2 units a metre, so that Kenney's Mini
+Characters, the guests, stand above a counter), centres
 it on the cell and stands it on the floor. A few simple props no pack has (the red lantern, the
 noren, tatami, floors, the menu board) are generated here from boxes and cylinders.
 
