@@ -1,0 +1,25 @@
+# How the page draws Nagori (the engine passes this block to the client untouched).
+look nagori
+    models izakaya glb                   # models/izakaya/<name>.glb (tools/models.py)
+    characters guests glb                # models/guests/<name>.glb: Kenney Mini Characters
+    scale 4                              # floors and walls are one unit wide; a cell is four
+    furniture 1                          # the furniture is built at its size already
+    wall wall
+    window wall-window 3
+    inner 0.6
+    door wall-door
+    entrance wall-entrance 1 0
+    level 6
+    background 15121d
+    ground 2c2622
+    grid 3b332c 2f2924
+    edge 6b5c4a
+    light ffe0bd 2a2238
+    loading Si appende il noren
+    arrive entra scostando il noren
+    seeds pratello portico noren lanterna oden sakura binario tokkuri ochoko otoshi kandoko
+    levelname Piano
+    wallname Parete
+    doorname Porta scorrevole
+    achievements achievements.json triggers.json
+end

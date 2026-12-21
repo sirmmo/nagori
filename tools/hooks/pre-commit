@@ -1,0 +1,3 @@
+#!/bin/sh
+# Bought art and sound must never be committed: see tools/check-staged.sh.
+exec sh "$(git rev-parse --show-toplevel)/tools/check-staged.sh"

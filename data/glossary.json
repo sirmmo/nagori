@@ -1,0 +1,525 @@
+{
+ "_about": "Every Japanese word in the game: rōmaji with macrons, kana, a short gloss and a longer note. Text marks a word as [[id]]. Most entries come from Izakaya di mezzanotte (same author), the rest were written for Nagori.",
+ "terms": {
+  "izakaya": {
+   "kana": "居酒屋",
+   "romaji": "izakaya",
+   "it": "osteria giapponese",
+   "en": "Japanese tavern",
+   "note": {
+    "it": "Un locale dove si beve e si mangia insieme, piatti piccoli e da condividere. Letteralmente: \"stare dove c'è il sakè\".",
+    "en": "A place to drink and eat small dishes together. Literally: \"staying where the sake is\"."
+   }
+  },
+  "nagori": {
+   "kana": "名残",
+   "romaji": "nagori",
+   "it": "la traccia che resta",
+   "en": "the lingering trace",
+   "note": {
+    "it": "Ciò che resta dopo che qualcosa è passato; anche l'ultimo sapore di una stagione. È il nome del locale di Emi.",
+    "en": "What remains after something has passed; also the last taste of a season. It is the name of Emi's bar."
+   }
+  },
+  "noren": {
+   "kana": "暖簾",
+   "romaji": "noren",
+   "it": "la tenda sulla porta",
+   "en": "the doorway curtain",
+   "note": {
+    "it": "La tenda di stoffa appesa alla porta: appesa vuol dire aperto, ritirata vuol dire chiuso.",
+    "en": "The cloth curtain at the door: hung out means open, taken in means closed."
+   }
+  },
+  "otoshi": {
+   "kana": "お通し",
+   "romaji": "otōshi",
+   "it": "piattino di benvenuto",
+   "en": "small welcome dish",
+   "note": {
+    "it": "Un assaggio servito a tutti appena seduti, e messo in conto: è il nostro coperto. Da Nagori costa 3 €.",
+    "en": "A small dish served to everyone on sitting down, and charged: like the Italian coperto. At Nagori it is €3."
+   }
+  },
+  "oshibori": {
+   "kana": "おしぼり",
+   "romaji": "oshibori",
+   "it": "salvietta umida",
+   "en": "hand towel",
+   "note": {
+    "it": "Una salvietta bagnata, calda d'inverno e fresca d'estate, per pulirsi le mani prima di mangiare.",
+    "en": "A damp towel, hot in winter and cool in summer, to wipe your hands before eating."
+   }
+  },
+  "tokkuri": {
+   "kana": "徳利",
+   "romaji": "tokkuri",
+   "it": "caraffina da sakè",
+   "en": "sake flask",
+   "note": {
+    "it": "La caraffina di ceramica in cui si scalda e si serve il sakè.",
+    "en": "The ceramic flask in which sake is warmed and served."
+   }
+  },
+  "ochoko": {
+   "kana": "お猪口",
+   "romaji": "ochoko",
+   "it": "coppetta da sakè",
+   "en": "sake cup",
+   "note": {
+    "it": "La piccola coppa in cui si beve il sakè. Di solito si versa per gli altri, non per sé.",
+    "en": "The small cup sake is drunk from. Usually you pour for others, not for yourself."
+   }
+  },
+  "go": {
+   "kana": "合",
+   "romaji": "gō",
+   "it": "180 ml",
+   "en": "180 ml",
+   "note": {
+    "it": "La misura tradizionale del sakè: un gō sono 180 millilitri, una tokkuri.",
+    "en": "The traditional measure for sake: one gō is 180 millilitres, one flask."
+   }
+  },
+  "kan": {
+   "kana": "燗",
+   "romaji": "kan",
+   "it": "sakè scaldato",
+   "en": "warmed sake",
+   "note": {
+    "it": "Il sakè scaldato a bagnomaria nella tokkuri. Ogni temperatura ha il suo nome.",
+    "en": "Sake warmed in its flask in a hot-water bath. Each temperature has its own name."
+   }
+  },
+  "hiya": {
+   "kana": "冷や",
+   "romaji": "hiya",
+   "it": "a temperatura ambiente, 20°",
+   "en": "room temperature, 20°",
+   "note": {
+    "it": "Attenzione: hiya non vuol dire freddo. È il sakè a temperatura ambiente, come si beveva prima dei frigoriferi.",
+    "en": "Careful: hiya does not mean cold. It is sake at room temperature, as it was drunk before fridges."
+   }
+  },
+  "nurukan": {
+   "kana": "ぬる燗",
+   "romaji": "nurukan",
+   "it": "tiepido, 40°",
+   "en": "lukewarm, 40°",
+   "note": {
+    "it": "Sakè tiepido, intorno ai 40 gradi: apre il profumo del riso.",
+    "en": "Lukewarm sake, about 40 degrees: it opens up the smell of the rice."
+   }
+  },
+  "atsukan": {
+   "kana": "熱燗",
+   "romaji": "atsukan",
+   "it": "caldo, 50°",
+   "en": "hot, 50°",
+   "note": {
+    "it": "Sakè caldo, intorno ai 50 gradi: secco, deciso, per le notti fredde.",
+    "en": "Hot sake, about 50 degrees: dry and sharp, for cold nights."
+   }
+  },
+  "kandoko": {
+   "kana": "燗銅壺",
+   "romaji": "kandōko",
+   "it": "scaldasakè a bagnomaria",
+   "en": "sake-warming bath",
+   "note": {
+    "it": "La vasca d'acqua calda in cui si immergono le tokkuri per scaldarle piano.",
+    "en": "The hot-water bath the flasks stand in to warm slowly."
+   }
+  },
+  "junmai": {
+   "kana": "純米",
+   "romaji": "junmai",
+   "it": "solo riso",
+   "en": "pure rice",
+   "note": {
+    "it": "Sakè fatto solo di riso, acqua, kōji e lievito, senza alcol aggiunto. La cantina di Fukui del gioco è inventata.",
+    "en": "Sake made only from rice, water, kōji and yeast, with no added alcohol. The Fukui brewery in the game is made up."
+   }
+  },
+  "shime": {
+   "kana": "締め",
+   "romaji": "shime",
+   "it": "il piatto di chiusura",
+   "en": "the closing dish",
+   "note": {
+    "it": "L'ultimo piatto della serata, semplice e caldo: riso, brodo, tè. Offrirlo vuol dire \"la notte finisce qui\".",
+    "en": "The last dish of the night, plain and warm: rice, broth, tea. Offering it says \"the night ends here\"."
+   }
+  },
+  "ochazuke": {
+   "kana": "お茶漬け",
+   "romaji": "ochazuke",
+   "it": "riso nel tè",
+   "en": "rice in tea",
+   "note": {
+    "it": "Riso con sopra tè verde o brodo caldo, e qualcosa di salato: un pezzo di pesce, alghe, prugna. Il classico shime.",
+    "en": "Rice with green tea or hot broth poured over, and something salty: a flake of fish, seaweed, a plum. The classic shime."
+   }
+  },
+  "edamame": {
+   "kana": "枝豆",
+   "romaji": "edamame",
+   "it": "fagioli di soia",
+   "en": "soy beans",
+   "note": {
+    "it": "Baccelli di soia giovani, bolliti e salati. Si sgranano con i denti.",
+    "en": "Young soy beans in the pod, boiled and salted. You squeeze them out with your teeth."
+   }
+  },
+  "hiyayakko": {
+   "kana": "冷奴",
+   "romaji": "hiyayakko",
+   "it": "tofu freddo",
+   "en": "chilled tofu",
+   "note": {
+    "it": "Un cubo di tofu fresco con zenzero, cipollotto e salsa di soia.",
+    "en": "A block of cold tofu with ginger, spring onion and soy sauce."
+   }
+  },
+  "yakitori": {
+   "kana": "焼き鳥",
+   "romaji": "yakitori",
+   "it": "spiedini di pollo",
+   "en": "chicken skewers",
+   "note": {
+    "it": "Pollo alla griglia su spiedini di bambù. Da Nagori: negima, coscia e porro.",
+    "en": "Chicken grilled on bamboo skewers. At Nagori: negima, thigh and leek."
+   }
+  },
+  "negima": {
+   "kana": "ねぎま",
+   "romaji": "negima",
+   "it": "pollo e porro",
+   "en": "chicken and leek",
+   "note": {
+    "it": "Spiedino di coscia di pollo alternata a porro.",
+    "en": "A skewer of chicken thigh and leek in turns."
+   }
+  },
+  "saba": {
+   "kana": "鯖の塩焼き",
+   "romaji": "saba no shioyaki",
+   "it": "sgombro al sale",
+   "en": "salt-grilled mackerel",
+   "note": {
+    "it": "Sgombro salato e cotto alla griglia. Da Nagori viene dall'Adriatico.",
+    "en": "Mackerel salted and grilled. At Nagori it comes from the Adriatic."
+   }
+  },
+  "agedashi": {
+   "kana": "揚げ出し豆腐",
+   "romaji": "agedashi dōfu",
+   "it": "tofu fritto in brodo",
+   "en": "fried tofu in broth",
+   "note": {
+    "it": "Tofu infarinato e fritto, servito in un brodo dashi caldo.",
+    "en": "Tofu dusted and fried, served in hot dashi broth."
+   }
+  },
+  "karaage": {
+   "kana": "唐揚げ",
+   "romaji": "karaage",
+   "it": "pollo fritto",
+   "en": "fried chicken",
+   "note": {
+    "it": "Bocconi di pollo marinati e fritti, con uno spicchio di limone.",
+    "en": "Marinated bites of chicken, fried, with a wedge of lemon."
+   }
+  },
+  "oden": {
+   "kana": "おでん",
+   "romaji": "oden",
+   "it": "bollito in brodo",
+   "en": "simmered pot",
+   "note": {
+    "it": "Daikon, uova, konnyaku e altro che sobbollono a lungo in un brodo leggero. Si prepara il pomeriggio, in porzioni contate.",
+    "en": "Daikon, eggs, konnyaku and more, simmered for hours in a light broth. It is made in the afternoon, in a set number of pieces."
+   }
+  },
+  "daikon": {
+   "kana": "大根",
+   "romaji": "daikon",
+   "it": "ravanello bianco",
+   "en": "white radish",
+   "note": {
+    "it": "Un grosso ravanello bianco e dolce.",
+    "en": "A large, mild white radish."
+   }
+  },
+  "dashi": {
+   "kana": "出汁",
+   "romaji": "dashi",
+   "it": "brodo",
+   "en": "stock",
+   "note": {
+    "it": "Il brodo di base della cucina giapponese, di alga kombu e tonnetto essiccato.",
+    "en": "The basic stock of Japanese cooking, made from kombu seaweed and dried bonito."
+   }
+  },
+  "namabiru": {
+   "kana": "生ビール",
+   "romaji": "nama bīru",
+   "it": "birra alla spina",
+   "en": "draught beer",
+   "note": {
+    "it": "Birra alla spina.",
+    "en": "Draught beer."
+   }
+  },
+  "oolong": {
+   "kana": "烏龍茶",
+   "romaji": "ūron-cha",
+   "it": "tè oolong",
+   "en": "oolong tea",
+   "note": {
+    "it": "Tè semi-ossidato, servito freddo. Senza alcol.",
+    "en": "Semi-oxidised tea, served cold. No alcohol."
+   }
+  },
+  "amazake": {
+   "kana": "甘酒",
+   "romaji": "amazake",
+   "it": "bevanda dolce di riso",
+   "en": "sweet rice drink",
+   "note": {
+    "it": "Una bevanda calda e densa fatta di riso e kōji. Quella di Nagori è senza alcol.",
+    "en": "A thick, warm drink made from rice and kōji. Nagori's has no alcohol."
+   }
+  },
+  "mugicha": {
+   "kana": "麦茶",
+   "romaji": "mugicha",
+   "it": "tè d'orzo",
+   "en": "barley tea",
+   "note": {
+    "it": "Infuso d'orzo tostato, senza caffeina e senza alcol.",
+    "en": "Roasted barley tea, with no caffeine and no alcohol."
+   }
+  },
+  "joren": {
+   "kana": "常連",
+   "romaji": "jōren",
+   "it": "cliente fisso",
+   "en": "a regular",
+   "note": {
+    "it": "Il cliente fisso: quello che non deve più ordinare, perché sai già cosa vuole.",
+    "en": "The regular: the one who no longer has to order, because you know what they want."
+   }
+  },
+  "tsukune": {
+   "kana": "つくね",
+   "romaji": "tsukune",
+   "it": "polpette di pollo",
+   "en": "chicken meatballs",
+   "note": {
+    "it": "Polpette di pollo tritato su spiedino, laccate di salsa tare.",
+    "en": "Minced chicken balls on a skewer, glazed with tare."
+   }
+  },
+  "sashimi": {
+   "kana": "刺身",
+   "romaji": "sashimi",
+   "it": "pesce crudo",
+   "en": "raw fish",
+   "note": {
+    "it": "Pesce crudo a fette, freschissimo, con wasabi e soia.",
+    "en": "Very fresh raw fish, sliced, with wasabi and soy."
+   }
+  },
+  "tamagoyaki": {
+   "kana": "玉子焼き",
+   "romaji": "tamagoyaki",
+   "it": "frittata arrotolata",
+   "en": "rolled omelette",
+   "note": {
+    "it": "Uova sbattute con dashi, cotte a strati e arrotolate nella padella quadrata.",
+    "en": "Egg beaten with dashi, cooked in layers and rolled in a square pan."
+   }
+  },
+  "hojicha": {
+   "kana": "ほうじ茶",
+   "romaji": "hōjicha",
+   "it": "tè tostato",
+   "en": "roasted tea",
+   "note": {
+    "it": "Tè verde tostato: poca caffeina, sa di nocciola.",
+    "en": "Roasted green tea: little caffeine, a nutty taste."
+   }
+  },
+  "yuzu": {
+   "kana": "柚子",
+   "romaji": "yuzu",
+   "it": "agrume giapponese",
+   "en": "Japanese citrus",
+   "note": {
+    "it": "Agrume giapponese profumatissimo, tra il limone e il mandarino.",
+    "en": "A very fragrant Japanese citrus, between lemon and mandarin."
+   }
+  },
+  "akachochin": {
+   "kana": "赤提灯",
+   "romaji": "akachōchin",
+   "it": "lanterna rossa",
+   "en": "red lantern",
+   "note": {
+    "it": "La lanterna di carta rossa fuori da un izakaya: vuol dire «qui si beve e si mangia».",
+    "en": "The red paper lantern outside an izakaya: it means “food and drink here”."
+   }
+  },
+  "botorukipu": {
+   "kana": "ボトルキープ",
+   "romaji": "botoru kīpu",
+   "it": "bottiglia in serbo",
+   "en": "kept bottle",
+   "note": {
+    "it": "La bottiglia del cliente fisso, con il suo nome sull’etichetta, che il locale gli tiene da parte.",
+    "en": "A regular’s own bottle, with their name on the tag, kept for them by the bar."
+   }
+  },
+  "kampai": {
+   "kana": "乾杯",
+   "romaji": "kanpai",
+   "it": "salute",
+   "en": "cheers",
+   "note": {
+    "it": "Il brindisi: \"bicchiere asciutto\".",
+    "en": "The toast: \"dry glass\"."
+   }
+  },
+  "irasshaimase": {
+   "kana": "いらっしゃいませ",
+   "romaji": "irasshaimase",
+   "it": "benvenuti",
+   "en": "welcome",
+   "note": {
+    "it": "Il saluto a chi entra. Non si risponde: basta un cenno.",
+    "en": "The greeting for whoever comes in. Nobody answers it: a nod is enough."
+   }
+  },
+  "genkan": {
+   "kana": "玄関",
+   "romaji": "genkan",
+   "it": "ingresso",
+   "en": "entrance",
+   "note": {
+    "it": "L'ingresso, dove si lasciano le scarpe prima di salire sul pavimento rialzato.",
+    "en": "The entrance, where shoes come off before stepping up onto the raised floor."
+   }
+  },
+  "zashiki": {
+   "kana": "座敷",
+   "romaji": "zashiki",
+   "it": "stanza col tatami",
+   "en": "tatami room",
+   "note": {
+    "it": "Una stanza col pavimento di tatami dove si siede su cuscini o sedie basse, senza scarpe.",
+    "en": "A room floored with tatami where you sit on cushions or low chairs, shoes off."
+   }
+  },
+  "tatami": {
+   "kana": "畳",
+   "romaji": "tatami",
+   "it": "stuoia di paglia",
+   "en": "straw mat",
+   "note": {
+    "it": "Le stuoie di paglia di riso intrecciata che coprono il pavimento: ci si cammina scalzi.",
+    "en": "Mats of woven rice straw that cover the floor: you walk on them in socks or bare feet."
+   }
+  },
+  "zataku": {
+   "kana": "座卓",
+   "romaji": "zataku",
+   "it": "tavolo basso",
+   "en": "low table",
+   "note": {
+    "it": "Un tavolo basso per mangiare seduti sul tatami.",
+    "en": "A low table for eating seated on the tatami."
+   }
+  },
+  "zaisu": {
+   "kana": "座椅子",
+   "romaji": "zaisu",
+   "it": "sedia da pavimento",
+   "en": "floor chair",
+   "note": {
+    "it": "Una sedia senza gambe, con lo schienale, da usare sul tatami.",
+    "en": "A legless chair with a back, used on the tatami."
+   }
+  },
+  "yakiba": {
+   "kana": "焼き場",
+   "romaji": "yakiba",
+   "it": "postazione della griglia",
+   "en": "grill station",
+   "note": {
+    "it": "Il posto della griglia a carbone, dove si cuociono gli spiedini.",
+    "en": "The charcoal grill station, where the skewers are cooked."
+   }
+  },
+  "byobu": {
+   "kana": "屏風",
+   "romaji": "byōbu",
+   "it": "paravento",
+   "en": "folding screen",
+   "note": {
+    "it": "Un paravento pieghevole a più ante, di carta o legno.",
+    "en": "A folding screen of several panels, of paper or wood."
+   }
+  },
+  "andon": {
+   "kana": "行灯",
+   "romaji": "andon",
+   "it": "lampada di carta",
+   "en": "paper lamp",
+   "note": {
+    "it": "Una lampada con un paralume di carta su un telaio di legno.",
+    "en": "A lamp with a paper shade on a wooden frame."
+   }
+  },
+  "getabako": {
+   "kana": "下駄箱",
+   "romaji": "getabako",
+   "it": "scarpiera",
+   "en": "shoe cabinet",
+   "note": {
+    "it": "L'armadietto all'ingresso dove si lasciano le scarpe.",
+    "en": "The cabinet at the entrance where shoes are left."
+   }
+  },
+  "yakionigiri": {
+   "kana": "焼きおにぎり",
+   "romaji": "yaki-onigiri",
+   "it": "polpetta di riso alla griglia",
+   "en": "grilled rice ball",
+   "note": {
+    "it": "Una polpetta di riso spennellata di salsa di soia e abbrustolita sulla griglia.",
+    "en": "A rice ball brushed with soy sauce and toasted on the grill."
+   }
+  },
+  "umeshu": {
+   "kana": "梅酒",
+   "romaji": "umeshu",
+   "it": "liquore di prugne",
+   "en": "plum liqueur",
+   "note": {
+    "it": "Un liquore dolce fatto con le prugne ume lasciate nell'alcol con lo zucchero.",
+    "en": "A sweet liqueur of ume plums steeped in spirit with sugar."
+   }
+  },
+  "negi": {
+   "kana": "ねぎ",
+   "romaji": "negi",
+   "it": "cipollotto",
+   "en": "spring onion",
+   "note": {
+    "it": "Il cipollotto lungo giapponese, simile al porro.",
+    "en": "The long Japanese spring onion, close to a leek."
+   }
+  }
+ }
+}

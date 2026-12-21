@@ -1,0 +1,12 @@
+{
+  "name": "nagori",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "description": "Nagori: an izakaya under the porticoes. A management game on the OpenInn engine.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "pak": "node tools/build-pak.mjs"
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "_about": "Which of the bought GuttyKreum art goes into dist/nagori-art.pak (tools/build-pak.mjs): portraits (The Japan Collection: Portraits, transparent_bg, without _transparent.png) for guests and staff, and icons (The Japan Collection: Icons, Individual_Icons_48x48, by number) for dishes, drinks and ingredients. Anything not listed is drawn as a stand-in (js/art.js).",
+ "portraits": {
+  "guest/nightshift": "femaleyouth1", "guest/student": "malestudent2", "guest/office": "youngbusinessman1",
+  "guest/couple": "femaletrendy1", "guest/tourist": "malecasual1", "guest/crowd": "malepunk1",
+  "guest/regular": "maletrafficcop1", "guest/ottavio": "oldbusinessman1", "guest/midori": "femaleofficeworker1",
+  "guest/bruno": "malepunk1", "guest/rosaria": "femaleelder1",
+  "staff/emi": "femalebaker1", "staff/1": "malestudent1", "staff/2": "femalestudent1", "staff/3": "maleyouth1",
+  "staff/4": "femaletrendy1", "staff/5": "malecasual1", "staff/6": "femaleyouth1"
+ },
+ "icons": {
+  "sashimi": 3, "onigiri": 7, "hiyayakko": 13, "karaage": 15, "sake": 27, "hiya": 27, "atsukan": 27, "nurukan": 27,
+  "beer": 23, "amazake": 22, "yuzu": 28, "ochazuke": 34, "oden": 41, "yakitori": 46, "tsukune": 46,
+  "edamame": 194, "hojicha": 166, "mugicha": 166, "oolong": 166, "umeshu": 30, "tamagoyaki": 44, "agedashi": 42,
+  "saba": 1, "otoshi": 37,
+  "i/rawfish": 10, "i/mackerel": 1, "i/rice": 7, "i/tofu": 13, "i/sake": 27, "i/beer": 23, "i/tea": 166,
+  "i/yuzu": 28, "i/amazake": 22, "i/edamame": 194, "i/chicken": 46, "i/umeshu": 30
+ }
+}

@@ -1,0 +1,35 @@
+# Nights that are not like the others (switchable: "Eventi in citta").
+
+occasion derby
+    name Sera di partita
+    text After the match at the stadium the fans come down Via del Pratello.
+    day 3
+    every 14 10
+    set Crowd 1
+    arrive 1.4
+end
+
+occasion concert
+    name Concerto in citta
+    text A concert has just ended: the crowd is hungry and thirsty.
+    day 6
+    every 14 13
+    set Crowd 1
+    arrive 1.3
+end
+
+occasion rain
+    name Pioggia sotto i portici
+    text It is raining: fewer passers-by, but those who come in stay.
+    chance 0.12
+    arrive 0.75
+end
+
+occasion festival
+    name Festa di strada al Pratello
+    text A street party on Via del Pratello: the whole street is out.
+    chance 0.15
+    if season primavera estate
+    set Crowd 1
+    arrive 1.6
+end

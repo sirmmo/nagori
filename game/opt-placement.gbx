@@ -1,0 +1,56 @@
+# Decor and the street front (switchable with opt-placement.inn). Appeal is capped per cell by its
+# layer's max, so ten plants in a corner are no better than three.
+
+unitRule noren_out
+    appliesTo noren
+    map Curb out 4
+    map Appeal out 0.5 radius 1
+end
+
+unitRule lantern_glow
+    appliesTo lantern
+    map Curb out 2.5 radius 1
+    map Appeal out 0.6 radius 1
+end
+
+unitRule board_read
+    appliesTo menuboard
+    map Curb out 1.5 radius 1
+    map Appeal out 0.7 radius 1
+end
+
+# Seen from the street: a full window counter draws people in.
+unitRule window_seen
+    appliesTo window_seat
+    global Open atLeast 1
+    map Curb out 1.2 radius 1
+end
+
+unitRule green
+    appliesTo plant
+    map Appeal out 0.6 radius 1
+end
+
+unitRule lamp
+    appliesTo andon
+    map Appeal out 0.8 radius 1
+end
+
+unitRule bottles
+    appliesTo shelf
+    map Appeal out 1 radius 1
+end
+
+# A screen soaks up noise and smoke round it.
+unitRule screen_hush
+    appliesTo screen
+    map Noise in 2 radius 1
+    map Smoke in 1 radius 1
+    map Appeal out 0.4
+end
+
+# Clutter at the door: a shoe cabinet or a plant in the doorway hides the shop from the street.
+unitRule clutter
+    appliesTo getabako plant
+    map Curb in 1.5
+end

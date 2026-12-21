@@ -1,0 +1,25 @@
+{
+  "game": "nagori",
+  "stats": [
+    { "id": "nights_opened", "name": "Nights opened" },
+    { "id": "guests_served", "name": "Orders served" },
+    { "id": "happy_guests", "name": "Guests sent away happy" },
+    { "id": "euro_taken", "name": "Takings" },
+    { "id": "best_reputation", "name": "Best reputation", "kind": "best" }
+  ],
+  "achievements": [
+    { "id": "FIRST_NIGHT", "title": "Noren Up", "description": "Hang the noren and open Nagori for its first night.", "icon": "achievements/first-night.png", "stat": "nights_opened", "threshold": 1 },
+    { "id": "FIRST_WEEK", "title": "A Week on the Pratello", "description": "Keep Nagori open through its first week.", "icon": "achievements/first-week.png" },
+    { "id": "CLEAN_ASL", "title": "All in Order", "description": "Pass a health inspection without a single fault.", "icon": "achievements/clean-asl.png" },
+    { "id": "FULL_HOUSE", "title": "Full House", "description": "Have twenty guests in the shop at once.", "icon": "achievements/full-house.png" },
+    { "id": "REGULARS", "title": "Familiar Faces", "description": "Have five regulars who come back because they were treated well.", "icon": "achievements/regulars.png" },
+    { "id": "OTTAVIO", "title": "The Night Dispatcher", "description": "Send Ottavio home happy.", "icon": "achievements/ottavio.png" },
+    { "id": "TATAMI", "title": "Shoes Off", "description": "Lay out a tatami room with its low tables and a shoe cabinet near them.", "icon": "achievements/tatami.png" },
+    { "id": "STREET", "title": "A Light Under the Portico", "description": "Hang the noren and a red lantern for the passers-by.", "icon": "achievements/street.png" },
+    { "id": "TEA", "title": "A Tea Is Worth a Beer", "description": "Serve five pots of hojicha in one night.", "icon": "achievements/tea.png" },
+    { "id": "QUIET", "title": "A Quiet Corner", "description": "Make a corner quiet enough for a couple: a screen, a plant or a lamp, and little noise.", "icon": "achievements/quiet.png" },
+    { "id": "HUNDRED", "title": "A Hundred Happy Guests", "description": "Send a hundred guests home happy.", "icon": "achievements/hundred.png", "stat": "happy_guests", "threshold": 100 },
+    { "id": "UPSTAIRS", "title": "The Floor Above", "description": "Open a room upstairs (endless).", "icon": "achievements/upstairs.png" }
+  ],
+  "platforms": {}
+}

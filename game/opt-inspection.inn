@@ -1,0 +1,19 @@
+# The health inspection (switchable: "Ispezione ASL"). The ASL (the local health authority) comes on
+# the fifth day of the first season, then now and again. It fines spoiled stock still in the
+# kitchen, cold stock out of the fridge, a dirty kitchen, a fridge next to the heat, and seats
+# whose way to the door is blocked; a clean visit raises the reputation.
+
+inspection asl
+    name Ispezione ASL
+    day 5
+    every 14
+    first 9
+    fine spoiled 60
+    fine warm 40
+    fine map Dirt 6 120 in kitchen
+    fine map Heat 4 100 at fridge coldroom
+    fine exit 150
+    praise 4
+    shame 1.5
+    text The inspector checks the kitchen, the cold chain and the way out.
+end

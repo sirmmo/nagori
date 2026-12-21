@@ -1,0 +1,263 @@
+# Nagori's furniture, stations and decor. Model hints are models/izakaya/<name>.glb, as
+# `name:x:z:degrees:scale:y` (x, z and y in cells from the cell's centre; the wall behind is -z).
+# Stations, shelves, fridges and the shoe cabinet `block`: guests walk round them, so leave an
+# aisle (the ASL checks that every seat can reach the door).
+
+# ---------- seats ----------
+
+unit counter_seat
+    name Banco con due sgabelli
+    in counter
+    cost 450
+    seats 2
+    model counter:0:0.14 stool:-0.22:-0.3:0 stool:0.22:-0.3:0 teacup:-0.2:0.06:0:1:0.68
+    text Two stools at the counter, facing the kitchen. Close to the stations the food comes hot;
+    text by the oden pot it is warm on a cold night.
+end
+
+unit window_seat
+    name Banco alla vetrina
+    in counter tables
+    cost 520
+    seats 2
+    model counter:0:-0.14:180 stool:-0.22:0.3:180 stool:0.22:0.3:180 teacup:0.2:-0.06:0:1:0.68
+    text Two stools at a counter along the front: passers-by under the portico see the shop full.
+end
+
+unit table2
+    name Tavolino da due
+    in tables upstairs
+    cost 380
+    seats 2
+    model table chair:0:-0.32:0 chair:0:0.32:180 teacup:0.12:0:0:1:0.49 maki:-0.1:0.05:0:1:0.49
+    text A table for two: couples like it quiet.
+end
+
+unit table4
+    name Tavolo da quattro
+    in tables upstairs
+    cost 650
+    seats 4
+    model tablebig chair:-0.2:-0.38:0 chair:0.2:-0.38:0 chair:-0.2:0.38:180 chair:0.2:0.38:180 bowl:0:0:0:1:0.49
+    text Four seats for a group: they order a lot and make noise. Tables side by side are cramped.
+end
+
+unit zataku
+    name Tavolo basso (zataku)
+    in zashiki private
+    cost 900
+    seats 4
+    model chabudai zaisu:-0.33:0:90 zaisu:0.33:0:270 zaisu:0:-0.33:0 zaisu:0:0.33:180 teacup:0.05:0:0:1:0.3
+    text A low table on the tatami, four floor chairs: shoes off at the getabako. Quiet, and dear.
+end
+
+unit private_table
+    name Tavolo della saletta
+    in private
+    cost 1200
+    seats 4
+    model chabudai zaisu:-0.33:0:90 zaisu:0.33:0:270 zaisu:0:-0.33:0 zaisu:0:0.33:180 andon:0.38:-0.38
+    text A private table upstairs: the dearest seats in the house.
+end
+
+unit toilet
+    name Bagno
+    in toilet
+    cost 900
+    seats 1
+    model toilet:-0.15:-0.2 washbasin:0.3:-0.32
+    text Clean and lit. Every guest who drinks will need it.
+end
+
+unit ashtray
+    name Posacenere sotto il portico
+    in portico
+    cost 60
+    seats 3
+    model bench:0:-0.25 bin:0.35:0.15
+    text Smoking only outside: a bench and an ashtray under the arcade. The smoke drifts in through
+    text the doorway if it is next to it.
+end
+
+# ---------- kitchen stations ----------
+
+unit grill
+    name Griglia a carbone (yakiba)
+    in kitchen
+    cost 1500
+    seats 0
+    blocks
+    model grill skewers:0:0.05:0:1:0.66
+    text Yakitori, tsukune, mackerel and grilled rice balls. Hot and smoky: a hood takes the smoke.
+end
+
+unit fryer
+    name Friggitrice e fornelli
+    in kitchen
+    cost 1100
+    seats 0
+    blocks
+    model fryer:-0.2:0 cabinet:0.25:0 pot:0.25:0:0:1:0.45
+    text Karaage, agedashi tofu and the rolled omelette. Hot: nobody wants to sit next to it.
+end
+
+unit odenpot
+    name Pentola dell'oden
+    in kitchen counter
+    cost 600
+    seats 0
+    blocks
+    model odenpot
+    text Oden in autumn and winter, and the ochazuke to close the night. It warms the seats beside it.
+end
+
+unit kandoko
+    name Scaldasakè (kandoko)
+    in kitchen counter
+    cost 350
+    seats 0
+    blocks
+    model cabinet pot:0:0:0:1:0.45 kettle:0.25:0.2:0:1:0.45
+    text Warms sake in a water bath: nurukan at 40 degrees, atsukan at 50. A server minds it.
+end
+
+unit coldboard
+    name Banco freddo
+    in kitchen
+    cost 800
+    seats 0
+    blocks
+    model prep board:0:0:0:1:0.66 fish:0.2:0.05:20:1:0.68
+    text Edamame, chilled tofu, sashimi and the otoshi, cut and plated cold.
+end
+
+unit fridge
+    name Frigorifero
+    in kitchen storage
+    cost 900
+    seats 0
+    blocks
+    chills 30
+    model fridge:0:-0.15
+    text Keeps 30 portions of chicken, fish, tofu and greens cold. Out of the cold they spoil days
+    text sooner. Keep it away from the stoves: the ASL checks.
+end
+
+unit coldroom
+    name Cella frigorifera
+    in storage
+    cost 2200
+    seats 0
+    blocks
+    chills 120
+    model coldroom:-0.2:-0.2 coldroom:0.25:-0.2
+    text A walk-in cold room: 120 portions. In the storage room, away from the heat.
+end
+
+unit sink
+    name Lavaggio
+    in kitchen
+    cost 700
+    seats 0
+    blocks
+    model sink:0:-0.1
+    text Washes plates and bowls; a dishwasher also keeps the kitchen clean. Without enough clean
+    text plates no dish goes out.
+end
+
+unit hood
+    name Cappa aspirante
+    in kitchen
+    cost 650
+    seats 0
+    model hood:0:-0.2:0:1:0.62
+    text Draws the grill's smoke and some heat out of the cells round it.
+end
+
+# ---------- decor and the street front ----------
+
+unit noren
+    name Noren
+    in genkan
+    cost 120
+    seats 0
+    model noren:0:-0.5
+    text The split curtain over the door: the shop is open. Passers-by see it from the portico.
+end
+
+unit lantern
+    name Lanterna rossa (akachochin)
+    in genkan portico counter tables zashiki
+    cost 90
+    seats 0
+    model lantern:0:-0.35
+    text A red paper lantern: at the door it draws passers-by; inside it lifts the room.
+end
+
+unit menuboard
+    name Lavagna del menu
+    in genkan portico counter tables
+    cost 150
+    seats 0
+    model menuboard:0:-0.45
+    text The dishes written by hand on paper strips: appeal, and passers-by stop to read it.
+end
+
+unit plant
+    name Pianta
+    in genkan counter tables zashiki portico upstairs private
+    cost 70
+    seats 0
+    model plant:0.1:-0.2 plantsmall:-0.25:-0.3
+    text A little green: appeal round it.
+end
+
+unit screen
+    name Paravento (byobu)
+    in counter tables zashiki upstairs private
+    cost 240
+    seats 0
+    model screen:0:-0.3
+    text A folding screen: it soaks up noise and smoke round it, and makes a corner quiet.
+end
+
+unit andon
+    name Lampada di carta (andon)
+    in zashiki private tables
+    cost 110
+    seats 0
+    model andon
+    text A paper floor lamp: a soft light and appeal round it.
+end
+
+unit getabako
+    name Scarpiera (getabako)
+    in genkan zashiki
+    cost 260
+    seats 0
+    blocks
+    model getabako:0:-0.3
+    text Shoes off before the tatami: within three cells of the low tables, guests settle in. It
+    text blocks the way: never in the only passage to the door.
+end
+
+unit shelf
+    name Bottiglie in serbo (botoru kipu)
+    in counter tables
+    cost 380
+    seats 0
+    blocks
+    model shelf:0:-0.36
+    text The kept-bottle shelf, a name tag on each bottle: regulars at the counter beside it feel at
+    text home, and it lights up the room.
+end
+
+unit stairs
+    name Scala
+    in tables upstairs
+    cost 1400
+    seats 0
+    stairs
+    model stairs:0:-0.1
+    text Opens the floor above (endless mode): build the room over it next.
+end

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nagori: un izakaya sotto i portici</title>
+<meta name="description" content="Gestisci Nagori, un izakaya in via del Pratello a Bologna, aperto dopo mezzanotte: costruisci, disponi, assumi, scegli il menù e i prezzi. Un gioco gestionale su OpenInn.">
+<!-- Where the bought art comes from (tools/build-pak.mjs builds it into dist/; the published game
+     reads it from https://packs.fantasymaps.org/nagori/). "none" draws the stand-ins. -->
+<meta name="nagori-pak-base" content="dist/">
+<meta name="theme-color" content="#15121d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2315121d'/%3E%3Cellipse cx='16' cy='17' rx='8' ry='10' fill='%23c8341f'/%3E%3Crect x='10' y='6' width='12' height='3' fill='%23111'/%3E%3Crect x='10' y='25' width='12' height='3' fill='%23111'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/openinn/three.module.min.js" } }</script>
+<script src="vendor/openachievements/openachievements.js"></script>
+</head>
+<body>
+<canvas id="scene" aria-label="Nagori in 3D"></canvas>
+
+<div id="loading"><div class="brand">名残 <b>Nagori</b></div><div class="sub" id="loadsub">…</div><div class="bar"><i id="loadbar"></i></div></div>
+
+<div id="hud" hidden>
+  <header id="top">
+    <div class="brand"><span class="kana" aria-hidden="true">名残</span><b id="shopName">Nagori</b></div>
+    <div class="when"><b id="dayLabel"></b><span id="phaseLabel"></span></div>
+    <div class="stats" id="stats"></div>
+    <div class="right">
+      <button class="icon" id="bGlossary" title="Glossario">語</button>
+      <button class="icon" id="bHelp" title="?">?</button>
+      <button class="icon" id="bMenu" title="Menu">☰</button>
+    </div>
+  </header>
+
+  <div id="guide" class="guide"><span class="tag" id="guideTag"></span><span id="guideText"></span><button id="guideSkip" class="link"></button></div>
+
+  <aside id="panel">
+    <nav class="tabs" id="tabs"></nav>
+    <div class="body" id="panelBody"></div>
+    <div class="foot" id="panelFoot"></div>
+  </aside>
+
+  <div id="preview" class="card" hidden></div>
+  <div id="layers" class="card"></div>
+  <ol id="log"></ol>
+  <div id="guestCard" class="card" hidden></div>
+  <div id="floaters"></div>
+  <div id="toast" hidden></div>
+  <div id="tip" hidden></div>
+</div>
+
+<div id="menu" class="card pop" hidden></div>
+<div id="modal" class="modal" hidden><div class="card" id="modalCard"></div></div>
+<input type="file" id="loadFile" accept=".json,application/json" hidden>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

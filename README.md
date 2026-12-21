@@ -1,0 +1,73 @@
+# Nagori
+
+*Un izakaya sotto i portici · An Izakaya Under the Porticoes.* A management game: run Nagori, an
+izakaya on Via del Pratello in Bologna that opens after midnight. Build it out from an eight-seat
+counter, place and move everything (where things stand changes how the shop does, and a preview
+shows it before you commit), set the menu and its prices, buy from the Mercato delle Erbe, the
+fishmonger and a Japanese wholesaler, hire, train and rest the crew, pass the ASL inspection, and
+keep the regulars coming back. Italian by default, English selectable; desktop and phone.
+
+It is the management version of *Izakaya di mezzanotte* (the narrative game), built as a ruleset
+of the [OpenInn](https://github.com/sirmmo/openinn) engine: rooms, furniture, guests and their
+needs, GlassBox rules for the kitchen and the layers. The design is in [BRIEF.md](BRIEF.md).
+
+## Run it
+
+A static page, no build step for the code:
+
+```sh
+node tools/build-pak.mjs           # optional: packs the bought portraits and icons into dist/
+python3 -m http.server 8797 --bind 127.0.0.1
+# http://127.0.0.1:8797/   (?mode=endless, ?preset=relaxed, ?seed=…, ?pak=none)
+```
+
+## How it is put together
+
+| Path | What |
+| --- | --- |
+| `game/` | The ruleset: `izakaya.inn` (the house, phases, layers, rooms, needs), `units.inn`, `menu.inn`, `guests.inn`, `supply.inn` (calendar, ingredients, suppliers, crew), `kitchen.gbx` (GlassBox), the switchable `opt-placement.inn/.gbx`, `opt-inspection.inn`, `opt-occasions.inn`; `look.inn`; `start.json` (the shop as Emi took it over); `bot.plan`; achievements |
+| `js/core.js` | Shared by the page, the tests and tools: files for a set of options, the start, a game wrapper |
+| `js/main.js` | The page: the afternoon (place, move, turn, sell with a preview; menu and prices; suppliers and stock; crew), the night, the report, the guide, options, saves |
+| `js/i18n.js`, `data/glossary.json` | Every word in Italian and English; the Japanese words, glossed |
+| `js/art.js`, `js/pak.js` | Portraits and icons from the packed bought art, or drawn stand-ins |
+| `vendor/openinn/` | The engine as WebAssembly, its 3D view and three.js (`tools/vendor-openinn.sh`) |
+| `models/` | 3D models (`tools/models.py` builds `models/izakaya/` from the free packs) |
+| `sim/` | A Rust crate on the OpenInn checkout next to this repository: a bot plays seasons (`cargo run --release -- season 7 1 2 3`) and the tests |
+| `tests/` | Node tests on the vendored engine; `play.mjs` plays the guided first day in Playwright |
+
+## The engine
+
+Nagori needs OpenInn's business lines (menus and prices, crew, stock as globals, cold storage,
+placement, `move`, forecasts, occasions, inspections of the place), on the `izakaya` branch of
+OpenInn. `sh tools/vendor-openinn.sh ../openinn` builds and copies it.
+
+## Bought art: never in git
+
+GuttyKreum's *The Japan Collection: Portraits* and *Icons* may be used inside the game but not
+redistributed or extracted. `tools/build-pak.mjs` packs the ones `tools/art.json` lists from
+`/srv/games/assets/humble` into `dist/nagori-art.pak` (deflated and scrambled; unpacked in memory,
+never given a URL). `dist/` and `*.pak` are ignored, and `tools/check-staged.sh` (the pre-commit
+hook: `git config core.hooksPath tools/hooks`) refuses them. The page loads the pak from
+`<meta name="nagori-pak-base">` (`dist/` here; `https://packs.fantasymaps.org/nagori/` when
+published). Without it the game draws stand-ins.
+
+## Tests
+
+```sh
+docker run --rm -v $PWD:/w -w /w node:22-slim node --test tests/*.test.mjs    # 18 tests
+(cd sim && cargo test --release)                                               # bot seasons, endless, replays
+docker run --rm --network host -v $PWD:/w -v <node_modules with playwright>:/w/node_modules -w /w \
+  mcr.microsoft.com/playwright:v1.58.0-noble node tests/play.mjs http://127.0.0.1:8797/ phone it shots
+```
+
+## Credits
+
+- 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0 (see `models/izakaya/CREDITS.md`).
+- Kenney (kenney.nl): Furniture Kit, Food Kit, Mini Characters, CC0.
+- GuttyKreum: The Japan Collection: Portraits and Icons (bought; packed, not in this repository).
+- three.js (MIT), openachievements (MIT/Apache-2.0), OpenInn and GlassBox (GPL-3.0-or-later).
+- Achievement badges drawn with DotGothic16 (SIL OFL 1.1).
+
+## Licence
+
+Code: GPL-3.0-or-later. Models made for the game: CC0. Writing: © Marco Montanari.

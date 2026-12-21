@@ -1,0 +1,277 @@
+# Who comes in after midnight. Every guest needs a seat first (the otoshi), then food and drink;
+# drinkers need the toilet; smokers step out under the portico. Noise is company to some and a
+# nuisance to others; heat warms on a cold night but not next to the fryer; smoke and dirt put
+# everyone off; appeal pleases. Happy guests come back as regulars (the Regulars global), and a
+# few of Nagori's regulars from Izakaya di mezzanotte drop in once the place has some.
+#
+# Every guest: Tipsy falls by itself; at 50 (visibly drunk) they are refused alcohol and get loud,
+# which their neighbours dislike. Drinking more never earns anything.
+
+guest nightshift
+    name Turnista di notte
+    weight 3
+    purse 18 34
+    stay 70 110
+    patience 30
+    need Welcome 0 100
+    need Hunger 0.72 55
+    need Thirst 0.48 40
+    need Toilet 0.1 10
+    need Cold 0.06 30 if season autunno inverno
+    need Tipsy -0.2 0
+    fond ochazuke,oden,hojicha,mugicha,tamagoyaki,onigiri 0.04
+    ease Cold 0.4 map Heat atLeast 2
+    dislike map Noise greater 6 0.005
+    dislike map Smoke greater 3 0.005
+    dislike map Heat greater 7 0.004
+    dislike map Dirt greater 8 0.002
+    dislike need Cold atLeast 45 0.003
+    like map Appeal greater 1 0.0015
+    map Noise out 0.2
+    map Dirt out 0.01
+    map Noise out 1.2 if need Tipsy atLeast 50
+    regular Regulars 0.75 0.06 0.3 0.04
+    model character-female-c
+end
+
+guest student
+    name Studenti
+    weight 3
+    purse 12 26
+    stay 80 130
+    patience 25
+    need Welcome 0 100
+    need Hunger 0.56 50
+    need Thirst 0.72 50
+    need Toilet 0.15 10
+    need Cold 0.05 25 if season autunno inverno
+    need Tipsy -0.2 0
+    fond karaage,onigiri,edamame,yuzu,beer,mugicha 0.04
+    ease Cold 0.4 map Heat atLeast 2
+    like map Noise greater 3 0.002
+    dislike map Noise greater 14 0.004
+    dislike map Smoke greater 4 0.004
+    dislike map Heat greater 8 0.004
+    dislike need Cold atLeast 45 0.003
+    map Noise out 0.6
+    map Dirt out 0.02
+    map Noise out 1.2 if need Tipsy atLeast 50
+    regular Regulars 0.75 0.06 0.3 0.04
+    model character-male-e
+end
+
+guest office
+    name Impiegati dopo il lavoro
+    weight 2
+    purse 30 60
+    stay 70 120
+    patience 25
+    need Welcome 0 100
+    need Hunger 0.64 50
+    need Thirst 0.80 55
+    need Toilet 0.15 10
+    need Smoke 0.25 20
+    need Cold 0.05 25 if season autunno inverno
+    need Tipsy -0.2 0
+    fond beer,yakitori,edamame,hiya,karaage,oolong 0.04
+    ease Cold 0.4 map Heat atLeast 2
+    like map Noise greater 2 0.001
+    dislike map Noise greater 12 0.004
+    dislike map Heat greater 7 0.004
+    dislike map Dirt greater 8 0.002
+    dislike need Cold atLeast 45 0.003
+    like map Appeal greater 1 0.0015
+    map Noise out 0.5
+    map Dirt out 0.02
+    map Noise out 1.2 if need Tipsy atLeast 50
+    regular Regulars 0.75 0.06 0.3 0.04
+    model character-male-a
+end
+
+guest couple
+    name Coppia
+    weight 1.4
+    if global ShopAppeal atLeast 0.5
+    purse 45 90
+    stay 90 140
+    patience 30
+    need Welcome 0 100
+    need Hunger 0.64 50
+    need Thirst 0.56 45
+    need Toilet 0.08 10
+    need Cold 0.05 25 if season autunno inverno
+    need Tipsy -0.2 0
+    fond sashimi,saba,tamagoyaki,nurukan,umeshu,yuzu,hojicha 0.05
+    ease Cold 0.4 map Heat atLeast 2
+    dislike map Noise greater 4 0.007
+    dislike map Smoke greater 2 0.006
+    dislike map Heat greater 6 0.004
+    dislike map Dirt greater 5 0.003
+    dislike need Cold atLeast 45 0.003
+    like map Appeal greater 1.5 0.003
+    map Noise out 0.15
+    map Noise out 1.2 if need Tipsy atLeast 50
+    regular Regulars 0.8 0.08 0.3 0.06
+    model character-female-a
+end
+
+guest tourist
+    name Turisti
+    weight 1.5
+    if global Reputation atLeast 8
+    purse 35 75
+    stay 70 110
+    patience 25
+    need Welcome 0 100
+    need Hunger 0.72 55
+    need Thirst 0.56 45
+    need Toilet 0.1 10
+    need Cold 0.05 25 if season autunno inverno
+    need Tipsy -0.2 0
+    fond yakitori,atsukan,oden,sashimi,amazake,hojicha 0.05
+    ease Cold 0.4 map Heat atLeast 2
+    dislike map Noise greater 10 0.004
+    dislike map Smoke greater 3 0.005
+    dislike map Dirt greater 6 0.003
+    dislike need Cold atLeast 45 0.003
+    like map Appeal greater 1 0.0025
+    map Noise out 0.4
+    map Dirt out 0.01
+    map Noise out 1.2 if need Tipsy atLeast 50
+    regular Regulars 0.85 0.03 0.3 0.02
+    model character-male-f
+end
+
+# After a match at the Dall'Ara or a concert: only on those nights (opt-occasions.inn sets Crowd).
+guest crowd
+    name Dopo la partita o il concerto
+    weight 6
+    if global Crowd atLeast 1
+    purse 14 32
+    stay 50 80
+    patience 20
+    need Welcome 0 100
+    need Hunger 0.64 55
+    need Thirst 1.5 60
+    need Toilet 0.18 15
+    need Smoke 0.2 20
+    need Tipsy -0.12 0
+    fond beer,karaage,onigiri,mugicha,yuzu 0.03
+    like map Noise greater 3 0.002
+    dislike map Smoke greater 5 0.003
+    map Noise out 0.9
+    map Dirt out 0.03
+    map Noise out 1.2 if need Tipsy atLeast 50
+    regular Regulars 0.8 0.02 0.3 0.02
+    model character-male-g
+end
+
+# Regulars (joren): guests who came back because they were treated well.
+guest regular
+    name Cliente abituale (joren)
+    weight 0 per Regulars 0.4
+    purse 25 50
+    stay 80 130
+    patience 40
+    need Welcome 0 100
+    need Hunger 0.64 55
+    need Thirst 0.56 45
+    need Toilet 0.1 10
+    need Cold 0.05 25 if season autunno inverno
+    need Tipsy -0.2 0
+    fond ochazuke,saba,atsukan,hojicha,tsukune 0.05
+    ease Cold 0.4 map Heat atLeast 2
+    dislike map Noise greater 8 0.004
+    dislike map Smoke greater 3 0.004
+    dislike need Cold atLeast 45 0.002
+    like map Appeal greater 1 0.002
+    map Noise out 0.3
+    map Noise out 1.2 if need Tipsy atLeast 50
+    regular Regulars 0.7 0.06 0.3 0.12
+    model character-female-e
+end
+
+# ---------- regulars from Izakaya di mezzanotte (cameos) ----------
+
+guest ottavio
+    name Ottavio, dirigente movimento di notte
+    weight 0.05 per Regulars 0.02
+    if global Regulars atLeast 2
+    purse 30 45
+    stay 90 120
+    patience 45
+    need Welcome 0 100
+    need Hunger 0.64 50
+    need Thirst 0.48 45
+    need Toilet 0.08 10
+    need Cold 0.06 35 if season autunno inverno
+    need Tipsy -0.2 0
+    fond atsukan,saba,ochazuke,hojicha 0.08
+    ease Cold 0.5 map Heat atLeast 2
+    dislike map Noise greater 6 0.005
+    dislike need Cold atLeast 45 0.003
+    map Noise out 0.15
+    regular Regulars 0.7 0.1 0.3 0.1
+    model character-male-b
+end
+
+guest midori
+    name Midori, dottoranda di Kanazawa
+    weight 0.05 per Regulars 0.02
+    if global Regulars atLeast 4
+    purse 20 35
+    stay 100 140
+    patience 45
+    need Welcome 0 100
+    need Hunger 0.56 45
+    need Thirst 0.48 45
+    need Toilet 0.08 10
+    need Tipsy -0.2 0
+    fond hojicha,ochazuke,tamagoyaki,mugicha 0.08
+    dislike map Noise greater 5 0.006
+    like map Appeal greater 1 0.002
+    map Noise out 0.1
+    regular Regulars 0.7 0.1 0.3 0.1
+    model character-female-b
+end
+
+guest bruno
+    name Bruno, fonico dei concerti
+    weight 0.05 per Regulars 0.02
+    if global Regulars atLeast 6
+    purse 25 45
+    stay 70 110
+    patience 40
+    need Welcome 0 100
+    need Hunger 0.72 55
+    need Thirst 0.64 50
+    need Toilet 0.12 10
+    need Tipsy -0.2 0
+    fond beer,karaage,onigiri,yuzu 0.08
+    dislike map Noise greater 9 0.004
+    map Noise out 0.3
+    regular Regulars 0.7 0.1 0.3 0.1
+    model character-male-c
+end
+
+guest rosaria
+    name Rosaria, che non dorme mai
+    weight 0.05 per Regulars 0.02
+    if global Regulars atLeast 8
+    purse 20 35
+    stay 100 150
+    patience 50
+    need Welcome 0 100
+    need Hunger 0.48 45
+    need Thirst 0.48 40
+    need Toilet 0.08 10
+    need Cold 0.06 35 if season autunno inverno
+    need Tipsy -0.2 0
+    fond amazake,oden,ochazuke,hojicha 0.08
+    ease Cold 0.5 map Heat atLeast 2
+    dislike map Noise greater 6 0.005
+    like map Appeal greater 1 0.002
+    map Noise out 0.1
+    regular Regulars 0.7 0.1 0.3 0.1
+    model character-female-d
+end

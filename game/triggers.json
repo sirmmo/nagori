@@ -1,0 +1,21 @@
+{
+  "stats": {
+    "nights_opened": { "on": "phase", "where": { "phase": "night" } },
+    "guests_served": { "delta": "stats.served" },
+    "happy_guests": { "delta": "stats.happy" },
+    "euro_taken": { "on": "serve", "add": "price" },
+    "best_reputation": { "best": "global.Reputation" }
+  },
+  "achievements": {
+    "FIRST_WEEK": { "on": "over" },
+    "CLEAN_ASL": { "on": "inspection", "where": { "fine": 0 } },
+    "FULL_HOUSE": { "when": { "guests": ">= 20" } },
+    "REGULARS": { "when": { "global.Regulars": ">= 5" } },
+    "OTTAVIO": { "on": "leave", "where": { "kind": "ottavio", "mood": ">= 0.5" } },
+    "TATAMI": { "when": { "units.zataku": ">= 1", "combos.shoesoff": ">= 1" } },
+    "STREET": { "when": { "units.noren": ">= 1", "units.lantern": ">= 1" } },
+    "TEA": { "night": {}, "tonight": { "served.hojicha": ">= 5" } },
+    "QUIET": { "when": { "combos.quiet": ">= 1" } },
+    "UPSTAIRS": { "when": { "cells.upstairs": ">= 1" } }
+  }
+}

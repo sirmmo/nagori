@@ -1,0 +1,93 @@
+# Positional effects (switchable: "Effetti della posizione"). Where things stand changes how the
+# shop does: these combos, the decor's rules in opt-placement.gbx (appeal, the street front), and
+# the shop's value. Without this file the furniture works the same wherever it stands (the layers
+# of noise, heat and smoke still spread from where things are).
+#
+# Seats: counter_seat window_seat table2 table4 zataku private_table.
+
+# Close to the stations the plates come out hot and quick; far away they cool on the way.
+combo pass
+    name Vicino alla cucina
+    text Within two cells of a cooking station: dishes arrive hot and sooner.
+    at counter_seat window_seat table2 table4 zataku private_table
+    near grill,fryer,odenpot,coldboard 2
+    time 0.8
+    mood 0.03
+end
+
+# By the oden pot or the sake warmer on a cold night.
+combo warm
+    name Al calore della pentola
+    text Next to the oden pot or the sake warmer in autumn and winter: guests warm up.
+    at counter_seat window_seat
+    near odenpot,kandoko 1
+    if global ColdSeason atLeast 1
+    relief 1.1
+    mood 0.04
+end
+
+# Next to the fryer: heat and the smell of oil.
+combo byfryer
+    name Accanto alla friggitrice
+    text Right beside the fryer: hot and greasy. Guests sitting here are less happy.
+    at counter_seat window_seat table2 table4 zataku private_table
+    near fryer 1
+    mood -0.05
+end
+
+# Tables packed side by side: more covers, less comfort.
+combo cramped
+    name Posti stretti
+    text Two or more tables right beside it: more covers in the room, but elbows touch.
+    at table2 table4 zataku private_table
+    near table2,table4,zataku,private_table 1 2
+    mood -0.05
+end
+
+# A corner made quiet by a screen, a plant or a lamp.
+combo quiet
+    name Angolo tranquillo
+    text A screen, plant or lamp beside it and little noise: couples pay a little more here.
+    at table2 zataku private_table counter_seat
+    near screen,plant,andon 1
+    if map Noise less 4
+    price 1.05
+    mood 0.05
+end
+
+# Shoes off at the getabako before the tatami.
+combo shoesoff
+    name Scarpe nella getabako
+    text A shoe cabinet within three cells of the low tables: guests settle in.
+    at zataku private_table
+    near getabako 3
+    mood 0.04
+end
+
+# The kept bottles: a regular's own bottle, with their name on it.
+combo kept
+    name Le bottiglie in serbo
+    text Counter seats within two cells of the kept-bottle shelf: regulars feel at home.
+    at counter_seat
+    near shelf 2
+    price 1.05
+    mood 0.03
+end
+
+# The shop's value: a score from where things stand, worked out by the forecast (the panel
+# shows it while you place, and the change a placement would make).
+score value
+    name Valore del locale
+    seats 6
+    layer Appeal 120
+    entrance Curb 20
+    combo pass 6
+    combo warm 4
+    combo quiet 8
+    combo shoesoff 4
+    combo kept 4
+    combo cramped -10
+    combo byfryer -10
+    visitors 6
+    income 0.5
+end

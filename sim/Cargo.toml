@@ -1,0 +1,16 @@
+[package]
+name = "nagori-sim"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Plays seasons of Nagori (the OpenInn ruleset in ../game) with a bot: balance numbers and tests"
+publish = false
+
+[dependencies]
+# The OpenInn engine, from a checkout next to this repository (branch `izakaya`). CI checks it out
+# there (see .github/workflows/pages.yml).
+openinn = { path = "../../openinn/crates/openinn" }
+serde_json = "1"
+
+[profile.release]
+debug = false

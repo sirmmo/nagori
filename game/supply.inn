@@ -1,0 +1,277 @@
+# The calendar, the ingredients, the three suppliers and the crew.
+#
+# Every ingredient is counted in portions and kept in lots that age; its global (Chicken, Sake...)
+# is the sound stock the kitchen's rules cook from, oldest lot first. Cold ingredients must fit in
+# the fridge or the cold room (units that `chill`): out of the cold they age days faster, and the
+# ASL fines them.
+
+calendar bologna
+    year 2026
+    days 7
+    season autunno Autunno
+    season inverno Inverno
+    season primavera Primavera
+    season estate Estate
+end
+
+# The cold half of the year, as a global for the kitchen's rules (the oden pot cooks oden only
+# then). It has no text: the page does not announce it.
+occasion cold_season
+    every 1
+    if season autunno inverno
+    set ColdSeason 1
+end
+
+# ---------- ingredients (price: a portion's worth) ----------
+
+ingredient chicken
+    name Pollo (coscia)
+    kind carne
+    keeps 2
+    cold 2
+    price 1.8
+    global Chicken
+end
+
+ingredient negi
+    name Cipollotto (negi)
+    kind verdura
+    keeps 5
+    cold 1
+    price 0.25
+    global Negi
+end
+
+ingredient eggs
+    name Uova
+    kind uova
+    keeps 14
+    price 0.6
+    global Eggs
+end
+
+ingredient tofu
+    name Tofu
+    kind tofu
+    keeps 3
+    cold 2
+    price 0.9
+    global Tofu
+end
+
+ingredient daikon
+    name Daikon
+    kind verdura
+    keeps 7
+    price 0.6
+    global Daikon
+end
+
+ingredient greens
+    name Verdure di stagione
+    kind verdura
+    keeps 4
+    cold 1
+    price 0.5
+    global Greens
+end
+
+ingredient mackerel
+    name Sgombro dell'Adriatico
+    kind pesce
+    keeps 2
+    cold 2
+    price 3
+    global Mackerel
+end
+
+ingredient rawfish
+    name Pesce da crudo
+    kind pesce
+    keeps 1
+    cold 1
+    price 4.5
+    global RawFish
+end
+
+ingredient rice
+    name Riso giapponese
+    kind dispensa
+    keeps 120
+    price 0.4
+    global Rice
+end
+
+ingredient dashi
+    name Dashi (kombu e katsuobushi)
+    kind dispensa
+    keeps 90
+    price 0.3
+    global Dashi
+end
+
+ingredient edamame
+    name Edamame surgelati
+    kind dispensa
+    keeps 30
+    price 1
+    global EdamameStock
+end
+
+ingredient tea
+    name Te (hojicha, oolong, orzo)
+    kind bevande
+    keeps 0
+    price 0.5
+    global Tea
+end
+
+ingredient beer
+    name Birra alla spina
+    kind bevande
+    keeps 40
+    price 1.5
+    global Beer
+end
+
+ingredient sake
+    name Sake junmai (1 go)
+    kind bevande
+    keeps 0
+    price 5.5
+    global Sake
+end
+
+ingredient umeshu
+    name Umeshu
+    kind bevande
+    keeps 0
+    price 2.5
+    global Umeshu
+end
+
+ingredient yuzu
+    name Sciroppo di yuzu
+    kind bevande
+    keeps 60
+    price 1.5
+    global Yuzu
+end
+
+ingredient amazake
+    name Amazake
+    kind bevande
+    keeps 10
+    cold 2
+    price 1.5
+    global Amazake
+end
+
+# ---------- suppliers ----------
+
+market erbe
+    name Mercato delle Erbe
+    sells chicken 40
+    sells negi 40
+    sells eggs 60
+    sells tofu 30
+    sells greens 40
+    sells daikon 30 season autunno inverno primavera
+    restock 1
+    vary 0.15
+    text Fresh every afternoon in Via Ugo Bassi: the butcher, the greengrocers and the stall that
+    text makes tofu. Cheap and close.
+end
+
+market pescheria
+    name Pescheria
+    sells mackerel 24
+    sells rawfish 16
+    restock 1
+    vary 0.3
+    text The fishmonger of the Quadrilatero: Adriatic mackerel, and fish fit to eat raw. Prices
+    text move with the catch. It keeps a day or two, and only cold.
+end
+
+market grossista
+    name Grossista giapponese
+    sells rice 150
+    sells dashi 150
+    sells edamame 80
+    sells tea 250
+    sells beer 250
+    sells sake 120
+    sells umeshu 60
+    sells yuzu 60
+    sells amazake 50
+    restock 7
+    vary 0.08
+    text An importer outside Milan: rice, dashi, sake, tea and the rest. It restocks once a week,
+    text and it is not cheap: buy enough.
+end
+
+# ---------- the crew ----------
+
+staff owner
+    name Titolare
+    global Owner
+    crew
+    skill 3 3
+    start 1
+    max 1
+    work Kitchen 0.4
+    work Floor 0.4
+    work Wash 0.2
+    tire 0.22
+    rest 45
+    names Emi
+    text Emi Zanardi runs Nagori: she cooks, serves and washes up. She tires like anyone.
+end
+
+staff cook
+    name Cuoco
+    global Cooks
+    cost 80
+    wage 75
+    max 3
+    crew
+    skill 1 3
+    train 60
+    work Kitchen 0.6
+    tire 0.3
+    rest 45
+    names Davide Giulia Kenji Sara Matteo Yui Lorenzo Chiara
+    text Cooks at the stations: more dishes ready, faster.
+end
+
+staff server
+    name Cameriere
+    global Servers
+    cost 60
+    wage 60
+    max 4
+    crew
+    skill 1 3
+    train 45
+    work Floor 0.7
+    tire 0.3
+    rest 45
+    names Anna Riccardo Haruka Elena Tommaso Sofia Luca Mei
+    text Takes orders and carries plates: more guests served at once.
+end
+
+staff dishwasher
+    name Lavapiatti
+    global Dishwashers
+    cost 50
+    wage 50
+    max 2
+    crew
+    skill 1 2
+    train 35
+    work Wash 0.8
+    tire 0.25
+    rest 45
+    names Ibrahim Marta Paolo Aiko
+    text Washes plates and keeps the kitchen clean: the ASL looks at the dirt.
+end

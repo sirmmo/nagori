@@ -1,0 +1,34 @@
+# The test bot's plan (sim/ and tests/): each afternoon it buys what the menu needs, then works
+# down this list doing what it can afford, keeping some money back. `hire <staff>` takes on a hand.
+# Day 2 on: a red lantern at the door, a table area west of the counter, a fryer in a new kitchen
+# row, a hood over the grill, staff as the room grows, then a zashiki at the back.
+dig 3 0 portico
+build 3 0 lantern
+hire server
+dig 1 1 tables
+dig 1 2 tables
+build 1 1 table2
+build 1 2 table4
+dig 3 3 kitchen
+build 3 3 fryer
+build 4 3 hood
+dig 4 3 kitchen
+build 4 3 hood
+dig 0 1 tables
+build 0 1 plant
+hire cook
+dig 1 3 tables
+build 1 3 table2
+dig 0 2 tables
+build 0 2 screen
+hire dishwasher
+dig 5 3 kitchen
+build 5 3 odenpot
+dig 1 4 zashiki
+dig 1 5 zashiki
+dig 0 4 zashiki
+build 1 4 zataku
+build 0 4 getabako
+build 1 5 andon
+dig 7 1 counter
+build 7 1 window_seat

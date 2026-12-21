@@ -1,0 +1,251 @@
+# Nagori: an izakaya under the porticoes of Via del Pratello, Bologna, open after midnight.
+# An OpenInn ruleset (https://github.com/sirmmo/openinn): rooms you build cell by cell, furniture
+# and stations you place and move, guests with needs, a purse and patience, GlassBox rules for the
+# kitchen, the layers (noise, heat, smoke, dirt, appeal, the street front), the menu and its prices,
+# suppliers, crew, rent and the health inspection.
+#
+# The grid: y = 0 is the street under the portico (Via del Pratello); the shop runs back from it.
+# The game starts from a plan (js/core.js): the doorway at (4, 0), the eight-seat counter on
+# (2..5, 1), the kitchen behind it on (2..5, 2), a toilet at (6, 2).
+#
+# Files: izakaya.inn (this: the house, phases, layers, rooms, needs), units.inn, menu.inn,
+# guests.inn, supply.inn (calendar, ingredients, suppliers, crew), kitchen.gbx (the kitchen and
+# the layers, in GlassBox), and the switchable parts: opt-placement.inn/.gbx (positional effects,
+# the shop's value), opt-inspection.inn (the ASL), opt-occasions.inn (match and concert nights).
+
+inn izakaya
+    name Nagori
+    grid 9 7
+    entrance 4 0 genkan          # the doorway onto the portico, with its noren
+    money Euro
+    reputation Reputation 0.15   # a delighted guest adds 0.15 to the reputation, a furious one takes 0.15 away
+    start Euro 9300
+    start Reputation 4
+    start Plates 40              # clean plates and bowls
+    nights 7                     # the first season: a week of nights
+    guests 18
+    levels 1
+    endless 14 10 2 34           # endless: a wider lease, the floor above, up to 34 guests
+    wall 60                      # an inner wall between two cells
+    door 90
+    pricing 0.35 ease Appeal 0.12   # guests feel dearer prices; appeal makes them forgive more
+    upkeep 110 4                 # every morning: rent and bills, 110 and 4 a cell
+    move 5                       # moving a piece of furniture
+    refund 0.6                   # selling a piece back
+end
+
+# ---------- phases: the afternoon and the night ----------
+
+phase day
+    name Pomeriggio: si prepara
+    build
+    set Open 0
+    # Cooked food does not keep: what is left at closing is thrown away.
+    set Yakitori 0
+    set Tsukune 0
+    set Saba 0
+    set Onigiri 0
+    set Karaage 0
+    set Agedashi 0
+    set Tamagoyaki 0
+    set Oden 0
+    set Ochazuke 0
+    set Edamame 0
+    set Hiyayakko 0
+    set Sashimi 0
+    set Otoshi 0
+    set Kan 0
+    set Plates 40                # washed up in the afternoon
+end
+
+phase night
+    name Notte: aperto dalle 23:30 alle 3:00
+    length 210                   # a tick is a minute
+    open
+    night
+    set Open 1
+    arrive 0.05 per Reputation 0.004    # word of mouth
+    draw Curb 0.006              # and the street front: passers-by under the portico
+end
+
+# ---------- layers (GlassBox maps over the cells) ----------
+
+layer Noise
+    decay 0.3
+    diffuse 0.15
+    max 30
+    colour ff9f1c
+end
+
+# Heat from the grill, the fryer, the oden pot and the sake warmer: pleasant on a cold night
+# near the pot, too much next to the fryer.
+layer Heat
+    decay 0.2
+    diffuse 0.15
+    max 20
+    colour e4572e
+end
+
+# Smoke from the charcoal grill (a hood takes it away) and from the smokers under the portico.
+layer Smoke
+    decay 0.2
+    diffuse 0.2
+    max 20
+    colour 9e9e9e
+end
+
+layer Dirt
+    decay 0.004
+    diffuse 0.03
+    max 40
+    colour 7a5c3a
+end
+
+# Appeal: lanterns, plants, screens, the shelf of kept bottles, the menu board. It lets the
+# shop charge more and draws pickier guests (ShopAppeal is its mean over the shop).
+layer Appeal
+    decay 0.25
+    diffuse 0.15
+    max 4                        # no stacking: a cell holds only so much charm
+    colour f2c14e
+    total ShopAppeal mean
+end
+
+# The street front: what passers-by under the portico see from the doorway (the noren, a red
+# lantern, a window counter); clutter at the door takes it away.
+layer Curb
+    decay 0.3
+    diffuse 0.3
+    max 12
+    colour 4fc3f7
+end
+
+# ---------- rooms (cost per cell) ----------
+
+room genkan
+    name Ingresso (genkan)
+    cost 150
+    colour 9a8a78
+    floor floor-stone
+    text The doorway from the portico: the noren hangs here, a red lantern beside it draws
+    text passers-by. Keep it clear.
+end
+
+room counter
+    name Banco
+    cost 320
+    colour c0844f
+    floor floor-wood
+    text The counter: guests sit facing the kitchen. Close to the stations the food comes hot.
+    finish dark floor-dark 40 Legno scuro
+end
+
+room tables
+    name Sala tavoli
+    cost 280
+    colour b5734a
+    floor floor-wood
+    text Tables for two and four. Groups are loud: a screen or a wall keeps the counter quiet.
+    finish dark floor-dark 40 Legno scuro
+end
+
+room zashiki
+    name Zashiki (tatami)
+    cost 420
+    colour 8fa35a
+    floor floor-tatami
+    text A tatami room: shoes off at the getabako, low tables. Quiet and dear; keep it away
+    text from the fryer.
+end
+
+room kitchen
+    name Cucina
+    cost 360
+    colour d4a72c
+    floor floor-tile
+    text The stations: grill, fryer, oden pot, cold board, sake warmer; the sink and the fridge.
+    text Stations block the way: leave an aisle.
+end
+
+room storage
+    name Dispensa fredda
+    cost 220
+    colour 6f9fb0
+    floor floor-tile
+    text Cold storage: a cold room keeps fish and chicken. Keep it away from the stoves.
+end
+
+room toilet
+    name Bagno
+    cost 300
+    colour 7f8fb0
+    floor floor-tile
+    text Every guest who drinks will need it.
+end
+
+room portico
+    name Sotto il portico
+    cost 60
+    colour 8a7f72
+    floor floor-cobble
+    text Outside under the arcade of Via del Pratello: the smokers' spot (smoking only outside,
+    text by law since 2005), a red lantern, a sign. Smoke drifts in through the doorway.
+end
+
+room upstairs
+    name Sala al piano
+    cost 300
+    colour a5795a
+    floor floor-dark
+    text The floor above (endless): tables and private rooms away from the noise.
+end
+
+room private
+    name Saletta privata
+    cost 450
+    colour 8a6fb0
+    floor floor-tatami
+    text A private tatami room upstairs for groups and couples: quiet, and the dearest seats.
+end
+
+# ---------- needs ----------
+
+# Sitting down: the otōshi (a small welcome dish, charged like the coperto), or just a seat.
+need Welcome
+    name Accoglienza
+    urgent 50
+end
+
+need Hunger
+    name Fame
+    urgent 50
+end
+
+need Thirst
+    name Sete
+    urgent 45
+end
+
+need Toilet
+    name Bagno
+    urgent 70
+end
+
+need Smoke
+    name Sigaretta
+    urgent 65
+end
+
+# Cold: guests come in cold on autumn and winter nights. Hot sake, oden, tea and a seat near the
+# pot warm them; nobody goes looking for it, but it weighs on their mood.
+need Cold
+    name Freddo
+    urgent 1000
+end
+
+# Tipsy: alcohol raises it, time brings it down. At 50 a guest is visibly drunk: by law nobody
+# serves them alcohol again, and they get loud. It is never rewarded.
+need Tipsy
+    name Ebbrezza
+    urgent 1000
+end

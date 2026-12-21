@@ -1,0 +1,351 @@
+# Nagori's menu: the services the seats give. Every dish and drink is on the player's menu (the
+# `menu` command turns it on or off and sets its price); the kitchen (kitchen.gbx) cooks only what
+# is on it. A seat gives a guest a dish they are fond of first, then the first one listed here.
+#
+# Food takes a cooked portion, a clean plate and a server's moment (the Floor the crew provide).
+# Drinks: alcohol and alcohol-free are listed in turn and earn the same margin (price less what
+# the ingredient costs: 3.50 each). Alcohol raises Tipsy; at 50 a guest is visibly drunk and by
+# law nobody serves them alcohol again (`unless`): they get a tea or a soda instead.
+
+# ---------- sitting down ----------
+
+service otoshi
+    name Otoshi (piattino di benvenuto)
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Welcome 100
+    menu OnOtoshi
+    global Otoshi in 1
+    global Floor in 0.5
+    price 3
+    time 2
+end
+
+service sitdown
+    name Si siede
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Welcome 100
+    price 0
+    time 1
+end
+
+# ---------- food ----------
+
+service edamame
+    name Edamame
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Hunger 25
+    menu OnEdamame
+    global Edamame in 1
+    global Plates in 1
+    global Floor in 1
+    price 4
+    time 4
+    map Noise out 0.3
+end
+
+service hiyayakko
+    name Hiyayakko (tofu freddo)
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Hunger 30
+    menu OnHiyayakko
+    global Hiyayakko in 1
+    global Plates in 1
+    global Floor in 1
+    price 5
+    time 5
+    map Noise out 0.3
+end
+
+service yakitori
+    name Yakitori (negima)
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Hunger 35
+    menu OnYakitori
+    global Yakitori in 1
+    global Plates in 1
+    global Floor in 1
+    price 6
+    time 6
+    also Cold -10
+    map Noise out 0.3
+end
+
+service tsukune
+    name Tsukune
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Hunger 35
+    menu OnTsukune
+    global Tsukune in 1
+    global Plates in 1
+    global Floor in 1
+    price 6
+    time 6
+    also Cold -10
+    map Noise out 0.3
+end
+
+service karaage
+    name Karaage
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Hunger 45
+    menu OnKaraage off              # off until its station is built
+    global Karaage in 1
+    global Plates in 1
+    global Floor in 1
+    price 8
+    time 7
+    also Cold -10
+    map Noise out 0.3
+end
+
+service agedashi
+    name Agedashi dofu
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Hunger 35
+    menu OnAgedashi off              # off until its station is built
+    global Agedashi in 1
+    global Plates in 1
+    global Floor in 1
+    price 7
+    time 6
+    also Cold -25
+    map Noise out 0.3
+end
+
+service tamagoyaki
+    name Tamagoyaki
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Hunger 35
+    menu OnTamagoyaki off              # off until its station is built
+    global Tamagoyaki in 1
+    global Plates in 1
+    global Floor in 1
+    price 6
+    time 5
+    map Noise out 0.3
+end
+
+service onigiri
+    name Yaki-onigiri
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Hunger 40
+    menu OnOnigiri
+    global Onigiri in 1
+    global Plates in 1
+    global Floor in 1
+    price 4
+    time 5
+    also Cold -10
+    map Noise out 0.3
+end
+
+service saba
+    name Saba no shioyaki
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Hunger 55
+    menu OnSaba
+    global Saba in 1
+    global Plates in 1
+    global Floor in 1
+    price 10
+    time 8
+    also Cold -15
+    map Noise out 0.3
+end
+
+service sashimi
+    name Sashimi del giorno
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Hunger 50
+    menu OnSashimi
+    global Sashimi in 1
+    global Plates in 1
+    global Floor in 1
+    price 14
+    time 8
+    map Noise out 0.3
+end
+
+service oden
+    name Oden
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Hunger 50
+    menu OnOden off              # off until its station is built
+    if season autunno inverno
+    global Oden in 1
+    global Plates in 1
+    global Floor in 1
+    price 9
+    time 8
+    also Cold -40
+    map Noise out 0.3
+end
+
+service ochazuke
+    name Ochazuke
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Hunger 45
+    menu OnOchazuke off              # off until its station is built
+    global Ochazuke in 1
+    global Plates in 1
+    global Floor in 1
+    price 6
+    time 6
+    also Cold -25
+    map Noise out 0.3
+end
+
+# ---------- drinks ----------
+
+service beer
+    name Nama biru (birra alla spina)
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Thirst 50
+    menu OnBeer
+    unless need Tipsy atLeast 50
+    global Beer in 1
+    global Floor in 1
+    price 5
+    time 4
+    also Tipsy 22
+    map Noise out 0.6
+end
+
+service oolong
+    name Uron-cha (te oolong freddo)
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Thirst 45
+    menu OnOolong
+    global Tea in 1
+    global Floor in 1
+    price 4
+    time 4
+    map Noise out 0.2
+end
+
+service atsukan
+    name Sake atsukan (caldo, 50 gradi)
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Thirst 45
+    menu OnAtsukan
+    unless need Tipsy atLeast 50
+    global Kan in 1
+    global Floor in 1
+    price 9
+    time 6
+    also Tipsy 24
+    also Cold -45
+    map Noise out 0.6
+end
+
+service hojicha
+    name Hojicha (te tostato caldo)
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Thirst 40
+    menu OnHojicha
+    global Tea in 1
+    global Floor in 1
+    price 4
+    time 5
+    also Cold -30
+    map Noise out 0.2
+end
+
+service hiya
+    name Sake hiya (a temperatura ambiente)
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Thirst 45
+    menu OnHiya
+    unless need Tipsy atLeast 50
+    global Sake in 1
+    global Floor in 1
+    price 9
+    time 6
+    also Tipsy 24
+    map Noise out 0.6
+end
+
+service mugicha
+    name Mugicha (te d orzo)
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Thirst 45
+    menu OnMugicha
+    global Tea in 1
+    global Floor in 1
+    price 4
+    time 4
+    map Noise out 0.2
+end
+
+service nurukan
+    name Sake nurukan (tiepido, 40 gradi)
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Thirst 45
+    menu OnNurukan
+    unless need Tipsy atLeast 50
+    global Kan in 1
+    global Floor in 1
+    price 9
+    time 6
+    also Tipsy 24
+    also Cold -30
+    map Noise out 0.6
+end
+
+service yuzu
+    name Soda allo yuzu
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Thirst 50
+    menu OnYuzu
+    global Yuzu in 1
+    global Floor in 1
+    price 5
+    time 4
+    map Noise out 0.2
+end
+
+service umeshu
+    name Umeshu (liquore di prugne)
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Thirst 40
+    menu OnUmeshu
+    unless need Tipsy atLeast 50
+    global Umeshu in 1
+    global Floor in 1
+    price 6
+    time 5
+    also Tipsy 20
+    map Noise out 0.6
+end
+
+service amazake
+    name Amazake (caldo, senza alcol)
+    at counter_seat window_seat table2 table4 zataku private_table
+    need Thirst 40
+    menu OnAmazake
+    global Amazake in 1
+    global Floor in 1
+    price 5
+    time 5
+    also Cold -35
+    map Noise out 0.2
+end
+
+# ---------- the toilet and the portico ----------
+
+service bagno
+    name Il bagno
+    at toilet
+    need Toilet 100
+    price 0
+    time 3
+end
+
+service fumare
+    name Una sigaretta sotto il portico
+    at ashtray
+    need Smoke 100
+    price 0
+    time 5
+    map Smoke out 3 radius 1
+end

@@ -1,0 +1,236 @@
+{
+ "_about": "What tools/models.py builds into models/izakaya/. k: world units per source unit (2.6 for packs in metres; 4 for Kenney's Furniture Kit; 1 for walls and floors, which the look block scales by 4). sx/sz: stretch to this width/depth. fit: the larger of width and depth becomes this. rot: degrees about y.",
+ "models": {
+  "counter": {
+   "src": "vinish-3d/bar-and-pub/pub-bar-counter.glb",
+   "k": 2.6,
+   "sx": 4.0,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "stool": {
+   "src": "vinish-3d/bar-stools-and-counters/wooden-bar-stool-with-back.glb",
+   "k": 2.4,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "table": {
+   "src": "kenney_furniture-kit/Models/GLTF format/table.glb",
+   "k": 6,
+   "sx": 2.6,
+   "sz": 1.9,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "tablebig": {
+   "src": "kenney_furniture-kit/Models/GLTF format/table.glb",
+   "k": 6,
+   "sx": 3.4,
+   "sz": 2.4,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "chair": {
+   "src": "kenney_furniture-kit/Models/GLTF format/chair.glb",
+   "k": 5,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "chabudai": {
+   "src": "vinish-3d/japanese-furniture/round-chabudai-table.glb",
+   "k": 2.8,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "zaisu": {
+   "src": "vinish-3d/japanese-furniture/zaisu-floor-chair.glb",
+   "k": 2.6,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "grill": {
+   "src": "vinish-3d/restaurant-kitchen/char-broiler.glb",
+   "k": 2.6,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "fryer": {
+   "src": "vinish-3d/restaurant-kitchen/twin-basket-fryer.glb",
+   "k": 2.6,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "odenpot": {
+   "src": "vinish-3d/restaurant-kitchen/stock-pot-range.glb",
+   "k": 2.6,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "cabinet": {
+   "src": "kenney_furniture-kit/Models/GLTF format/kitchenCabinet.glb",
+   "k": 4,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "pot": {
+   "src": "vinish-3d/cookware/stockpot.glb",
+   "fit": 1.1,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "kettle": {
+   "src": "vinish-3d/cookware/stovetop-kettle.glb",
+   "fit": 0.9,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "prep": {
+   "src": "vinish-3d/restaurant-kitchen/stainless-prep-table.glb",
+   "k": 2.6,
+   "sx": 3.6,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "board": {
+   "src": "kenney_food-kit/Models/GLB format/cutting-board-japanese.glb",
+   "fit": 1.3,
+   "credit": "Kenney Food Kit, CC0"
+  },
+  "fish": {
+   "src": "kenney_food-kit/Models/GLB format/fish.glb",
+   "fit": 1.0,
+   "credit": "Kenney Food Kit, CC0"
+  },
+  "fridge": {
+   "src": "vinish-3d/restaurant-kitchen/reach-in-refrigerator.glb",
+   "k": 2.6,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "coldroom": {
+   "src": "kenney_furniture-kit/Models/GLTF format/kitchenFridgeLarge.glb",
+   "k": 4.2,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "sink": {
+   "src": "vinish-3d/restaurant-kitchen/three-compartment-sink.glb",
+   "k": 2.6,
+   "sx": 3.6,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "hood": {
+   "src": "vinish-3d/restaurant-kitchen/canopy-extraction-hood.glb",
+   "k": 2.6,
+   "sx": 3.6,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "toilet": {
+   "src": "kenney_furniture-kit/Models/GLTF format/toilet.glb",
+   "k": 4,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "washbasin": {
+   "src": "kenney_furniture-kit/Models/GLTF format/bathroomSink.glb",
+   "k": 4,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "bench": {
+   "src": "kenney_furniture-kit/Models/GLTF format/bench.glb",
+   "k": 4,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "bin": {
+   "src": "kenney_furniture-kit/Models/GLTF format/trashcan.glb",
+   "k": 3,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "plant": {
+   "src": "kenney_furniture-kit/Models/GLTF format/pottedPlant.glb",
+   "k": 4,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "plantsmall": {
+   "src": "kenney_furniture-kit/Models/GLTF format/plantSmall2.glb",
+   "k": 4,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "screen": {
+   "src": "vinish-3d/japanese-furniture/shoji-folding-screen.glb",
+   "fit": 3.4,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "andon": {
+   "src": "vinish-3d/japanese-furniture/andon-paper-lamp.glb",
+   "k": 2.6,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "getabako": {
+   "src": "vinish-3d/japanese-furniture/getabako-shoe-cabinet.glb",
+   "k": 2.6,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "shelf": {
+   "src": "vinish-3d/bar-and-pub/back-bar-shelves.glb",
+   "k": 2.6,
+   "sx": 3.8,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "stairs": {
+   "src": "kenney_furniture-kit/Models/GLTF format/stairs.glb",
+   "fit": 3.8,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "teacup": {
+   "src": "kenney_food-kit/Models/GLB format/cup-tea.glb",
+   "fit": 0.45,
+   "credit": "Kenney Food Kit, CC0"
+  },
+  "bowl": {
+   "src": "kenney_food-kit/Models/GLB format/bowl-broth.glb",
+   "fit": 0.6,
+   "credit": "Kenney Food Kit, CC0"
+  },
+  "maki": {
+   "src": "kenney_food-kit/Models/GLB format/maki-salmon.glb",
+   "fit": 0.35,
+   "credit": "Kenney Food Kit, CC0"
+  },
+  "skewers": {
+   "src": "vinish-3d/japanese-food/yakitori.glb",
+   "fit": 0.9,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "wall": {
+   "src": "kenney_furniture-kit/Models/GLTF format/wall.glb",
+   "k": 1,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "wall-window": {
+   "src": "kenney_furniture-kit/Models/GLTF format/wallWindow.glb",
+   "k": 1,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "wall-door": {
+   "src": "kenney_furniture-kit/Models/GLTF format/wallDoorway.glb",
+   "k": 1,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "wall-entrance": {
+   "src": "kenney_furniture-kit/Models/GLTF format/wallDoorwayWide.glb",
+   "k": 1,
+   "credit": "Kenney Furniture Kit, CC0"
+  },
+  "lantern": {
+   "gen": "lantern"
+  },
+  "noren": {
+   "gen": "noren"
+  },
+  "menuboard": {
+   "gen": "menuboard"
+  },
+  "floor-wood": {
+   "gen": "floor-wood"
+  },
+  "floor-dark": {
+   "gen": "floor-dark"
+  },
+  "floor-tatami": {
+   "gen": "floor-tatami"
+  },
+  "floor-tile": {
+   "gen": "floor-tile"
+  },
+  "floor-stone": {
+   "gen": "floor-stone"
+  },
+  "floor-cobble": {
+   "gen": "floor-cobble"
+  }
+ }
+}

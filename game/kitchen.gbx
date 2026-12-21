@@ -1,0 +1,250 @@
+# Nagori's kitchen and its layers, in plain GlassBox. The units are declared in units.inn.
+#
+# While the doors are open (Open, set by the phases) each station cooks the dishes on the menu
+# (On<Dish>, set by the menu command) a few portions ahead, from the ingredients' globals (the
+# stock, taken from the lots oldest first) and the crew's hands: Kitchen for the stations, Floor
+# for the sake warmer, Wash for the sink. What is cooked and not sold is thrown away in the
+# afternoon (izakaya.inn). Stations give off heat, smoke and dirt as they work.
+
+unitRule cook_yakitori
+    appliesTo grill
+    rate 2
+    global Open atLeast 1
+    global OnYakitori atLeast 1
+    global Yakitori less 2
+    global Kitchen in 1
+    global Chicken in 1
+    global Negi in 0.5
+    global Yakitori out 2
+    map Heat out 1.2 radius 1
+    map Smoke out 1.5
+    map Dirt out 0.15
+end
+
+unitRule cook_tsukune
+    appliesTo grill
+    rate 2
+    global Open atLeast 1
+    global OnTsukune atLeast 1
+    global Tsukune less 2
+    global Kitchen in 1
+    global Chicken in 1
+    global Negi in 0.25
+    global Tsukune out 2
+    map Heat out 1.2 radius 1
+    map Smoke out 1.5
+    map Dirt out 0.15
+end
+
+unitRule cook_saba
+    appliesTo grill
+    rate 2
+    global Open atLeast 1
+    global OnSaba atLeast 1
+    global Saba less 2
+    global Kitchen in 1
+    global Mackerel in 1
+    global Saba out 1
+    map Heat out 1.2 radius 1
+    map Smoke out 1.5
+    map Dirt out 0.15
+end
+
+unitRule cook_onigiri
+    appliesTo grill
+    rate 2
+    global Open atLeast 1
+    global OnOnigiri atLeast 1
+    global Onigiri less 2
+    global Kitchen in 1
+    global Rice in 1
+    global Onigiri out 2
+    map Heat out 1.2 radius 1
+    map Smoke out 1.5
+    map Dirt out 0.15
+end
+
+unitRule cook_karaage
+    appliesTo fryer
+    rate 2
+    global Open atLeast 1
+    global OnKaraage atLeast 1
+    global Karaage less 2
+    global Kitchen in 1
+    global Chicken in 1
+    global Karaage out 2
+    map Heat out 1.2 radius 1
+    map Dirt out 0.25
+    map Noise out 0.3
+end
+
+unitRule cook_agedashi
+    appliesTo fryer
+    rate 2
+    global Open atLeast 1
+    global OnAgedashi atLeast 1
+    global Agedashi less 2
+    global Kitchen in 1
+    global Tofu in 1
+    global Dashi in 0.5
+    global Agedashi out 2
+    map Heat out 1.2 radius 1
+    map Dirt out 0.25
+    map Noise out 0.3
+end
+
+unitRule cook_tamagoyaki
+    appliesTo fryer
+    rate 2
+    global Open atLeast 1
+    global OnTamagoyaki atLeast 1
+    global Tamagoyaki less 2
+    global Kitchen in 1
+    global Eggs in 1
+    global Dashi in 0.25
+    global Tamagoyaki out 2
+    map Heat out 1.2 radius 1
+    map Dirt out 0.25
+    map Noise out 0.3
+end
+
+unitRule cook_oden
+    appliesTo odenpot
+    rate 2
+    global Open atLeast 1
+    global OnOden atLeast 1
+    global Oden less 3
+    global ColdSeason atLeast 1
+    global Kitchen in 1
+    global Daikon in 1
+    global Eggs in 0.5
+    global Dashi in 0.5
+    global Oden out 2
+    map Heat out 0.8 radius 1
+end
+
+unitRule cook_ochazuke
+    appliesTo odenpot
+    rate 2
+    global Open atLeast 1
+    global OnOchazuke atLeast 1
+    global Ochazuke less 2
+    global Kitchen in 1
+    global Rice in 1
+    global Tea in 0.5
+    global Mackerel in 0.25
+    global Ochazuke out 2
+    map Heat out 0.8 radius 1
+end
+
+unitRule cook_edamame
+    appliesTo coldboard
+    rate 2
+    global Open atLeast 1
+    global OnEdamame atLeast 1
+    global Edamame less 2
+    global Kitchen in 1
+    global EdamameStock in 1
+    global Edamame out 2
+    map Dirt out 0.05
+end
+
+unitRule cook_hiyayakko
+    appliesTo coldboard
+    rate 2
+    global Open atLeast 1
+    global OnHiyayakko atLeast 1
+    global Hiyayakko less 2
+    global Kitchen in 1
+    global Tofu in 1
+    global Negi in 0.25
+    global Hiyayakko out 2
+    map Dirt out 0.05
+end
+
+unitRule cook_sashimi
+    appliesTo coldboard
+    rate 2
+    global Open atLeast 1
+    global OnSashimi atLeast 1
+    global Sashimi less 2
+    global Kitchen in 1
+    global RawFish in 1
+    global Sashimi out 1
+    map Dirt out 0.05
+end
+
+unitRule cook_otoshi
+    appliesTo coldboard
+    rate 2
+    global Open atLeast 1
+    global OnOtoshi atLeast 1
+    global Otoshi less 4
+    global Kitchen in 1
+    global Greens in 1
+    global Otoshi out 4
+    map Dirt out 0.05
+end
+
+# The fires stay lit all night: grill and fryer heat round them even when nothing is cooking, the
+# oden pot and the sake warmer keep the seats beside them warm.
+unitRule embers
+    appliesTo grill fryer
+    global Open atLeast 1
+    map Heat out 0.6 radius 1
+end
+
+unitRule simmer
+    appliesTo odenpot kandoko
+    global Open atLeast 1
+    map Heat out 0.7 radius 1
+end
+
+unitRule charcoal
+    appliesTo grill
+    global Open atLeast 1
+    map Smoke out 0.4
+end
+
+# The sake warmer: a server puts flasks of sake in the water bath (nurukan and atsukan).
+unitRule warm_sake
+    appliesTo kandoko
+    rate 2
+    global Open atLeast 1
+    global Kan less 4
+    global Floor in 0.3
+    global Sake in 1
+    global Kan out 1
+end
+
+# The sink: plates come back clean with somebody washing; slowly when nobody has the time.
+unitRule wash
+    appliesTo sink
+    global Open atLeast 1
+    global Plates less 40
+    global Wash in 0.5
+    global Plates out 2
+    map Dirt in 0.6 radius 2
+end
+
+unitRule wash_slowly
+    appliesTo sink
+    rate 4
+    global Open atLeast 1
+    global Plates less 40
+    global Plates out 1
+end
+
+# The hood draws the smoke (and some heat) out of the cells round it.
+unitRule extract
+    appliesTo hood
+    map Smoke in 3 radius 1
+    map Heat in 0.5
+end
+
+# A table of four is a group: chatter round it all night, guests or not.
+unitRule group
+    appliesTo table4
+    global Open atLeast 1
+    map Noise out 0.5 radius 1
+end

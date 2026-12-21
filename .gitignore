@@ -1,0 +1,12 @@
+# Bought art (GuttyKreum portraits and icons), packed from /srv/games/assets/humble by
+# tools/build-pak.mjs. Their licences forbid redistribution: never commit them
+# (tools/check-staged.sh enforces it).
+dist/
+*.pak
+.cache/
+node_modules/
+_site/
+_wavedash/
+shots/
+sim/target/
+test-results/
