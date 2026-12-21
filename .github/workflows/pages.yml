@@ -1,0 +1,45 @@
+# Deploys Nagori to GitHub Pages (https://ingmmo.com/nagori/) when main is pushed.
+# tools/assemble.sh copies the page, code, engine, ruleset, data and models, and points the page at
+# https://packs.fantasymaps.org/nagori/ for the bought 2D art (GuttyKreum portraits and icons),
+# which is never in this repository; without it the game draws stand-ins.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble site
+        run: |
+          sh tools/assemble.sh _site
+          grep -q 'content="https://packs.fantasymaps.org/nagori/"' _site/index.html
+          if [ -f _site/sw.js ]; then sed -i "s/__BUILD__/${GITHUB_SHA::12}/" _site/sw.js; fi
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
