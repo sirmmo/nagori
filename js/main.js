@@ -104,7 +104,7 @@ async function boot() {
   $('loading').hidden = true;
   $('hud').hidden = false;
   frame();
-  window.__nagori = { send, state: () => S, game: () => game, view, setSpeed, setTab, setTool, forecast: (c) => forecast(c), guide: () => guideStep, options: () => options, report: () => report, skipGuide };
+  window.__nagori = { send, state: () => S, game: () => game, view, setSpeed, setTab, setTool, setLevel, setLayer, forecast: (c) => forecast(c), guide: () => guideStep, options: () => options, report: () => report, skipGuide };
   if (!commands && options.guide) startGuide();
   else guideStep = null;
   render();
@@ -148,6 +148,7 @@ async function restart(opts = options, seed = newSeed()) {
   $('log').innerHTML = '';
   S = game.view;
   view.sync(S);
+  setLevel(0);
   frame();
   setTool(null);
   save();
@@ -208,6 +209,7 @@ function send(command, quiet = false) {
     const on = Object.entries(DISH_STATION).filter(([sv, st]) => st === command.unit && S.menu.some((m) => m.service === sv && !m.on)).map(([sv]) => sv);
     for (const sv of on) game.apply({ do: 'menu', service: sv, on: true });
     if (on.length) { S = game.view; version++; save(); render(); toast(t('menuOn', on.map((sv) => plain(N('service', sv))).join(', '))); }
+    if (command.unit === 'stairs') toast(t('stairsBuilt'));
   }
   return true;
 }
@@ -597,6 +599,7 @@ function render(before) {
     pendingReport = false;
     finishReport();
   }
+  renderFloors();
   renderTabs();
   renderPanel();
   renderPreview();
@@ -1109,7 +1112,8 @@ function showHints() {
   if (tool.kind === 'dig') {
     for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
       if (dug.has(`${x},${y},${z}`)) continue;
-      if ([[1, 0], [-1, 0], [0, 1], [0, -1]].some(([dx, dy]) => dug.has(`${x + dx},${y + dy},${z}`))) out.push([x, y]);
+      // Next to a room on this floor, or where stairs from the floor below come out.
+      if (view.landings.has(`${x},${y},${z}`) || [[1, 0], [-1, 0], [0, 1], [0, -1]].some(([dx, dy]) => dug.has(`${x + dx},${y + dy},${z}`))) out.push([x, y]);
     }
   } else if (tool.kind === 'build' || (tool.kind === 'move' && tool.from)) {
     const id = tool.kind === 'build' ? tool.unit : S.units.find((u) => u.x === tool.from[0] && u.y === tool.from[1] && u.z === tool.from[2])?.unit;
@@ -1126,7 +1130,7 @@ function showHints() {
 
 function setLayer(l) {
   layer = l;
-  document.querySelectorAll('#layers button').forEach((b) => b.classList.toggle('on', (b.dataset.layer || null) === (layer || null)));
+  document.querySelectorAll('#layers button[data-layer]').forEach((b) => b.classList.toggle('on', (b.dataset.layer || null) === (layer || null)));
   const lg = document.getElementById('legend');
   if (lg) lg.hidden = !layer;
   showLayer();
@@ -1138,8 +1142,42 @@ function renderLayers() {
     ids.map((id) => {
       const c = catalog.layers.find((l) => l.id === id)?.colour || '#888';
       return `<button data-layer="${id}" class="${layer === id ? 'on' : ''}"><span class="sw" style="background:${c}"></span>${t(`layers.${id}`)}</button>`;
-    }).join('') + `<span id="legend" ${layer ? '' : 'hidden'}>${t('layerLegend')}</span>`;
-  $('layers').onclick = (e) => { const b = e.target.closest('button'); if (b) setLayer(b.dataset.layer || null); };
+    }).join('') + `<span id="legend" ${layer ? '' : 'hidden'}>${t('layerLegend')}</span><span id="floors" hidden></span>`;
+  $('layers').onclick = (e) => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    if (b.dataset.level !== undefined) setLevel(+b.dataset.level); else setLayer(b.dataset.layer || null);
+  };
+}
+
+// ---------- floors (endless: the floor above) ----------
+
+/** The floor shown, and built on: the ground floor or, in endless, the one above the stairs. */
+function setLevel(z) {
+  const levels = S?.grid?.[2] || 1;
+  z = Math.max(0, Math.min(levels - 1, z));
+  if (z !== view.level) {
+    view.setLevel(z);
+    hover = null;
+    view.setHover(null);
+  }
+  renderFloors();
+  showHints();
+  renderPreview();
+  if (layer) showLayer();
+}
+
+function renderFloors() {
+  const el = $('floors');
+  if (!el || !S) return;
+  // Only once there are stairs to go up (endless): before that there is nothing to see above.
+  const stairs = S.units.some((u) => catalog.units.find((k) => k.id === u.unit)?.stairs);
+  const levels = stairs || view.level > 0 ? S.grid?.[2] || 1 : 1;
+  el.hidden = levels <= 1;
+  const key = levels <= 1 ? '' : `${levels}|${view.level}|${getLang()}`;
+  if (el.dataset.key === key) return;
+  el.dataset.key = key;
+  el.innerHTML = levels <= 1 ? '' : [...Array(levels)].map((_, z) => `<button data-level="${z}" id="floor-${z}" class="${view.level === z ? 'on' : ''}">${t(z ? 'floorUp' : 'floorGround')}</button>`).join('');
 }
 
 function setupInput() {
@@ -1191,6 +1229,8 @@ function setupInput() {
     if ((e.key === 'r' || e.key === 'R') && S.build) setTool(tool?.kind === 'turn' ? null : { kind: 'turn' });
     if (e.key === 'q') view.turn(0.15);
     if (e.key === 'e') view.turn(-0.15);
+    if (e.key === 'PageUp') setLevel(view.level + 1);
+    if (e.key === 'PageDown') setLevel(view.level - 1);
   });
 }
 
