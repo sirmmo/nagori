@@ -54,7 +54,8 @@ look nagori
     cast-regular @street character-female-d character-female-e character-male-d
     pin-ottavio
     pin-midori
-    pin-bruno
+    # Bruno mixes sound for concerts: a black band T-shirt, jeans, hair going grey at forty-five.
+    pin-bruno model:character-male-g top:26272b bottom:2c3c55 hair:6f6a64 shoes:222222
     pin-rosaria
     palette-skin f6d5bd efc4a4 efc4a4 e8b895 e3b08c e3b08c d39e78 d39e78 c68a63 b0754f 93603f 7a4c32 5c3825
     palette-hair 1f1b1a 1f1b1a 1f1b1a 2e221c 3b2a20 3b2a20 4a3222 5e3d26 7a5233 9a6a3e c29a5b dcbf86 8a3f22 a8a29a d6d2ca
