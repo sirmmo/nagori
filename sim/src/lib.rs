@@ -204,7 +204,8 @@ pub fn afternoon(g: &mut Game, plan: &[Step], done: &mut [bool]) -> Vec<Event> {
                 g.apply(c.clone())
             }
             Step::Hire(staff) => {
-                if hired || g.money() < RESERVE || g.day < 2 {
+                // A hand is taken on once everything before it in the plan stands.
+                if hired || g.money() < RESERVE || g.day < 2 || done[..i].iter().any(|d| !d) {
                     continue;
                 }
                 hired = true;

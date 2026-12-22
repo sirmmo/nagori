@@ -106,3 +106,23 @@ test('saves replay to the same fingerprint; another seed differs', async () => {
   play(other, 2);
   assert.notEqual(other.fingerprint(), fp);
 });
+
+test('seats are kept all night, and a full house turns guests away at a small cost', async () => {
+  const { play } = await import('./bot.mjs');
+  const g = await newGame({ seed: '1' });
+  assert.ok(g.catalog.inn.turned_away > 0 && g.catalog.inn.turned_away < 0.15 / 2, 'a small cost, under half a bad review');
+  const ev = play(g, 7);
+  const turned = ev.filter((e) => e.type === 'leave' && e.turned);
+  assert.ok(turned.length > 0, 'nobody was turned away in a week');
+  assert.ok(turned.every((e) => e.why === 'no accoglienza to be had'), 'turned away only for want of a seat');
+  assert.equal(g.view.turned, turned.length);
+  // Each guest is served at one seat for the whole visit.
+  const seatOf = new Map();
+  const units = new Map(g.view.units.map((u) => [`${u.x},${u.y},${u.z}`, u.unit]));
+  const holds = new Set(g.catalog.units.filter((u) => u.hold).map((u) => u.id));
+  for (const e of ev.filter((x) => x.type === 'serve' && holds.has(units.get(`${x.x},${x.y},${x.z}`)))) {
+    const k = `${e.x},${e.y},${e.z}`;
+    assert.equal(seatOf.get(e.guest) ?? k, k, `guest ${e.guest} moved`);
+    seatOf.set(e.guest, k);
+  }
+});

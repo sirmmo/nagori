@@ -33,6 +33,7 @@ inn izakaya
     move 5                       # moving a piece of furniture
     refund 0.6                   # selling a piece back
     seating 0.05 100             # choosing a seat: -0.05 a step away, +100 per mood a tick there (guests.inn `sits` adds taste)
+    turned-away 0.02             # a guest turned away at a full house: no review, reputation -0.02 (an unhappy one costs up to 0.15)
 end
 
 # ---------- phases: the afternoon and the night ----------

@@ -39,6 +39,7 @@ fn main() {
                         tally.takings += price;
                         *tally.dishes.entry(service.clone()).or_default() += 1;
                     }
+                    Event::Leave { turned: true, .. } => tally.turned += 1,
                     Event::Leave { mood, why, cause, .. } => {
                         if *mood >= 0.5 {
                             tally.happy += 1;
@@ -70,12 +71,13 @@ fn main() {
         let regs = s.globals.iter().find(|(k, _)| k == "Regulars").map_or(0.0, |x| x.1);
         let f = g.forecast(None).unwrap();
         println!(
-            "  end: {:.0} euro, reputation {rep:.1}, regulars {regs:.1}, {} cells, {} seats, crew {}, value {:?}, {:?}\n",
+            "  end: {:.0} euro, reputation {rep:.1}, regulars {regs:.1}, {} cells, {} seats, crew {}, value {:?}, turned away {}, {:?}\n",
             g.money(),
             s.cells.len(),
             f.seats,
             s.shop.as_ref().unwrap().crew.len(),
             f.scores.first().map(|x| x.total),
+            g.turned,
             g.stats
         );
     }
@@ -87,6 +89,7 @@ struct Tally {
     served: u32,
     happy: u32,
     angry: u32,
+    turned: u32,
     refused: u32,
     takings: f64,
     upkeep: f64,
@@ -99,8 +102,8 @@ struct Tally {
 impl Tally {
     fn report(&self, night: u32, rep: f64, money: f64, last: &mut f64) {
         println!(
-            "  night {night}: {} came, {} served, {} happy, {} unhappy, {} cut off, takings {:.0}, bought {:.0}, rent {:.0}, money {:.0} ({:+.0}), rep {rep:.1}",
-            self.arrived, self.served, self.happy, self.angry, self.refused, self.takings, self.bought, self.upkeep, money, money - *last
+            "  night {night}: {} came, {} served, {} happy, {} unhappy, {} turned away, {} cut off, takings {:.0}, bought {:.0}, rent {:.0}, money {:.0} ({:+.0}), rep {rep:.1}",
+            self.arrived, self.served, self.happy, self.angry, self.turned, self.refused, self.takings, self.bought, self.upkeep, money, money - *last
         );
         if !self.why.is_empty() {
             println!("    unhappy: {:?}", self.why);

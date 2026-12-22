@@ -31,6 +31,7 @@ const fcache = new Map();
 const kinds = new Map(); // guest id -> kind
 let tally = newTally();
 let report = null; // the last night's report, for the accounts tab
+const turnedNights = []; // guests turned away at a full house, night by night (for the advice)
 let guideStep = null;
 let version = 0;
 
@@ -145,6 +146,7 @@ async function restart(opts = options, seed = newSeed()) {
   selected = null;
   tally = newTally();
   report = null;
+  turnedNights.length = 0;
   $('log').innerHTML = '';
   S = game.view;
   view.sync(S);
@@ -217,7 +219,7 @@ function send(command, quiet = false) {
 // ---------- events, the log, the night's tally ----------
 
 function newTally() {
-  return { arrived: 0, served: 0, happy: 0, unhappy: 0, refused: 0, takings: 0, purchases: 0, building: 0, rent: 0, wages: 0, fines: 0,
+  return { arrived: 0, served: 0, happy: 0, unhappy: 0, turned: 0, refused: 0, takings: 0, purchases: 0, building: 0, rent: 0, wages: 0, fines: 0,
     dishes: {}, seats: {}, sad: {}, spent: [], spoiled: [], waste: 0, inspection: null, occasions: [], night: 0, money0: null };
 }
 
@@ -250,6 +252,13 @@ function onEvent(e, before) {
       break;
     }
     case 'leave': {
+      if (e.turned) {
+        // Turned away at a full house: no review, a small cost to the reputation (the engine's).
+        tally.turned++;
+        log(t('turnedLog', plain(N('guest', e.kind))), 'bad');
+        kinds.delete(e.guest);
+        break;
+      }
       const happy = e.mood >= 0.5;
       if (happy) { tally.happy++; tally.spent.push(e.spent); } else {
         tally.unhappy++;
@@ -875,6 +884,7 @@ function finishReport() {
   // Wages: the crew's, paid this morning.
   tally.wages = (S.shop.crew || []).reduce((s, m) => s + (catalog.craft.staff.find((k) => k.id === m.staff)?.wage || 0), 0);
   report = { ...tally };
+  turnedNights.push(report.turned);
   tally = newTally();
   showReport(report);
   checkSeasonEnd();
@@ -923,6 +933,7 @@ function reportHtml(r) {
       <tr><td>${t('came')}</td><td>${r.arrived}</td></tr>
       <tr><td>${t('happy')}</td><td class="ok">${r.happy}</td></tr>
       <tr><td>${t('unhappy')}</td><td class="${r.unhappy ? 'ko' : ''}">${r.unhappy}</td></tr>
+      ${r.turned ? `<tr><td>${t('turned')}</td><td class="ko">${t('turnedCost', r.turned, num(r.turned * (catalog.inn.turned_away || 0), 2))}</td></tr>` : ''}
       <tr><td>${t('served')}</td><td>${r.served}</td></tr>
       ${r.refused ? `<tr><td>${t('cutOff')}</td><td>${r.refused}</td></tr>` : ''}
       <tr><td>${t('waste')}</td><td>${num(r.waste, 0)}</td></tr>
@@ -1055,6 +1066,12 @@ function nextAdvice() {
   const tired = (S.shop.crew || []).find((m) => m.tired > 65);
   if (tired) return en ? `${esc(tired.name)} is worn out: hire help or give a night off in <b>Staff</b>.` : `${esc(tired.name)} è stanca morta: assumi qualcuno o dalle una notte libera in <b>Personale</b>.`;
   const seats = S.units.reduce((s, u) => s + (catalog.units.find((k) => k.id === u.unit)?.seats || 0), 0) - 4; // toilet and ashtray
+  // A full house night after night: guests turned away at the door.
+  const turned = turnedNights.slice(-2);
+  if (turned.length === 2 && turned.every((n) => n >= 3)) {
+    const n = turned[1];
+    return en ? `${n} guests were turned away at the door last night, every seat taken: add seats. In <b>Shop</b>, a <b>Table room</b> with tables, a window counter, or the <b>Zashiki</b>.` : `Ieri sera ${n} ospiti sono stati rimandati alla porta, tutto pieno: servono posti. In <b>Locale</b>, una <b>Sala tavoli</b> con dei tavoli, un banco alla vetrina o lo <b>Zashiki</b>.`;
+  }
   if (seats <= 8 && game.money > 900) return en ? 'Grow: in <b>Shop</b>, add a <b>Table room</b> beside the counter and put tables in it; watch the preview.' : 'Cresci: in <b>Locale</b> aggiungi una <b>Sala tavoli</b> accanto al banco e mettici dei tavoli; guarda l\'anteprima.';
   const crew = (S.shop.crew || []).length;
   if (crew < 2 && seats > 8) return en ? 'More seats need more hands: hire a server in <b>Staff</b>.' : 'Più posti vogliono più mani: assumi un cameriere in <b>Personale</b>.';

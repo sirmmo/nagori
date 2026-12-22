@@ -20,7 +20,8 @@ export function afternoon(g, steps, done) {
   steps.forEach((c, i) => {
     if (done[i]) return;
     const cost = c.do === 'dig' ? g.catalog.rooms.find((r) => r.id === c.room).cost : c.do === 'build' ? g.catalog.units.find((u) => u.id === c.unit).cost : 0;
-    if (c.do === 'hire' && (hired || g.money < RESERVE || g.view.day < 2)) return;
+    // A hand is taken on once everything before it in the plan stands.
+    if (c.do === 'hire' && (hired || g.money < RESERVE || g.view.day < 2 || done.slice(0, i).some((d) => !d))) return;
     if (g.money - cost < RESERVE) return;
     const r = g.apply(c);
     if (!r.error) { done[i] = true; events.push(...r.events); if (c.do === 'hire') hired = true; }
