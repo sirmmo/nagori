@@ -64,4 +64,7 @@ Built by `tools/models.py` from `tools/models.json`.
 - floor-tile
 - floor-stone
 - floor-cobble
+- apron (models/guests/)
+- apron-black (models/guests/)
+- tray (models/guests/)
 

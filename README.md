@@ -30,8 +30,8 @@ python3 -m http.server 8797 --bind 127.0.0.1
 | `js/main.js` | The page: the afternoon (place, move, turn, sell with a preview; menu and prices; suppliers and stock; crew), the night, the report, the guide, options, saves |
 | `js/i18n.js`, `data/glossary.json` | Every word in Italian and English; the Japanese words, glossed |
 | `js/art.js`, `js/pak.js` | Portraits and icons from the packed bought art, or drawn stand-ins |
-| `vendor/openinn/` | The engine as WebAssembly, its 3D view (with `cast.js`: each guest their own model, colours and size, from the seed; `game/look.inn` has the casts and palettes, `models/guests/dress.json` the parts of each model) and three.js (`tools/vendor-openinn.sh`) |
-| `models/` | 3D models (`tools/models.py` builds `models/izakaya/` from the free packs) |
+| `vendor/openinn/` | The engine as WebAssembly, its 3D view (with `cast.js`: each guest their own model, colours and size, from the seed; `crew.js` and `walk.js`: the crew on shift at their stations, carrying trays, walking behind the counter; `game/look.inn` has the casts, palettes and the crew's posts, `models/guests/dress.json` the parts of each model) and three.js (`tools/vendor-openinn.sh`) |
+| `models/` | 3D models (`tools/models.py` builds `models/izakaya/` from the free packs, and the crew's aprons and tray in `models/guests/`) |
 | `sim/` | A Rust crate on the OpenInn checkout next to this repository: a bot plays seasons (`cargo run --release -- season 7 1 2 3`) and the tests |
 | `tests/` | Node tests on the vendored engine; `play.mjs` plays the guided first day in Playwright |
 

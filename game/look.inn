@@ -76,4 +76,33 @@ look nagori
     vary 0.06 0.06 0.08
     wear-glasses aid-glasses head 0:0.107:0.08 0.22 office student regular couple nightshift !character-male-a !character-male-e !character-male-g
     wear-suitcase item-luggage-upright floor -0.32:0:0.05 0.55 tourist
+    # The crew at work (OpenInn's docs/RULES.md, The crew in the view): whoever is on shift, at the
+    # station the engine says they are working, carrying a tray to the guest they serve, clearing a
+    # seat, or waiting at their post. Emi in her green samue and indigo apron, the cooks in white
+    # (or black) under the same apron, the servers in black with a long black apron, the dishwasher
+    # in a work shirt. The aprons and the tray are made by tools/models.py (models/guests/).
+    pin-owner model:character-female-e top:2f5a46 bottom:26272b hair:1f1b1a wear:workapron
+    cast-cook character-male-b character-male-e character-female-e character-female-b character-male-a character-female-d
+    cast-server character-male-d character-female-c character-female-d character-female-b character-male-f
+    cast-dishwasher character-male-b character-male-f character-female-b character-male-a
+    palette-top-cook e9e7e1 f2efe8
+    palette-bottom-cook 26272b 2b334a 3a3c42
+    palette-shoes-cook 222222 3a2a20
+    palette-top-server 1d1d20 26272b
+    palette-bottom-server 1d1d20 26272b
+    palette-shoes-server 222222
+    palette-top-dishwasher 5b6b4a 7d8088 3c3f46 2e3a59
+    palette-bottom-dishwasher 26272b 2b334a 3a3c42
+    wear-workapron apron torso 0:0:0:0:1 1 cook dishwasher
+    wear-waistapron apron-black torso 0:0:0:0:1 1 server
+    carry tray torso 0:0.08:0.27:0:1
+    # Idle, Emi stands behind the counter facing the stools, the servers by her; cooks keep to their
+    # stations, the dishwasher to the sink. A server takes the dish from the stations (the pass) on
+    # the way to a guest; at the counter they hand it over across it.
+    post-owner counter_seat:0.5:0.62:180
+    post-server counter_seat:0.5:0.62:180
+    post-cook grill fryer coldboard odenpot
+    post-dishwasher sink
+    pass coldboard odenpot kandoko
+    serve-counter_seat -0.22:0.62:180 0.22:0.62:180
 end

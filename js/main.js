@@ -24,6 +24,7 @@ let layer = null;
 let speed = 1;
 let timer = null;
 let selected = null; // guest id
+let selectedStaff = null; // crew member id (the snapshot's `staff`)
 let hover = null; // cell or edge under the pointer, while placing
 let base = null; // the forecast of the shop as it is (cached per state)
 let baseKey = '';
@@ -71,6 +72,7 @@ async function boot() {
   try {
     view = new View($('scene'));
     view.setVariety(variedGuests());
+    view.setStaff(crewShown());
   } catch (e) {
     $('loadsub').textContent = t('noWebgl');
     return;
@@ -159,6 +161,13 @@ function variedGuests() {
   try { return localStorage.getItem(VARIED_KEY) !== 'off'; } catch { return true; }
 }
 
+// The crew at work in the scene (OpenInn's view draws whoever is on shift, at what they are
+// doing): on unless the player hid them (fewer people to draw on a slow phone).
+const CREW_KEY = 'nagori:crew-shown';
+function crewShown() {
+  try { return localStorage.getItem(CREW_KEY) !== 'off'; } catch { return true; }
+}
+
 function newSeed() {
   const w = (catalog?.look?.seeds || 'pratello portico noren lanterna oden').split(/\s+/);
   return `${w[Math.floor(Math.random() * w.length)]}-${Math.floor(Math.random() * 9000 + 1000)}`;
@@ -179,6 +188,7 @@ async function restart(opts = options, seed = newSeed()) {
   }
   kinds.clear();
   selected = null;
+  selectedStaff = null;
   tally = newTally();
   report = null;
   turnedNights.length = 0;
@@ -869,14 +879,38 @@ function panelNight(body) {
     <span>${t('happy')}</span><b class="ok">${tally.happy}</b><span></span><span>${t('unhappy')}</span><b class="ko">${tally.unhappy}</b><span></span></div>
     <h3>${t('guestsNow')} (${S.guests.length})</h3>
     <div id="guestList">${S.guests.map((g) => `<div class="gl ${g.id === selected ? 'sel' : ''}" data-guest="${g.id}"><span data-portrait="guest/${g.kind}"></span>
-      <div><b>${rich(N('guest', g.kind))}</b><span class="doing">${doing(g)}</span></div><span class="mood" title="${esc(t('tipStars'))}">${stars(g.mood)}</span></div>`).join('')}</div>`;
+      <div><b>${rich(N('guest', g.kind))}</b><span class="doing">${doing(g)}</span></div><span class="mood" title="${esc(t('tipStars'))}">${stars(g.mood)}</span></div>`).join('')}</div>
+    ${(S.staff || []).length ? `<h3>${t('crewNow')} (${S.staff.length})</h3>
+    <div id="crewList">${S.staff.map((m) => `<div class="gl ${m.id === selectedStaff ? 'sel' : ''}" data-staff="${m.id}"><span data-portrait="${portraitKey(m)}"></span>
+      <div><b>${esc(m.name)}</b><span class="doing">${staffDoing(m)}</span></div></div>`).join('')}</div>` : ''}`;
   body.querySelectorAll('[data-portrait]').forEach((el) => el.replaceWith(portrait(el.dataset.portrait, 28)));
   body.onclick = (e) => {
     const s = e.target.closest('button[data-speed]');
     if (s) { setSpeed(+s.dataset.speed); return; }
     const g = e.target.closest('[data-guest]');
     if (g) select(+g.dataset.guest);
+    const m = e.target.closest('[data-staff]');
+    if (m) selectStaff(+m.dataset.staff);
   };
+}
+
+// What a crew member is doing now, in words (the snapshot's `staff`: a station, a guest, a seat).
+function staffDoing(m) {
+  const unit = m.unit ? N('unit', m.unit) : '';
+  if (m.task === 'work') return t('crewWork', rich(unit));
+  if (m.task === 'serve') {
+    const g = S.guests.find((x) => x.id === m.guest);
+    return t('crewServe', g ? rich(N('guest', g.kind)) : t('crewAGuest'));
+  }
+  if (m.task === 'clear') return t('crewClear', rich(unit));
+  return t('crewIdle');
+}
+
+function selectStaff(id) {
+  selectedStaff = selectedStaff === id ? null : id;
+  selected = null;
+  renderGuestCard();
+  renderPanel();
 }
 
 function doing(g) {
@@ -891,12 +925,23 @@ function doing(g) {
 
 function select(id) {
   selected = selected === id ? null : id;
+  selectedStaff = null;
   renderGuestCard();
   renderPanel();
 }
 
 function renderGuestCard() {
   const card = $('guestCard');
+  const m = S.build ? null : (S.staff || []).find((x) => x.id === selectedStaff);
+  if (m) {
+    card.hidden = false;
+    card.innerHTML = `<h4><span data-p></span>${esc(m.name)}</h4><div class="small">${esc(N('staff', m.staff))} · ${t('skill')} <span class="pips">${'★'.repeat(m.skill)}${'☆'.repeat(5 - m.skill)}</span></div>
+      <div class="small">${staffDoing(m)}</div>
+      <div class="small">${t('tired')} ${num(m.tired, 0)}/100</div><div class="meter ${m.tired > 60 ? 'hot' : ''}"><i style="width:${m.tired}%"></i></div>`;
+    card.querySelector('[data-p]').replaceWith(portrait(portraitKey(m), 32));
+    return;
+  }
+  if (selectedStaff !== null && !S.build && !(S.staff || []).length) selectedStaff = null;
   const g = S.build ? null : S.guests.find((x) => x.id === selected);
   if (!g) { card.hidden = true; return; }
   card.hidden = false;
@@ -1304,8 +1349,9 @@ function updateHover(e) {
 let lastTap = null;
 function click(x, y, touch) {
   if (!S.build) {
-    const g = view.pickGuest(x, y);
-    if (g !== null) select(g);
+    const who = view.pickPerson(x, y);
+    if (who?.staff !== undefined) selectStaff(who.staff);
+    else if (who?.guest !== undefined) select(who.guest);
     return;
   }
   if (!tool) return;
@@ -1370,6 +1416,7 @@ function renderMenu() {
     <button id="mMode">${MODE === 'endless' ? t('season') : t('endless')}</button>
     <button id="mOpts">${t('options')}</button>
     <button id="mVaried">${t(view.varied ? 'variedOn' : 'variedOff')}</button>
+    <button id="mCrew">${t(view.showStaff ? 'crewOn' : 'crewOff')}</button>
     <button id="mLang">${t('language')}</button>
     <button id="mGloss">${t('glossary')}</button>
     <button id="mAch" ${achievements ? '' : 'hidden'}>${t('achievements')}</button>
@@ -1383,6 +1430,13 @@ function renderMenu() {
     view.setVariety(!view.varied);
     try { localStorage.setItem(VARIED_KEY, view.varied ? 'on' : 'off'); } catch { /* not kept */ }
     $('mVaried').textContent = t(view.varied ? 'variedOn' : 'variedOff');
+  };
+  $('mCrew').onclick = () => {
+    view.setStaff(!view.showStaff);
+    try { localStorage.setItem(CREW_KEY, view.showStaff ? 'on' : 'off'); } catch { /* not kept */ }
+    $('mCrew').textContent = t(view.showStaff ? 'crewOn' : 'crewOff');
+    if (!view.showStaff) selectedStaff = null;
+    renderGuestCard();
   };
   $('mLang').onclick = () => { setLang(getLang() === 'it' ? 'en' : 'it'); location.reload(); };
   $('mGloss').onclick = () => { $('menu').hidden = true; showGlossary(); };

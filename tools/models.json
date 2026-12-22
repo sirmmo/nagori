@@ -246,6 +246,18 @@
   },
   "arcade-pier": {
    "gen": "arcade-pier"
+  },
+  "apron": {
+   "gen": "apron",
+   "dir": "guests"
+  },
+  "apron-black": {
+   "gen": "apron-black",
+   "dir": "guests"
+  },
+  "tray": {
+   "gen": "tray",
+   "dir": "guests"
   }
  }
 }

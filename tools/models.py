@@ -316,6 +316,55 @@ def gen_floor(path, base, lines=None, border=None):
     g.glb(path)
 
 
+def slab(g, quad, depth, m):
+    """A flat plate: the four corners of its front face (x, y, z), and its thickness behind (-z)."""
+    P, N, I = [], [], []
+    back = [(x, y, z - depth) for x, y, z in quad]
+    faces = [quad, back[::-1]]
+    for k in range(4):
+        a, b = quad[k], quad[(k + 1) % 4]
+        faces.append([b, a, back[k], back[(k + 1) % 4]])
+    for f in faces:
+        ux, uy, uz = (f[1][i] - f[0][i] for i in range(3))
+        vx, vy, vz = (f[2][i] - f[0][i] for i in range(3))
+        n = (uy * vz - uz * vy, uz * vx - ux * vz, ux * vy - uy * vx)
+        ln = math.sqrt(sum(c * c for c in n)) or 1
+        n = tuple(c / ln for c in n)
+        b0 = len(P)
+        P += f
+        N += [n] * 4
+        I += [b0, b0 + 1, b0 + 2, b0, b0 + 2, b0 + 3]
+    g.parts.append((P, N, I, m))
+
+
+def gen_apron(path, rgb, top=0.075, bottom=-0.1, flare=0.05, half=0.16):
+    """An apron for the crew, worn on the torso bone of Kenney's Mini Characters (in the bone's own
+    units: the hips at 0, the front of the body at z 0.134): a plate from the waist down to the
+    knees, leaning out at the hem so the legs swing behind it, and the ties round the waist."""
+    g = Mesh()
+    cloth = g.mat(rgb, 0.9)
+    z0 = 0.142
+    slab(g, [(-half, bottom, z0 + flare), (half, bottom, z0 + flare), (half, top, z0), (-half, top, z0)], 0.012, cloth)
+    g.box(-0.157, top - 0.022, -0.141, 0.157, top - 0.004, 0.141, cloth)
+    g.glb(path)
+
+
+def gen_tray(path):
+    """A lacquered tray with a bowl and a sake flask, carried in both hands (in the character's
+    own units: Kenney's Mini Characters are 0.67 tall)."""
+    g = Mesh()
+    lacquer = g.mat((0.24, 0.05, 0.04), 0.35)
+    rim = g.mat((0.08, 0.05, 0.04), 0.4)
+    white = g.mat((0.92, 0.9, 0.86), 0.5)
+    blue = g.mat((0.2, 0.28, 0.45), 0.5)
+    g.box(-0.11, 0.0, -0.075, 0.11, 0.01, 0.075, lacquer)
+    for x0, z0, x1, z1 in ((-0.11, -0.075, 0.11, -0.068), (-0.11, 0.068, 0.11, 0.075), (-0.11, -0.075, -0.103, 0.075), (0.103, -0.075, 0.11, 0.075)):
+        g.box(x0, 0.01, z0, x1, 0.02, z1, rim)
+    g.lathe([(0.0, 0.01), (0.022, 0.012), (0.036, 0.03), (0.04, 0.042), (0.0, 0.04)], white, cx=-0.04, cz=0.0)
+    g.lathe([(0.0, 0.01), (0.016, 0.011), (0.02, 0.03), (0.01, 0.055), (0.008, 0.066), (0.0, 0.066)], blue, cx=0.055, cz=0.02)
+    g.glb(path)
+
+
 def gen_arcade_pier(path):
     """A brick pier for the portico, in cells (the look scales it by 4): hidden in the arch's piers,
     it stands alone where an arch does not reach."""
@@ -329,6 +378,10 @@ def gen_arcade_pier(path):
 
 GEN = {
     "arcade-pier": gen_arcade_pier,
+    # The crew's: worn and carried by the characters (models/guests/).
+    "apron": lambda p: gen_apron(p, (0.035, 0.05, 0.13)),
+    "apron-black": lambda p: gen_apron(p, (0.07, 0.07, 0.08), top=0.07, bottom=-0.13, flare=0.06, half=0.165),
+    "tray": gen_tray,
     "lantern": gen_lantern,
     "noren": gen_noren,
     "menuboard": gen_menuboard,
@@ -349,7 +402,8 @@ def main():
     for name, s in spec["models"].items():
         if want and name not in want:
             continue
-        out = os.path.join(OUT, name + ".glb")
+        # `dir`: another folder of models/ (the crew's aprons and tray go with the characters).
+        out = os.path.join(ROOT, "models", s["dir"], name + ".glb") if "dir" in s else os.path.join(OUT, name + ".glb")
         if "gen" in s:
             GEN[s["gen"]](out)
             if s.get("k") or s.get("y"):
@@ -357,7 +411,7 @@ def main():
                 size = wrap(j, {"k": s.get("k", 1), "y": s.get("y", 0), "center": False, "name": name})
                 write_glb(out, j, binc)
             print(f"{name}: generated")
-            credits.setdefault("Made for this game (tools/models.py), CC0", []).append(name)
+            credits.setdefault("Made for this game (tools/models.py), CC0", []).append(f"{name} (models/{s['dir']}/)" if "dir" in s else name)
             continue
         src = os.path.join(ASSETS, s["src"])
         j, binc = read_glb(src)
