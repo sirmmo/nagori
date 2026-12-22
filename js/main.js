@@ -70,6 +70,7 @@ async function boot() {
   $('loadsub').textContent = t('loading');
   try {
     view = new View($('scene'));
+    view.setVariety(variedGuests());
   } catch (e) {
     $('loadsub').textContent = t('noWebgl');
     return;
@@ -92,6 +93,7 @@ async function boot() {
   game = await newGameFrom(seed, commands);
   if (!game) return;
   catalog = game.catalog;
+  view.setSeed(seed);
   await view.load(catalog, (k) => { $('loadbar').style.width = `${Math.round(k * 100)}%`; });
   try { achievements = await startAchievements(catalog.look || {}, catalog); } catch (e) { console.warn('achievements:', e); }
   setupHud();
@@ -150,6 +152,13 @@ async function newGameFrom(seed, commands) {
   }
 }
 
+// Varied guests (OpenInn's view: each guest their own build and colours, from the seed): a
+// setting of the player's, on unless they turned it off.
+const VARIED_KEY = 'nagori:varied-guests';
+function variedGuests() {
+  try { return localStorage.getItem(VARIED_KEY) !== 'off'; } catch { return true; }
+}
+
 function newSeed() {
   const w = (catalog?.look?.seeds || 'pratello portico noren lanterna oden').split(/\s+/);
   return `${w[Math.floor(Math.random() * w.length)]}-${Math.floor(Math.random() * 9000 + 1000)}`;
@@ -163,6 +172,7 @@ async function restart(opts = options, seed = newSeed()) {
   if (!g) return;
   game = g;
   catalog = game.catalog;
+  view.setSeed(seed);
   for (const m of [view.guests, view.cells, view.units, view.walls]) {
     for (const v of m.values()) view.scene.remove(v.obj || v.group);
     m.clear();
@@ -1359,6 +1369,7 @@ function renderMenu() {
     <button id="mNew">${t('newGame')}</button>
     <button id="mMode">${MODE === 'endless' ? t('season') : t('endless')}</button>
     <button id="mOpts">${t('options')}</button>
+    <button id="mVaried">${t(view.varied ? 'variedOn' : 'variedOff')}</button>
     <button id="mLang">${t('language')}</button>
     <button id="mGloss">${t('glossary')}</button>
     <button id="mAch" ${achievements ? '' : 'hidden'}>${t('achievements')}</button>
@@ -1368,6 +1379,11 @@ function renderMenu() {
   $('mNew').onclick = () => { $('menu').hidden = true; if (confirm(t('confirmNew'))) restart(); };
   $('mMode').onclick = () => { location.href = other.href; };
   $('mOpts').onclick = () => { $('menu').hidden = true; showOptions(); };
+  $('mVaried').onclick = () => {
+    view.setVariety(!view.varied);
+    try { localStorage.setItem(VARIED_KEY, view.varied ? 'on' : 'off'); } catch { /* not kept */ }
+    $('mVaried').textContent = t(view.varied ? 'variedOn' : 'variedOff');
+  };
   $('mLang').onclick = () => { setLang(getLang() === 'it' ? 'en' : 'it'); location.reload(); };
   $('mGloss').onclick = () => { $('menu').hidden = true; showGlossary(); };
   $('mAch').onclick = () => { $('menu').hidden = true; achievements?.toggle(); };

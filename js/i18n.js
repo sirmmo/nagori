@@ -179,6 +179,8 @@ const UI = {
   endless: ['Gioca senza fine (piano di sopra)', 'Play endless (the floor above)'],
   season: ['Gioca la prima settimana', 'Play the first week'],
   options: ['Opzioni', 'Options'],
+  variedOn: ['Clienti tutti diversi: sì', 'Varied guests: on'],
+  variedOff: ['Clienti tutti diversi: no', 'Varied guests: off'],
   language: ['English', 'Italiano'],
   saveDownload: ['Scarica il salvataggio', 'Download the save'],
   saveUpload: ['Carica un salvataggio…', 'Load a save…'],
