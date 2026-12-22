@@ -39,6 +39,11 @@ città ti dice, da come se ne va, che cosa hai fatto bene. **Il mattino** arriva
   passa sotto il portico. Prima di confermare, l'anteprima «se lo metti qui» mostra che cosa cambia:
   valore del locale, ospiti a notte, spesa media, incasso stimato, comfort, e gli effetti della
   posizione.
+- **I posti**: chi si siede tiene il suo posto tutta la sera. Chi è solo sceglie il banco, i gruppi
+  i tavoli grandi, i turisti il tatami; quando è tutto pieno, chi arriva viene rimandato alla porta.
+- **Il portico**: è tuo ma fuori dai muri, sotto l'arcata di via del Pratello. Ci vanno il
+  posacenere, la lanterna, una botte per bere in piedi; il fumo se ne va, il rumore arriva ai
+  vicini, d'inverno fa freddo.
 - **Rumore, calore, fumo, sporco, fascino e vista dalla strada** si spargono di casella in casella;
   li vedi come saranno a pieno servizio. Muri, porte e paraventi li fermano.
 - **Il menù e i prezzi**: 12 piatti e 10 bevande, più l'*otōshi*. Chi paga più del giusto è meno
@@ -94,6 +99,12 @@ accounts.
   fryer is miserable, a red lantern by the door draws in the people passing under the portico.
   Before you confirm, the "if you put it here" preview shows what would change: the shop's value,
   guests a night, average spend, estimated takings, comfort, and the effects of the position.
+- **Seats**: a guest who sits down keeps that seat all night. Solo guests pick the counter, groups
+  the big tables, tourists the tatami; when every seat is taken, newcomers are turned away at the
+  door.
+- **The portico** is yours but outside the walls, under the arcade of Via del Pratello: the ashtray,
+  the lantern, a barrel to drink at standing up. The smoke blows away, the noise reaches the
+  neighbours, and in winter it is cold.
 - **Noise, heat, smoke, dirt, appeal and the street front** spread from cell to cell; you see them
   as they will be in full service. Walls, doors and screens stop them.
 - **The menu and its prices**: 12 dishes and 10 drinks, plus the *otōshi*. Guests charged more than

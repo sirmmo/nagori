@@ -9,13 +9,13 @@ page driven through its hook `window.__nagori`, on shops built with the game's o
 | `cover.png` | 1920 × 1080 (16:9) | The cover: the grown shop at night in the game's 3D view (the interface hidden, lamps added over the counter and the kitchen, the red lantern by the door), a noren drawn in CSS with 名残 on it, the title and the subtitle in both languages. No bought art. |
 | `itch-cover.png` | 630 × 500 | The same, closer: the counter, the kitchen, the lantern. |
 | `itch-header.png` | 1920 × 600 (960 × 300 at 2×) | The itch.io page "banner" (Edit theme → Banner image): the title and the noren left, the shop right. `itch-header-960.png` is the same at 960 × 300. Named *header*, not *banner*, so ad blockers leave the files alone (Spezieria's are still `itch-banner*.png`). |
-| `preview.webm` | 1280 × 720, 36.8 s (920 frames at 25 fps), VP8, no sound, 6.1 MB | The title over the shop; a closed afternoon in endless mode (day 13): a table for four previewed ("if you put it here") and placed, a kitchen row dug, a fryer previewed with its heat and placed; the doors open, the night at speed, a guest's card; the morning report; the end card with the address. A drawn pointer shows the clicks, a caption in Italian and English what is shown. |
-| `screenshot-1-place.png` | 1920 × 1080 | The first week, day 4 afternoon: a table for four over the new table room, with the preview card (value +75, takings +58, *Vicino alla cucina*) and the week's goal on the guide line. |
-| `screenshot-2-night.png` | 1920 × 1080 | A night in the grown shop (endless, day 29, 00:15): the counter full, the night panel with the guests, the log, one regular's card with their needs. |
-| `screenshot-3-report.png` | 1920 × 1080 | The morning after: takings, costs, who left happy and who did not, the most ordered, and *Dove ha funzionato e dove no*: the seats that upset guests, why, and what it cost. |
+| `preview.webm` | 1280 × 720, 36.8 s (920 frames at 25 fps), VP8, no sound, 5.6 MB | The title over the shop; a closed afternoon in endless mode (day 16): a table for four previewed ("if you put it here") and placed, a kitchen row dug, a fryer previewed with its heat and placed; the doors open, the night at speed, a guest's card; the morning report; the end card with the address. A drawn pointer shows the clicks, a caption in Italian and English what is shown. |
+| `screenshot-1-place.png` | 1920 × 1080 | The first week, day 4 afternoon: a table for four over the new table room, with the preview card (value +30, *Vicino alla cucina*), the brick arcade of the portico behind and the week's goal on the guide line. |
+| `screenshot-2-night.png` | 1920 × 1080 | A night in the grown shop (endless, day 28, 00:15): every stool taken, guests seated at the tables, the night panel with the guests, the log, one regular's card with their needs. |
+| `screenshot-3-report.png` | 1920 × 1080 | The morning after: takings, costs, who left happy and who did not, who was turned away at the door (full house), the most ordered, and *Dove ha funzionato e dove no*: the seats that upset guests, why, and what it cost. |
 | `screenshot-4-crew.png` | 1920 × 1080 | The crew (Personale): Emi and her hands, skill, tiredness, last night's work, shifts and training, over the kitchen. |
 | `screenshot-5-heat.png` | 1920 × 1080 | The heat layer as it will be in full service: the grill, the fryer and the oden pot warming the kitchen and the counter. |
-| `screenshot-6-upstairs.png` | 1920 × 1080 | Endless, day 42: the floor above (reached by the stairs), the *Piano di sopra* button on, a paper lamp previewed in the private tatami room. |
+| `screenshot-6-upstairs.png` | 1920 × 1080 | Endless, day 43: the floor above (reached by the stairs), the *Piano di sopra* button on, a paper lamp previewed in the private tatami room. |
 | `screenshot-7-phone.png` | 1920 × 1080 | The three phone screens side by side. |
 | `phone-a.png`, `phone-b.png`, `phone-c.png` | 780 × 1688 (390 × 844 at 2×) | On a phone, in English, the first week: the first tap's preview of a table for four; the night; the report (the ASL inspection passed). |
 | `listing.md` | | The store text in Italian and English: title, tagline, short and long descriptions, the respect note, the non-affiliation note, credits, controls, languages, and the classification for each store. |
@@ -25,10 +25,10 @@ The screenshots are in Italian (the game's default) on desktop and in English on
 
 ## Where each goes
 
-**Wavedash** (Developer Portal, the game's page; Nagori has no Wavedash project yet, so it has to be
-created first): cover art `cover.png`; preview video `preview.webm` (16:9); screenshots
-`screenshot-1-place.png` to `screenshot-7-phone.png`, in that order; description, genre and tags
-from `listing.md`.
+**Wavedash** (Developer Portal, the game's page: the project is `j97escdgqngs2a0vkn02ekdcx58mh7kw`,
+in `wavedash.toml`, and `tools/wavedash.sh` pushes the build): cover art `cover.png`; preview video
+`preview.webm` (16:9); screenshots `screenshot-1-place.png` to `screenshot-7-phone.png`, in that
+order; description, genre and tags from `listing.md`.
 
 **itch.io** (Edit game; there is no itch page for Nagori yet): cover image `itch-cover.png`; banner
 (Edit theme → Banner image) `itch-header.png`; the screenshots; the trailer only as a YouTube or
@@ -55,8 +55,9 @@ it, and runs, in order:
 1. **`shops.mjs`** (Node, `node:22-slim`): stages four shops as saves in `store/.raw/` (ignored by
    git), each built by the test bot (`tests/bot.mjs`) working down a plan of the game's own
    commands (dig, build, hire) as the money allows, the nights played out by the engine, on the
-   normal rules: `week` (season, day 4), `mid` (endless, day 13, money put by: the video's),
-   `grown` (endless, day 29), `upper` (endless, day 42, the stairs and the floor above). Each ends on
+   normal rules: `week` (season, day 4, with the money for the table for four the first still
+   places), `mid` (endless, day 16, money put by: the video's), `grown` (endless, day 28), `upper`
+   (endless, day 43, the stairs and the floor above). Each ends on
    an afternoon with the suggested shopping done (waiting, if need be, for the wholesaler's weekly
    restock).
 2. **`art.mjs`**: the covers and banners. The `grown` shop opened with `?pak=none` (no bought art

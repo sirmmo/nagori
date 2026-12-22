@@ -7,8 +7,8 @@
 //   node tools/store/shops.mjs [out dir = store/.raw]     (Node 20+; writes <name>.json per shop)
 //
 // The shops (all on the normal rules, nothing switched off):
-//   week   the first week (season mode), the afternoon of day 4: the counter, a table room, the
-//          lantern under the portico;
+//   week   the first week (season mode), an afternoon from day 4 with money for a table for four:
+//          the counter, a table room, the lantern under the portico;
 //   grown  endless mode, about a month in: tables, a fryer row, a zashiki, the decor;
 //   upper  the same shop later still, with the stairs and the floor above (tables, a private room);
 //   mid    for the video: endless, a fortnight in, a table room begun and money put by.
@@ -27,10 +27,10 @@ const P = (s) => s.trim().split('\n').map((l) => l.split('#')[0].trim().split(/\
   return c;
 });
 
-// The grid: y = 0 is the street under the portico; the doorway is (4, 0), the counter (2..5, 1),
-// the kitchen behind it (2..6, 2), the toilet (6, 1). The plan grows west and back from there.
+// The grid: y = 0 is the portico (outdoors, under the arcade) with the doorway at (4, 0) between
+// its two first cells, the counter (2..5, 1), the kitchen behind it (2..6, 2), the toilet (6, 1).
+// The plan grows west and back from there, and along the arcade.
 const GROUND = P(`
-dig 3 0 portico
 build 3 0 lantern
 hire server
 dig 1 1 tables
@@ -46,6 +46,8 @@ build 4 3 hood
 hire cook
 dig 6 0 portico
 build 6 0 menuboard
+dig 2 0 portico
+build 2 0 standtable
 dig 0 2 tables
 build 0 2 screen
 dig 1 3 tables
@@ -87,7 +89,6 @@ hire server
 // The video's shop: endless, the table room started and the money saved for a table, a new
 // kitchen row and a fryer (the video places them).
 const MID = P(`
-dig 3 0 portico
 build 3 0 lantern
 hire server
 dig 1 1 tables
@@ -150,9 +151,11 @@ export async function stageShops() {
   const options = defaultOptions();
   const out = {};
 
-  // The first week: the afternoon of day 4.
+  // The first week: an afternoon from day 4 with the money for a table for four (the still places
+  // one), the table room dug and still empty.
   const week = await newGame({ mode: 'season', seed: 'pratello-2026', options });
-  const w = grow(week, GROUND, (g) => g.view.day >= 4);
+  const WEEK = GROUND.filter((c) => !(c.do === 'build' && c.unit === 'table4'));
+  const w = grow(week, WEEK, (g) => (g.view.day >= 4 && g.money >= 720) || g.view.day >= 7);
   prepare(week);
   out.week = { save: saveOf(week, options), day: week.view.day, money: week.money, nights: w.nights };
 
