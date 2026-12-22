@@ -108,6 +108,31 @@ unitRule cook_tamagoyaki
     map Noise out 0.3
 end
 
+# ---------- out under the arcade ----------
+
+# The open air carries the smokers' smoke off.
+unitRule open_air
+    appliesTo ashtray standtable
+    map Smoke in 2 radius 1
+end
+
+# Noise out there carries to the windows above: the neighbours complain (a little reputation).
+unitRule neighbours
+    appliesTo ashtray standtable
+    rate 10
+    global Open atLeast 1
+    map Noise greater 5
+    global Reputation in 0.03
+end
+
+# In autumn and winter it is cold out there.
+unitRule outside_cold
+    appliesTo ashtray standtable
+    global Open atLeast 1
+    global ColdSeason atLeast 1
+    map Chill out 3
+end
+
 unitRule cook_oden
     appliesTo odenpot
     rate 2

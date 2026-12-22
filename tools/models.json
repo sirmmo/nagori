@@ -232,6 +232,20 @@
   },
   "floor-cobble": {
    "gen": "floor-cobble"
+  },
+  "standtable": {
+   "src": "vinish-3d/barrels-and-drums/oak-barrel.glb",
+   "k": 2.2,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "arcade-arch": {
+   "src": "vinish-3d/columns-and-arches/brick-arch.glb",
+   "k": 0.336,
+   "sx": 1.0,
+   "credit": "vinish.dev, CC BY 4.0"
+  },
+  "arcade-pier": {
+   "gen": "arcade-pier"
   }
  }
 }

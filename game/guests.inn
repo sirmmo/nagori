@@ -6,8 +6,10 @@
 #
 # Seats: each kind `sits` where it likes (points added when choosing a seat, with the layers they
 # like and dislike there and the walk): alone at the counter, groups at the big tables, tourists
-# on the tatami. Once sat, a guest keeps that seat for the whole visit, so stays are short enough
-# for the seats to turn over (a seat held all night is a seat nobody else can take).
+# on the tatami, a few standing at a barrel under the portico. Once sat, a guest keeps that seat
+# for the whole visit, so stays are short enough for the seats to turn over (a seat held all night
+# is a seat nobody else can take). Out under the portico in autumn and winter it is cold (Chill):
+# guests there get colder and mind it.
 #
 # Every guest: Tipsy falls by itself; at 50 (visibly drunk) they are refused alcohol and get loud,
 # which their neighbours dislike. Drinking more never earns anything.
@@ -37,6 +39,8 @@ guest nightshift
     map Noise out 1.2 if need Tipsy atLeast 50
     regular Regulars 0.75 0.06 0.3 0.04
     sits counter_seat,window_seat 0.6     # alone: the counter
+    ease Cold -0.3 map Chill greater 1   # out under the arcade in winter: colder
+    dislike map Chill greater 1 0.003
     model character-female-c
 end
 
@@ -65,6 +69,9 @@ guest student
     regular Regulars 0.75 0.06 0.3 0.04
     sits table4,zataku 0.6               # a group: a big table
     sits counter_seat 0.2
+    ease Cold -0.3 map Chill greater 1   # out under the arcade in winter: colder
+    dislike map Chill greater 1 0.003
+    sits standtable 0.2
     model character-male-e
 end
 
@@ -78,7 +85,7 @@ guest office
     need Hunger 0.64 50
     need Thirst 0.80 55
     need Toilet 0.15 10
-    need Smoke 0.25 20
+    need Smoke 0.5 40                    # one cigarette under the portico, mid-visit
     need Cold 0.05 25 if season autunno inverno
     need Tipsy -0.2 0
     fond beer,yakitori,edamame,hiya,karaage,oolong 0.04
@@ -95,6 +102,9 @@ guest office
     regular Regulars 0.75 0.06 0.3 0.04
     sits table4 0.5                      # colleagues: a table, or the counter
     sits counter_seat 0.3
+    ease Cold -0.3 map Chill greater 1   # out under the arcade in winter: colder
+    dislike map Chill greater 1 0.003
+    sits standtable 0.3                  # a quick one standing, after work
     model character-male-a
 end
 
@@ -124,6 +134,8 @@ guest couple
     regular Regulars 0.8 0.08 0.3 0.06
     sits table2,private_table 0.6        # a table for two, or the private room
     sits zataku 0.3
+    ease Cold -0.3 map Chill greater 1   # out under the arcade in winter: colder
+    dislike map Chill greater 1 0.003
     model character-female-a
 end
 
@@ -153,6 +165,8 @@ guest tourist
     regular Regulars 0.85 0.03 0.3 0.02
     sits zataku,private_table 0.7        # the tatami, shoes off
     sits table4,table2 0.3
+    ease Cold -0.3 map Chill greater 1   # out under the arcade in winter: colder
+    dislike map Chill greater 1 0.003
     model character-male-f
 end
 
@@ -168,7 +182,7 @@ guest crowd
     need Hunger 0.64 55
     need Thirst 1.5 60
     need Toilet 0.18 15
-    need Smoke 0.2 20
+    need Smoke 0.5 45
     need Tipsy -0.12 0
     fond beer,karaage,onigiri,mugicha,yuzu 0.03
     like map Noise greater 3 0.002
@@ -179,6 +193,9 @@ guest crowd
     regular Regulars 0.8 0.02 0.3 0.02
     sits table4 0.5                      # the gang from the match: the big table
     sits counter_seat,window_seat 0.2
+    ease Cold -0.3 map Chill greater 1   # out under the arcade in winter: colder
+    dislike map Chill greater 1 0.003
+    sits standtable 0.4
     model character-male-g
 end
 
@@ -205,6 +222,8 @@ guest regular
     map Noise out 1.2 if need Tipsy atLeast 50
     regular Regulars 0.7 0.06 0.3 0.12
     sits counter_seat 0.8                # their stool at the counter
+    ease Cold -0.3 map Chill greater 1   # out under the arcade in winter: colder
+    dislike map Chill greater 1 0.003
     model character-female-e
 end
 
@@ -230,6 +249,8 @@ guest ottavio
     map Noise out 0.15
     regular Regulars 0.7 0.1 0.3 0.1
     sits counter_seat 0.8
+    ease Cold -0.3 map Chill greater 1   # out under the arcade in winter: colder
+    dislike map Chill greater 1 0.003
     model character-male-b
 end
 
@@ -251,6 +272,8 @@ guest midori
     map Noise out 0.1
     regular Regulars 0.7 0.1 0.3 0.1
     sits counter_seat,window_seat 0.6
+    ease Cold -0.3 map Chill greater 1   # out under the arcade in winter: colder
+    dislike map Chill greater 1 0.003
     model character-female-b
 end
 
@@ -271,6 +294,8 @@ guest bruno
     map Noise out 0.3
     regular Regulars 0.7 0.1 0.3 0.1
     sits counter_seat 0.6
+    ease Cold -0.3 map Chill greater 1   # out under the arcade in winter: colder
+    dislike map Chill greater 1 0.003
     model character-male-c
 end
 
@@ -294,5 +319,7 @@ guest rosaria
     map Noise out 0.1
     regular Regulars 0.7 0.1 0.3 0.1
     sits counter_seat 0.8
+    ease Cold -0.3 map Chill greater 1   # out under the arcade in winter: colder
+    dislike map Chill greater 1 0.003
     model character-female-d
 end

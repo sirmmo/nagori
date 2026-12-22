@@ -33,4 +33,9 @@ look nagori
     seats-private_table -0.33:0:90:0.05 0.33:0:270:0.05 0:-0.33:0:0.05 0:0.33:180:0.05
     seats-ashtray -0.11:-0.25:0:0.19 0:-0.25:0:0.19 0.11:-0.25:0:0.19
     seats-toilet -0.15:-0.17:0:0.175
+    seats-standtable 0:-0.3::0:stand 0:0.3::0:stand
+    # The portico (outdoor covered): Bologna's brick arcade along the street, a roof overhead.
+    column arcade-pier 1
+    arch arcade-arch 1
+    canopy 8a4a32 1.3
 end

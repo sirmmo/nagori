@@ -4,6 +4,8 @@ Built by `tools/models.py` from `tools/models.json`.
 
 ## vinish.dev, CC BY 4.0
 
+- standtable (vinish-3d/barrels-and-drums/oak-barrel.glb: "Oak Barrel" by vinish.dev, https://vinish.dev/free-3d-models/)
+- arcade-arch (vinish-3d/columns-and-arches/brick-arch.glb: "Brick Arch" by vinish.dev, https://vinish.dev/free-3d-models/)
 - counter (vinish-3d/bar-and-pub/pub-bar-counter.glb)
 - stool (vinish-3d/bar-stools-and-counters/wooden-bar-stool-with-back.glb)
 - chabudai (vinish-3d/japanese-furniture/round-chabudai-table.glb)
@@ -52,6 +54,7 @@ Built by `tools/models.py` from `tools/models.json`.
 
 ## Made for this game (tools/models.py), CC0
 
+- arcade-pier
 - lantern
 - noren
 - menuboard

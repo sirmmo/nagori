@@ -316,7 +316,19 @@ def gen_floor(path, base, lines=None, border=None):
     g.glb(path)
 
 
+def gen_arcade_pier(path):
+    """A brick pier for the portico, in cells (the look scales it by 4): hidden in the arch's piers,
+    it stands alone where an arch does not reach."""
+    g = Mesh()
+    brick = g.mat((0.62, 0.27, 0.18), 0.9)
+    stone = g.mat((0.78, 0.74, 0.66), 0.9)
+    g.box(-0.075, 0.0, -0.075, 0.075, 0.05, 0.075, stone)
+    g.box(-0.06, 0.05, -0.06, 0.06, 1.3, 0.06, brick)
+    g.glb(path)
+
+
 GEN = {
+    "arcade-pier": gen_arcade_pier,
     "lantern": gen_lantern,
     "noren": gen_noren,
     "menuboard": gen_menuboard,

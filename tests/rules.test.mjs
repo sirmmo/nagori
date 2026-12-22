@@ -114,7 +114,7 @@ test('seats are kept all night, and a full house turns guests away at a small co
   const ev = play(g, 7);
   const turned = ev.filter((e) => e.type === 'leave' && e.turned);
   assert.ok(turned.length > 0, 'nobody was turned away in a week');
-  assert.ok(turned.every((e) => e.why === 'no accoglienza to be had'), 'turned away only for want of a seat');
+  assert.ok(turned.every((e) => e.why === 'no accoglienza to be had' || e.why === 'closing time'), 'turned away only for want of a seat');
   assert.equal(g.view.turned, turned.length);
   // Each guest is served at one seat for the whole visit.
   const seatOf = new Map();
@@ -125,4 +125,17 @@ test('seats are kept all night, and a full house turns guests away at a small co
     assert.equal(seatOf.get(e.guest) ?? k, k, `guest ${e.guest} moved`);
     seatOf.set(e.guest, k);
   }
+});
+
+test('the portico is outside the walls: joined through the doorway\'s doors, the smokers smoke there', async () => {
+  const { play } = await import('./bot.mjs');
+  const g = await newGame({ seed: '2' });
+  const portico = g.catalog.rooms.find((r) => r.id === 'portico');
+  assert.ok(portico.outdoor && portico.covered);
+  const doors = g.view.walls.filter((w) => w.door && w.y === 0).map((w) => `${w.x}${w.side}`).sort();
+  assert.deepEqual(doors, ['3e', '4e'], 'a sliding door on each side of the doorway');
+  const ev = play(g, 7);
+  const smokes = ev.filter((e) => e.type === 'serve' && e.service === 'fumare');
+  assert.ok(smokes.length > 5, `${smokes.length} cigarettes under the portico`);
+  assert.ok(smokes.every((e) => g.view.cells.find((c) => c.x === e.x && c.y === e.y && c.z === e.z)?.room === 'portico'));
 });

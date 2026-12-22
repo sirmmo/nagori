@@ -113,6 +113,15 @@ layer Appeal
     total ShopAppeal mean
 end
 
+# Out under the arcade in autumn and winter: the open air, colder the further from a door. Guests
+# there get colder (their Cold grows) and mind it.
+layer Chill
+    decay 0.4
+    diffuse 0.1
+    max 10
+    colour 90caf9
+end
+
 # The street front: what passers-by under the portico see from the doorway (the noren, a red
 # lantern, a window counter); clutter at the door takes it away.
 layer Curb
@@ -187,11 +196,16 @@ end
 
 room portico
     name Sotto il portico
+    outdoor covered                      # the shop's, but outside its walls, under the arcade
     cost 60
     colour 8a7f72
     floor floor-cobble
-    text Outside under the arcade of Via del Pratello: the smokers' spot (smoking only outside,
-    text by law since 2005), a red lantern, a sign. Smoke drifts in through the doorway.
+    text Outside under the arcade of Via del Pratello, between the shop's front and the street: the
+    text smokers' spot (smoking only outside, by law since 2005), a red lantern, a sign, a window
+    text counter, a standing barrel. It joins the shop only through a door: the doorway's sliding
+    text doors let the smoke and the cold in, so keep the ashtray away from them. Out here the
+    text smoke blows away, the noise reaches the windows above, and in winter it is cold (the
+    text arcade keeps the rain off).
 end
 
 room upstairs

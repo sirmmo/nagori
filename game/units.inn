@@ -20,7 +20,7 @@ end
 
 unit window_seat
     name Banco alla vetrina
-    in counter tables
+    in counter tables portico
     cost 520
     seats 2
     hold                                 # a guest keeps their seat here all night
@@ -83,8 +83,19 @@ unit ashtray
     cost 60
     seats 3
     model bench:0:-0.25 bin:0.35:0.15
-    text Smoking only outside: a bench and an ashtray under the arcade. The smoke drifts in through
-    text the doorway if it is next to it.
+    text Smoking only outside: a bench and an ashtray under the arcade. Out here the smoke blows
+    text away; next to a door some of it drifts in.
+end
+
+unit standtable
+    name Botte per bere in piedi (tachinomi)
+    in portico counter
+    cost 220
+    seats 2
+    hold                                 # a guest keeps their place here all night
+    model standtable
+    text A barrel to stand at with a drink and a bite: two places, quick and cheap to add. Under the
+    text portico passers-by see it; in winter it is cold out there.
 end
 
 # ---------- kitchen stations ----------

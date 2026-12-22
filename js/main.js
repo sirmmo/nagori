@@ -109,7 +109,28 @@ async function boot() {
   if (!commands && options.guide) startGuide();
   else guideStep = null;
   render();
+  if (replayNote !== null) {
+    toast(t('replayed', replayNote));
+    replayNote = null;
+    save();
+  }
 }
+
+/** Replays a save's commands one by one on the current rules, skipping those that fail now. */
+function replayLoosely(files, seed, commands) {
+  try {
+    const g = new Game(engine, files, start, { seed, mode: MODE, commands: [] });
+    let skipped = 0;
+    for (const c of commands) if (g.apply(c).error) skipped++;
+    replayNote = skipped;
+    return g;
+  } catch (e) {
+    console.warn('the save does not replay at all:', e.message);
+    return null;
+  }
+}
+
+let replayNote = null; // steps of an old save left out when it was replayed on new rules
 
 async function newGameFrom(seed, commands) {
   const files = await rulesetFiles(async (n) => (await fetch(`game/${n}`)).text(), options);
@@ -117,7 +138,11 @@ async function newGameFrom(seed, commands) {
     return new Game(engine, files, start, { seed, mode: MODE, commands });
   } catch (e) {
     if (commands) {
-      console.warn('the save does not replay:', e.message);
+      // A save from older rules (the seats, the portico outside): played again on these, step by
+      // step, leaving out what no longer fits (a purchase the money no longer covers).
+      console.warn('the save does not replay as it was:', e.message);
+      const g = replayLoosely(files, seed, commands);
+      if (g) return g;
       return new Game(engine, files, start, { seed, mode: MODE });
     }
     $('loadsub').textContent = e.message;
@@ -649,7 +674,7 @@ function renderPanel() {
 }
 
 const CATS = [
-  ['catSeats', ['counter_seat', 'window_seat', 'table2', 'table4', 'zataku', 'private_table']],
+  ['catSeats', ['counter_seat', 'window_seat', 'standtable', 'table2', 'table4', 'zataku', 'private_table']],
   ['catKitchen', ['grill', 'fryer', 'odenpot', 'kandoko', 'coldboard', 'fridge', 'coldroom', 'sink', 'hood']],
   ['catDecor', ['noren', 'lantern', 'menuboard', 'plant', 'screen', 'andon', 'getabako', 'shelf']],
   ['catService', ['toilet', 'ashtray', 'stairs']],
@@ -1045,7 +1070,7 @@ function guideText0(en) {
     case 'place': {
       const portico = S.cells.some((c) => c.room === 'portico' && c.x === 3 && c.y === 0);
       return portico
-        ? (en ? 'Now pick <b>Red lantern</b> and hover the new spot under the portico: the <b>Preview</b> shows more guests a night. Click to place it.' : 'Ora scegli <b>Lanterna rossa</b> e passa sopra il nuovo posto sotto il portico: l\'<b>Anteprima</b> mostra più ospiti a notte. Clicca per metterla.')
+        ? (en ? 'Draw passers-by: pick <b>Red lantern</b> and hover the free spot under the portico, left of the doorway (outside, under the arcade): the <b>Preview</b> shows more guests a night. Click to place it.' : 'Attira i passanti: scegli <b>Lanterna rossa</b> e passa sopra il posto libero sotto il portico, a sinistra dell\'ingresso (fuori, sotto l\'arcata): l\'<b>Anteprima</b> mostra più ospiti a notte. Clicca per metterla.')
         : (en ? 'Draw passers-by: in <b>Shop</b>, pick <b>Under the portico</b> and click the glowing square left of the door to add a spot outside.' : 'Attira i passanti: in <b>Locale</b> scegli <b>Sotto il portico</b> e clicca la casella illuminata a sinistra della porta per aggiungere un posto fuori.');
     }
     case 'menu': return en ? 'Look at the <b>Menu</b>: every dish, its price and what it needs. (Optional.)' : 'Dai un\'occhiata al <b>Menù</b>: ogni piatto, il prezzo e cosa serve. (Facoltativo.)';
@@ -1094,7 +1119,7 @@ function setTool(tl) {
   hover = null;
   if (tl?.kind === 'build') {
     // Show the layer the piece is about: the street front for the door's decor, noise for screens…
-    const l = { lantern: 'Curb', noren: 'Curb', menuboard: 'Curb', window_seat: 'Curb', screen: 'Noise', table4: 'Noise', fryer: 'Heat', grill: 'Smoke', hood: 'Smoke', odenpot: 'Heat', plant: 'Appeal', andon: 'Appeal', shelf: 'Appeal', fridge: 'Heat', coldroom: 'Heat' }[tl.unit];
+    const l = { lantern: 'Curb', noren: 'Curb', menuboard: 'Curb', window_seat: 'Curb', standtable: 'Curb', ashtray: 'Smoke', screen: 'Noise', table4: 'Noise', fryer: 'Heat', grill: 'Smoke', hood: 'Smoke', odenpot: 'Heat', plant: 'Appeal', andon: 'Appeal', shelf: 'Appeal', fridge: 'Heat', coldroom: 'Heat' }[tl.unit];
     if (l && options.placement) setLayer(l);
   }
   if (tab === 'shop') renderPanel();

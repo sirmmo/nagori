@@ -1,9 +1,9 @@
 {
- "_about": "How every game starts (js/core.js, the Rust sim and the tests read this): the plan of the shop as Emi took it over, built free, then the furniture she bought with her savings (paid from the starting 9300 euro). y = 0 is the street.",
+ "_about": "How every game starts (js/core.js, the Rust sim and the tests read this): the plan of the shop as Emi took it over, built free (the doorway at (4, 0) opens onto the portico on both sides through sliding doors: the portico is outdoors), then the furniture she bought with her savings (paid from the starting 9300 euro). y = 0 is the street.",
  "plan": {
   "do": "plan",
   "cells": [
-   { "x": 5, "y": 0, "room": "portico" },
+   { "x": 3, "y": 0, "room": "portico" }, { "x": 5, "y": 0, "room": "portico" },
    { "x": 2, "y": 1, "room": "counter" }, { "x": 3, "y": 1, "room": "counter" },
    { "x": 4, "y": 1, "room": "counter" }, { "x": 5, "y": 1, "room": "counter" },
    { "x": 6, "y": 1, "room": "toilet" },
@@ -11,7 +11,10 @@
    { "x": 4, "y": 2, "room": "kitchen" }, { "x": 5, "y": 2, "room": "kitchen" },
    { "x": 6, "y": 2, "room": "kitchen" }
   ],
-  "walls": [ { "x": 5, "y": 1, "side": "e", "door": true }, { "x": 6, "y": 1, "side": "s", "door": false } ]
+  "walls": [
+   { "x": 3, "y": 0, "side": "e", "door": true }, { "x": 4, "y": 0, "side": "e", "door": true },
+   { "x": 5, "y": 1, "side": "e", "door": true }, { "x": 6, "y": 1, "side": "s", "door": false }
+  ]
  },
  "build": [
   { "do": "build", "x": 2, "y": 1, "unit": "counter_seat" },
