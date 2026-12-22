@@ -38,8 +38,27 @@ python3 -m http.server 8797 --bind 127.0.0.1
 ## The engine
 
 Nagori needs OpenInn's business lines (menus and prices, crew, stock as globals, cold storage,
-placement, `move`, forecasts, occasions, inspections of the place), on the `izakaya` branch of
-OpenInn. `sh tools/vendor-openinn.sh ../openinn` builds and copies it.
+placement, `move`, forecasts, occasions, inspections of the place), now on OpenInn's `main`.
+`sh tools/vendor-openinn.sh ../openinn` builds and copies it.
+
+## Export to Foundry
+
+**Esporta per Foundry… / Export to Foundry…** in the menu (☰) gives a floor of the shop as a
+Foundry VTT scene (a file or a scene code) for the
+[FantasyMaps Map Canvas](https://github.com/openfantasymap/ofm-map-canvas) module, 2.2 or later:
+its rooms, walls, doors, lights and furniture. With theripper93's 3D Canvas the furniture and
+floors come as Nagori's own models. The guests and the crew are not in it.
+
+* **Which models:** only those `game/look.inn` gives an open licence, one `licence-izakaya/<model>`
+  line each, as `models/izakaya/CREDITS.md` says: vinish.dev's (CC BY 4.0, credited), Kenney's
+  (CC0) and those `tools/models.py` makes (CC0). A model without a line never goes out, and the
+  bought 2D art is not a model. `tests/foundry.test.mjs` checks every line against
+  `tools/models.json`.
+* **Where Foundry fetches them:** `model-base` in the look, the public site
+  (https://ingmmo.com/nagori/), wherever the game is played, Wavedash too.
+* **The code:** OpenInn's `foundry.js` and `ofm-scene.js` (vendored); the dialog in `js/main.js`.
+  The engine's reader cuts look lines at `//`, so `exportLook` in `js/core.js` reads the licence
+  and `model-base` lines from `game/look.inn` itself, URLs and all.
 
 ## Bought art: never in git
 

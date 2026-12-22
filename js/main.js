@@ -4,10 +4,12 @@
 // night, the guide, the options, saves and the two languages.
 
 import { View, cellCenter } from '../vendor/openinn/view.js';
-import { Game, engineFrom, rulesetFiles, defaultOptions, withPreset, OPTIONS, stockOf, suggestedShopping, DISH_NEEDS, DISH_STATION } from './core.js';
+import { Game, engineFrom, rulesetFiles, exportLook, defaultOptions, withPreset, OPTIONS, stockOf, suggestedShopping, DISH_NEEDS, DISH_STATION } from './core.js';
 import { t, getLang, setLang, nameOf, textOf } from './i18n.js';
 import { loadArt, portrait, icon, artPacks } from './art.js';
 import { startAchievements } from './achievements.js';
+import { toFoundryScene } from '../vendor/openinn/foundry.js';
+import { sceneCode, sceneFile, sceneFileName, sceneSummary } from '../vendor/openinn/ofm-scene.js';
 
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
@@ -109,7 +111,7 @@ async function boot() {
   $('loading').hidden = true;
   $('hud').hidden = false;
   frame();
-  window.__nagori = { send, state: () => S, game: () => game, view, setSpeed, setTab, setTool, setLevel, setLayer, forecast: (c) => forecast(c), guide: () => guideStep, options: () => options, report: () => report, skipGuide };
+  window.__nagori = { send, foundry: showFoundry, state: () => S, game: () => game, view, setSpeed, setTab, setTool, setLevel, setLayer, forecast: (c) => forecast(c), guide: () => guideStep, options: () => options, report: () => report, skipGuide };
   if (!commands && options.guide) startGuide();
   else guideStep = null;
   render();
@@ -1420,6 +1422,7 @@ function renderMenu() {
     <button id="mLang">${t('language')}</button>
     <button id="mGloss">${t('glossary')}</button>
     <button id="mAch" ${achievements ? '' : 'hidden'}>${t('achievements')}</button>
+    <button id="mFoundry">${t('foundry')}</button>
     <button id="mSave">${t('saveDownload')}</button>
     <button id="mLoad">${t('saveUpload')}</button>
     <button id="mCred">${t('credits')}</button>`;
@@ -1448,8 +1451,57 @@ function renderMenu() {
     a.download = `nagori-${MODE}-${game.save().seed}.json`;
     a.click();
   };
+  $('mFoundry').onclick = () => { $('menu').hidden = true; showFoundry(view.level || 0); };
   $('mLoad').onclick = () => { $('menu').hidden = true; $('loadFile').click(); };
   $('mCred').onclick = () => { $('menu').hidden = true; showCredits(); };
+}
+
+// ---------- Export to Foundry: a floor of the shop as a Foundry VTT scene ----------
+// vendor/openinn/foundry.js makes the scene (format ofm-scene/1, for the FantasyMaps Map Canvas
+// module); only the models game/look.inn gives an open licence go in its 3d block. Foundry fetches
+// them from model-base (the public site), wherever the game is played.
+
+let foundryLook = null;
+
+async function showFoundry(level) {
+  if (!foundryLook) {
+    try { foundryLook = exportLook(await (await fetch('game/look.inn')).text()); } catch { foundryLook = {}; }
+  }
+  const floors = [...new Set(S.cells.map((c) => c.z ?? 0))].sort((a, b) => a - b);
+  if (!floors.includes(level)) level = floors[0] ?? 0;
+  const cat = { ...catalog, look: { ...catalog.look, ...foundryLook } };
+  const u = new URL(location.href);
+  u.searchParams.set('seed', game.save().seed);
+  let scene;
+  try {
+    scene = toFoundryScene(S, cat, { level, link: u.href, base: foundryLook['model-base'] || new URL('.', location.href).href });
+  } catch (e) {
+    console.warn('foundry:', e);
+    toast(t('foundryNothing'));
+    return;
+  }
+  const n = sceneSummary(scene);
+  const pick = floors.length > 1
+    ? `<div class="opt"><label for="fLevel">${t('foundryLevel')}</label><select id="fLevel">${floors.map((z) => `<option value="${z}"${z === level ? ' selected' : ''}>${t(z ? 'floorUp' : 'floorGround')}</option>`).join('')}</select></div>`
+    : '';
+  modal(`<h2>${t('foundryTitle')}</h2><p class="hint">${t('foundryIntro')}</p>${pick}
+    <p class="small" id="fSummary">${t('foundrySummary', n.size, n.walls, n.doors, n.lights, scene['3d']?.models.length ?? 0)}</p>
+    <textarea id="fCode" rows="3" readonly aria-label="${t('foundryCode')}">…</textarea>
+    <div class="actions"><button class="primary" id="fFile">${t('foundryFile')}</button><button class="btn" id="fCopy">${t('foundryCopy')}</button></div>
+    <p class="hint">${t('foundryHow')}</p>
+    <div class="actions"><button class="btn" id="mClose">${t('close')}</button></div>`);
+  $('mClose').onclick = closeModal;
+  if ($('fLevel')) $('fLevel').onchange = (e) => showFoundry(+e.target.value);
+  $('fFile').onclick = () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([sceneFile(scene)], { type: 'application/json' }));
+    a.download = sceneFileName(scene);
+    a.click();
+  };
+  $('fCopy').onclick = async () => {
+    try { await navigator.clipboard.writeText($('fCode').value); toast(t('foundryCopied')); } catch { $('fCode').select(); toast(t('foundrySelect')); }
+  };
+  $('fCode').value = await sceneCode(scene);
 }
 
 function modal(html) {

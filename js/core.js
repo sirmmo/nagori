@@ -63,6 +63,24 @@ export async function rulesetFiles(read, options) {
   return Promise.all(names.map(async (n) => [n, transform(n, await read(n), options)]));
 }
 
+/**
+ * The look's lines for Export to Foundry (licence-<folder>/<model> and model-base), read from
+ * game/look.inn's own text. The engine's reader ends a line at `//` (as a comment), which cuts
+ * their URLs short in catalog.look; here only `#` starts a comment.
+ */
+export function exportLook(text) {
+  const out = {};
+  let inLook = false;
+  for (const raw of String(text).split('\n')) {
+    const line = raw.replace(/(^|\s)#.*$/, '').trim();
+    if (/^look\s/.test(line)) { inLook = true; continue; }
+    if (line === 'end') { inLook = false; continue; }
+    const m = inLook && /^(licence-\S+|model-base)\s+(.+)$/.exec(line);
+    if (m) out[m[1]] = m[2].replace(/\s+/g, ' ');
+  }
+  return out;
+}
+
 /** The opening commands, from game/start.json: the plan, then the furniture. */
 export function startCommands(start) {
   return [start.plan, ...start.build];

@@ -7,7 +7,7 @@ description = "Plays seasons of Nagori (the OpenInn ruleset in ../game) with a b
 publish = false
 
 [dependencies]
-# The OpenInn engine, from a checkout next to this repository (branch `izakaya`). CI checks it out
+# The OpenInn engine, from a checkout next to this repository (branch main). CI checks it out
 # there (see .github/workflows/pages.yml).
 openinn = { path = "../../openinn/crates/openinn" }
 serde_json = "1"

@@ -105,4 +105,64 @@ look nagori
     post-dishwasher sink
     pass coldboard odenpot kandoko
     serve-counter_seat -0.22:0.62:180 0.22:0.62:180
+    # Export to Foundry (OpenInn's docs/RULES.md, Export to Foundry): each model's licence, one line
+    # a model (licence-<folder>/<model> <CC0 | CC-BY-4.0> <credit>), as models/izakaya/CREDITS.md
+    # and tools/models.json say. Only these go out to Foundry; a model without a line never does,
+    # and the bought 2D art (GuttyKreum portraits and icons) is not a model and is never exported.
+    # Foundry fetches the models from the public site, wherever the game is played (Wavedash too).
+    licence-izakaya/counter CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/stool CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/chabudai CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/zaisu CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/grill CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/fryer CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/odenpot CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/pot CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/kettle CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/prep CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/fridge CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/sink CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/hood CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/screen CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/andon CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/getabako CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/shelf CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/skewers CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/standtable CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/arcade-arch CC-BY-4.0 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+    licence-izakaya/table CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/tablebig CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/chair CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/cabinet CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/coldroom CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/toilet CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/washbasin CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/bench CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/bin CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/plant CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/plantsmall CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/stairs CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/wall CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/wall-window CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/wall-door CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/wall-entrance CC0 Kenney's Furniture Kit (https://kenney.nl), CC0
+    licence-izakaya/board CC0 Kenney's Food Kit (https://kenney.nl), CC0
+    licence-izakaya/fish CC0 Kenney's Food Kit (https://kenney.nl), CC0
+    licence-izakaya/teacup CC0 Kenney's Food Kit (https://kenney.nl), CC0
+    licence-izakaya/bowl CC0 Kenney's Food Kit (https://kenney.nl), CC0
+    licence-izakaya/maki CC0 Kenney's Food Kit (https://kenney.nl), CC0
+    licence-izakaya/lantern CC0 Made for Nagori (https://github.com/sirmmo/nagori, tools/models.py), CC0
+    licence-izakaya/noren CC0 Made for Nagori (https://github.com/sirmmo/nagori, tools/models.py), CC0
+    licence-izakaya/menuboard CC0 Made for Nagori (https://github.com/sirmmo/nagori, tools/models.py), CC0
+    licence-izakaya/floor-wood CC0 Made for Nagori (https://github.com/sirmmo/nagori, tools/models.py), CC0
+    licence-izakaya/floor-dark CC0 Made for Nagori (https://github.com/sirmmo/nagori, tools/models.py), CC0
+    licence-izakaya/floor-tatami CC0 Made for Nagori (https://github.com/sirmmo/nagori, tools/models.py), CC0
+    licence-izakaya/floor-tile CC0 Made for Nagori (https://github.com/sirmmo/nagori, tools/models.py), CC0
+    licence-izakaya/floor-stone CC0 Made for Nagori (https://github.com/sirmmo/nagori, tools/models.py), CC0
+    licence-izakaya/floor-cobble CC0 Made for Nagori (https://github.com/sirmmo/nagori, tools/models.py), CC0
+    licence-izakaya/arcade-pier CC0 Made for Nagori (https://github.com/sirmmo/nagori, tools/models.py), CC0
+    licence-guests/apron CC0 Made for Nagori (https://github.com/sirmmo/nagori, tools/models.py), CC0
+    licence-guests/apron-black CC0 Made for Nagori (https://github.com/sirmmo/nagori, tools/models.py), CC0
+    licence-guests/tray CC0 Made for Nagori (https://github.com/sirmmo/nagori, tools/models.py), CC0
+    model-base https://ingmmo.com/nagori/
 end

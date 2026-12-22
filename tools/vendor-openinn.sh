@@ -1,9 +1,10 @@
 #!/bin/sh
-# Copies the OpenInn engine (https://github.com/sirmmo/openinn, branch `izakaya` until it is
-# merged) into vendor/openinn/: the engine compiled to WebAssembly (openinn.wasm), its JavaScript
-# wrapper (engine.js), the 3D view (view.js; cast.js: who each guest looks like; crew.js and walk.js:
-# where the crew work and how they walk there) with three.js
-# and its loaders, the licences; and notes the version and commit in vendor/openinn/VERSION.
+# Copies the OpenInn engine (https://github.com/sirmmo/openinn, branch main) into vendor/openinn/:
+# the engine compiled to WebAssembly (openinn.wasm), its JavaScript wrapper (engine.js), the 3D
+# view (view.js; cast.js: who each guest looks like; crew.js and walk.js: where the crew work and
+# how they walk there) with three.js and its loaders, Export to Foundry (foundry.js: a level of the
+# inn as a Foundry VTT scene; ofm-scene.js: the scene format, codes and files), the licences; and
+# notes the version and commit in vendor/openinn/VERSION.
 #   sh tools/vendor-openinn.sh [path to an openinn checkout]   (default: ../openinn, or $OPENINN)
 # It builds the WebAssembly with that checkout's cargo profile `wasm` (Rust with the
 # wasm32-unknown-unknown target). Nagori changes nothing in vendor/: change the engine there, and
@@ -17,7 +18,8 @@ dst=vendor/openinn
 rm -rf "$dst"
 mkdir -p "$dst/jsm/loaders" "$dst/jsm/utils"
 cp "$src/target/wasm32-unknown-unknown/wasm/openinn_web.wasm" "$dst/openinn.wasm"
-cp "$src/web/js/engine.js" "$src/web/js/view.js" "$src/web/js/cast.js" "$src/web/js/crew.js" "$src/web/js/walk.js" "$src/LICENSE" "$dst/"
+cp "$src/web/js/engine.js" "$src/web/js/view.js" "$src/web/js/cast.js" "$src/web/js/crew.js" "$src/web/js/walk.js" \
+  "$src/web/js/foundry.js" "$src/web/js/ofm-scene.js" "$src/LICENSE" "$dst/"
 cp "$src/web/vendor/three.module.min.js" "$src/web/vendor/three-LICENSE.txt" "$dst/"
 cp "$src/web/vendor/jsm/loaders/GLTFLoader.js" "$dst/jsm/loaders/"
 cp "$src/web/vendor/jsm/utils/"*.js "$dst/jsm/utils/"
