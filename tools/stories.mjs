@@ -15,6 +15,8 @@
 //  - the first nights are not written by hand: Ottavio's and Midori's first visits are beats like
 //    the others, and the first nights ask the shop for who should come (nights.json `expect`);
 //  - Bruno and Rosaria first come from the fourth night, and Rosaria a little earlier in the night;
+//  - on the first two nights only their own talk is overheard (the rest waits for the third), so the
+//    first nights stay the shop's to learn;
 //  - the visit's scenes are read when the player chooses (or at closing, or in the morning), not
 //    as the guest orders: what a scene's choice orders (`wants`, a sake's temperature) does not reach
 //    the shop; what it gives on the house (`free`) does, as a treat;
@@ -64,7 +66,8 @@ for (const who of REGULARS) {
   // Rosaria comes in a little earlier than in Izakaya (at 1:20–2:00, not 2:00–2:15): by then
   // Nagori's counter is full, and her talks need a seat beside someone
   if (who === 'rosaria') arc.at = [110, 150];
-  for (const cv of f.conversations || []) cv.weeks = weeks(cv.weeks);
+  // the regulars' talk with others waits for the third night: the first two are the shop's to learn
+  for (const cv of f.conversations || []) { cv.weeks = weeks(cv.weeks); cv.needs = [...(cv.needs || []), 'night:>=3']; }
   f.conversations = (f.conversations || []).filter((cv) => !OUTSIDERS.some((o) => cv.id.includes(o)));
   people[who] = stamp(f, `${f.person.name.en}: a regular of Nagori's (Izakaya di mezzanotte's ${who}.json, the week windows on Nagori's calendar).`);
 }
@@ -74,7 +77,7 @@ for (const who of REGULARS) {
 const cast = read('data/cast.json');
 const notes = read('data/notes.json');
 const events = read('data/events.json');
-for (const cv of events.conversations || []) cv.weeks = weeks(cv.weeks);
+for (const cv of events.conversations || []) { cv.weeks = weeks(cv.weeks); cv.needs = [...(cv.needs || []), 'night:>=3']; }
 const keptEvents = ['newyear', 'blackout'];
 events.events = Object.fromEntries(Object.entries(events.events).filter(([id]) => keptEvents.includes(id)));
 const glossary = read('data/glossary.json');

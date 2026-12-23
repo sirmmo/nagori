@@ -100,7 +100,7 @@ export function apply(command) {
 function drainFeed() {
   for (const e of H.layer.feed.splice(0)) {
     if (e.type === 'scene') queue.push({ scenes: [e.scene], guest: e.guest, who: e.who, title: nameOf(e.who) });
-    if (e.type === 'overheard' && !seenOverheard && opts.overheard) {
+    if (e.type === 'overheard' && !seenOverheard && opts.overheard && [e.a, e.b].some((g) => C.arcs[H.layer.whoIs(g)])) {
       // the first time ever: what it is (once per browser)
       seenOverheard = true;
       let seen = false;
