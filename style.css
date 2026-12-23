@@ -253,8 +253,9 @@ button.stag.story { cursor: pointer; background: #3a2d22; border-color: var(--go
 .ovh b { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--red); }
 .ovh span { font: 600 13px/1.25 var(--serif); }
 .ovh small { font-size: 11px; color: #5b4d63; }
+.ovh i.go { align-self: flex-start; margin-top: 3px; font: 700 12px var(--sans); font-style: normal; color: #fff; background: var(--red); border-radius: 6px; padding: 2px 9px; }
 .ovh:hover { border-color: var(--red); }
-.storybox { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); width: min(620px, calc(100vw - 24px)); z-index: 46; }
+.storybox { position: fixed; left: 50%; bottom: 64px; transform: translateX(-50%); width: min(620px, calc(100vw - 24px)); z-index: 46; }
 .storybox .card { padding: 14px 16px; max-height: 62vh; overflow-y: auto; border-color: #6b5a3a; background: rgba(24,20,30,.97); }
 .storybox .sh { display: flex; gap: 10px; align-items: center; margin-bottom: 6px; }
 .storybox h3 { margin: 0; font: 800 18px var(--serif); }

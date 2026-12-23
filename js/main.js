@@ -1045,14 +1045,14 @@ function reportHtml(r) {
 }
 
 function showReport(r) {
+  // a story still waiting at closing is told first; the report comes when it is closed
+  if (stories.atClosing(() => showReport(r))) return;
   const next = nextAdvice();
   modal(`<h2><span class="kana">お会計</span>${t('reportTitle', r.night || S.day - 1)}</h2>${stories.reportHtml()}${reportHtml(r)}
     <p><b>${t('next')}:</b> ${next}</p>
     <div class="actions"><button class="primary" id="mClose">${t('continue')}</button></div>`);
   $('mClose').onclick = closeModal;
   stories.bindReport($('modalCard'));
-  // a story still waiting at closing is told now, over the report
-  stories.atClosing();
 }
 
 function panelReport(body) {

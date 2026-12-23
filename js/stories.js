@@ -160,7 +160,7 @@ function tickFloat() {
       if (!a || !b) continue;
       busy.add(o.a); busy.add(o.b);
       const s = C.scenes.get(o.conv);
-      items.push({ key: `o:${o.conv}`, at: a.add(b).multiplyScalar(0.5).add({ x: 0, y: CELL * 0.18, z: 0 }), html: `<button class="ovh" data-conv="${o.conv}"><b>${st('overheard')}</b><span>${richS(txt(s?.teaser))}</span><small>${esc(nameOf(L.whoIs(o.a)))} · ${esc(nameOf(L.whoIs(o.b)))} — ${st('listen')}${opts.attention ? ` · ${st('attention', L.attention(), C.M.attention)}` : ''}</small></button>` });
+      items.push({ key: `o:${o.conv}`, at: a.add(b).multiplyScalar(0.5).add({ x: 0, y: CELL * 0.18, z: 0 }), html: `<button class="ovh" data-conv="${o.conv}"><b>${st('overheard')}</b><span>${richS(txt(s?.teaser))}</span><small>${esc(nameOf(L.whoIs(o.a)))} · ${esc(nameOf(L.whoIs(o.b)))}${opts.attention ? ` · ${st('attention', L.attention(), C.M.attention)}` : ''}</small><i class="go">${st('listen')} ▸</i></button>` });
     }
   }
   const waiting = new Map(L.stories().filter((s) => s.who).map((s) => [s.who, s]));
@@ -169,7 +169,7 @@ function tickFloat() {
     const at = headOf(Number(id));
     if (!at) continue;
     const s = waiting.get(x.who);
-    items.push({ key: `t:${id}:${s ? s.id : ''}`, at, html: s ? `<button class="stag story" data-story="${s.id}" data-guest="${id}">${st('storyTag', esc(nameOf(x.who)))}</button>` : `<span class="stag">${esc(nameOf(x.who))}</span>` });
+    items.push({ key: `t:${id}:${s ? s.id : ''}`, at, html: s ? `<button class="stag story" data-story="${s.id}" data-guest="${id}" title="${esc(st('storyRead'))}">${st('storyTag', esc(nameOf(x.who)))} ▸</button>` : `<span class="stag">${esc(nameOf(x.who))}</span>` });
   }
   const key = items.map((i) => i.key).join('|') + lang();
   if (key !== floatKey) {
@@ -331,11 +331,25 @@ function card(html) {
   if (ph) ph.replaceWith(ctx.portrait(portraitKey(playing.who), 40));
 }
 
+/** The report's stories, again (a story read since it was drawn). */
+function refreshReports() {
+  for (const el of document.querySelectorAll('.storyreport')) {
+    const tmp = document.createElement('div');
+    tmp.innerHTML = reportHtml();
+    const fresh = tmp.firstElementChild;
+    if (!fresh) continue;
+    el.replaceWith(fresh);
+    bindReport(fresh.parentElement);
+  }
+}
+
 function closeScene() {
   if (!playing) return;
   playing = null;
   $('story').hidden = true;
+  refreshReports();
   if (queue.length) { const q = queue.shift(); playStory(q.scenes, q); return; }
+  if (afterScene) { const f = afterScene; afterScene = null; f(); }
   if (resume && !ctx.S().build) ctx.setSpeed(resume);
   resume = 0;
   ctx.render();
@@ -356,7 +370,7 @@ export function guestExtra(g) {
   const parts = [`<div class="storycard"><b>${esc(nameOf(who))}</b> <span class="small">${esc(txt(p.role))}</span>`];
   if (reg) parts.push(`<div class="small">${esc(uiWord(`stage.${L.game.regulars[who]?.stage || C.stages[0]}`))}</div>`);
   const s = L.stories().find((x) => x.who === who);
-  if (s) parts.push(`<button class="btn" data-story="${s.id}">話 ${st('storyRead')}</button>`);
+  if (s) parts.push(`<button class="btn" data-story="${s.id}">話 ${st('storyHear')}</button>`);
   for (const q of L.questions().filter((x) => x.guest === g.id)) {
     const j = C.joins.find((x) => x.id === q.join);
     parts.push(`<button class="btn" data-ask="${q.join}">${st('ask')}: ${richS(txt(j.short) || txt(j))}</button>`);
@@ -381,7 +395,7 @@ export function panel(body) {
   const L = H.layer;
   const nb = L.notebook();
   const out = [];
-  if (L.N && opts.attention) out.push(`<div class="kv"><span title="${esc(st('attentionTip'))}">${st('attention', L.attention(), C.M.attention)}</span></div>`);
+  if (L.N && opts.attention) out.push(`<p><b>${st('attention', L.attention(), C.M.attention)}</b><br><span class="hint">${st('attentionTip')}</span></p>`);
   const qs = L.questions(), gs = L.gestures();
   if (qs.length || gs.length) {
     out.push(`<h3>${st('questions')} · ${st('gestures')}</h3>`);
@@ -391,7 +405,7 @@ export function panel(body) {
   const waiting = L.stories();
   if (waiting.length) {
     out.push(`<h3>話 ${st('reportAfter')}</h3>`);
-    for (const s of waiting) out.push(`<button class="btn wide" data-story="${s.id}">${esc(s.who ? nameOf(s.who) : st('storyIntro'))}</button>`);
+    for (const s of waiting) out.push(`<button class="btn wide" data-story="${s.id}">${esc(s.who ? nameOf(s.who) : st('storyIntro'))} — ${st('storyRead')} ▸</button>`);
   }
   const joinable = L.joinable();
   if (joinable.length) {
@@ -408,7 +422,7 @@ export function panel(body) {
     const met = r.visits > 0 || L.guestOf(r.who) !== null;
     const beats = r.beats.map((id) => C.beats.get(id)).filter(Boolean);
     out.push(`<div class="regular"><span data-portrait="guest/${r.who}"></span><div><b>${esc(nameOf(r.who))}</b>
-      <span class="small">${met ? `${esc(uiWord(`stage.${r.stage}`))} · ${st('visits', r.visits)}${L.guestOf(r.who) !== null ? ` · ${st('here')}` : ''}` : st('notMet')}${r.outcome ? ` · ${st(`outcome.${r.outcome}`)}` : ''}</span>
+      <span class="small">${met ? `${esc(uiWord(`stage.${r.stage}`))} · ${st(r.visits === 1 ? 'visit1' : 'visits', r.visits)}${L.guestOf(r.who) !== null ? ` · ${st('here')}` : ''}` : st('notMet')}${r.outcome ? ` · ${st(`outcome.${r.outcome}`)}` : ''}</span>
       ${beats.length ? `<ul>${beats.map((b) => `<li><b>${esc(txt(b.title))}</b> ${richS(txt(b.summary))}</li>`).join('')}</ul>` : ''}</div></div>`);
   }
   body.innerHTML = out.join('');
@@ -467,14 +481,19 @@ export function bindReport(root) {
   root.querySelectorAll('.storyreport [data-letter]').forEach((b) => { b.onclick = () => playStory([b.dataset.letter], { who: C.M.people.letters, title: st('letter') }); });
 }
 
-/** At closing (before the report): a story still waiting is told now. */
-export function atClosing() {
-  if (!on() || !opts.closing || playing) return;
+/** At closing, before the report: a story still waiting is told now; then(): the report. Returns
+ *  whether it told one (and so will call then when it is closed). */
+export function atClosing(then) {
+  if (!on() || !opts.closing || playing) return false;
   const s = H.layer.stories().find((x) => x.who);
-  if (!s) return;
+  if (!s) return false;
   const r = H.act({ type: 'open', story: s.id });
-  if (r.ok) playStory(r.scenes, { who: s.who, title: nameOf(s.who), closing: true });
+  if (!r.ok) return false;
+  playStory(r.scenes, { who: s.who, title: nameOf(s.who), closing: true });
+  afterScene = then;
+  return true;
 }
+let afterScene = null;
 
 // ---------------------------------------------------------------- the guide
 
