@@ -1,0 +1,202 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/midori-5-lines.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "midori-5-lines",
+ "beat": "midori-5",
+ "budget": 24,
+ "cast": [
+  "midori"
+ ],
+ "lines": [
+  {
+   "id": "m5l-01",
+   "who": "narr",
+   "it": "Midori aspetta che Emi abbia le mani libere. Poi posa sul banco un foglio stampato, uno solo, tenendolo per gli angoli come una foto ancora bagnata.",
+   "en": "Midori waits until Emi’s hands are free. Then she lays a printed sheet on the counter, just one, holding it by the corners like a photo still wet."
+  },
+  {
+   "id": "m5l-02",
+   "who": "midori",
+   "it": "Una pagina. La prima da settembre.",
+   "en": "One page. The first since September."
+  },
+  {
+   "id": "m5l-03",
+   "who": "midori",
+   "note": "m_station",
+   "it": "Non parla del Giappone. Parla della stazione di qui, di notte. L’unica che sento davvero, adesso.",
+   "en": "It isn’t about Japan. It’s about the station here, at night. The only one I can really hear, these days."
+  },
+  {
+   "id": "m5l-04",
+   "who": "emi",
+   "it": "E che suono fa?",
+   "en": "And what does it sound like?"
+  },
+  {
+   "id": "m5l-05",
+   "who": "midori",
+   "it": "Le valigie a rotelle sulle piastrelle. I piccioni sotto la pensilina. E tre note prima di ogni annuncio, sempre le stesse.",
+   "en": "Suitcase wheels on the tiles. Pigeons under the canopy. And three notes before every announcement, always the same ones."
+  },
+  {
+   "id": "m5l-06",
+   "who": "midori",
+   "if": "heard:conv-midori-student",
+   "it": "Il ragazzo di Bari me le ha cantate qui, a voce piena. Sono nella nota sette.",
+   "en": "The lad from Bari sang them to me here, at full voice. They’re in footnote seven."
+  },
+  {
+   "id": "m5l-07",
+   "who": "midori",
+   "if": "beat:ottavio-5",
+   "it": "E l’ultimo treno per Porretta, alle zero e dodici. Ottavio mi ha detto dove mettermi. Era come registrare un amico.",
+   "en": "And the last train to Porretta, at twelve past midnight. Ottavio told me where to stand. It was like recording a friend."
+  },
+  {
+   "id": "m5l-08",
+   "who": "midori",
+   "if": "beat:bruno-5",
+   "it": "E il Pratello di notte, che Bruno ha registrato da qui. In bibliografia, a caratteri grandi: l’ha preteso.",
+   "en": "And the Pratello at night, which Bruno recorded from here. He’s in the bibliography, in big letters: he insisted."
+  },
+  {
+   "id": "m5l-09",
+   "who": "midori",
+   "if": "flag:midori_call=truth",
+   "it": "Mia zia ne ha chiesto una copia. Non legge l’italiano. Dice che vuole vedere che forma ha.",
+   "en": "My aunt has asked for a copy. She can’t read Italian. She says she wants to see what shape it is."
+  },
+  {
+   "id": "m5l-10",
+   "who": "midori",
+   "if": "flag:midori_call=fine",
+   "it": "A mia zia non l’ho ancora detto. Quando saranno dieci pagine le dirò che andava bene da sempre.",
+   "en": "I haven’t told my aunt yet. When it’s ten pages I’ll tell her it was going well all along."
+  },
+  {
+   "id": "m5l-11",
+   "who": "midori",
+   "if": "flag:midori_call=write",
+   "it": "Mia zia ha risposto alla lettera. Una riga sola: “Scrivi, e mangia.” In quest’ordine.",
+   "en": "My aunt answered my letter. One line: ‘Write, and eat.’ In that order."
+  },
+  {
+   "id": "m5l-12",
+   "choice": [
+    {
+     "id": "m5l-c1",
+     "it": "“Me la legga. Ad alta voce.”",
+     "en": "“Read it to me. Out loud.”",
+     "tag": {
+      "it": "la sente con la sua voce",
+      "en": "she hears it in her own voice"
+     },
+     "set": {
+      "flag": {
+       "midori_writing": "aloud"
+      }
+     },
+     "goto": "aloud"
+    },
+    {
+     "id": "m5l-c2",
+     "it": "Leggila in silenzio, poi: “E la pagina dopo?”",
+     "en": "Read it in silence, then: “And the next page?”",
+     "tag": {
+      "it": "la spingi avanti",
+      "en": "you push her on"
+     },
+     "set": {
+      "flag": {
+       "midori_writing": "next"
+      }
+     },
+     "goto": "next"
+    },
+    {
+     "id": "m5l-c3",
+     "it": "“La mandi alla relatrice stanotte. Da qui, prima di cambiare idea.”",
+     "en": "“Send it to your supervisor tonight. From here, before you change your mind.”",
+     "tag": {
+      "it": "non si torna indietro",
+      "en": "no going back"
+     },
+     "set": {
+      "flag": {
+       "midori_writing": "sent"
+      }
+     },
+     "goto": "sent"
+    }
+   ]
+  },
+  {
+   "label": "aloud"
+  },
+  {
+   "id": "m5l-13",
+   "who": "narr",
+   "it": "Midori legge piano, in italiano. Al terzo paragrafo, al banco, nessuno mastica più.",
+   "en": "Midori reads softly, in Italian. By the third paragraph, nobody at the counter is chewing."
+  },
+  {
+   "id": "m5l-14",
+   "who": "midori",
+   "it": "Detta qui suona meglio. Forse dovrei scrivere tutta la tesi in un [[izakaya]].",
+   "en": "Said here, it sounds better. Maybe I should write the whole thesis in an [[izakaya]]."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "next"
+  },
+  {
+   "id": "m5l-15",
+   "who": "narr",
+   "it": "Emi legge in silenzio fino all’ultima riga. Poi gira il foglio, come se dietro ci fosse il seguito.",
+   "en": "Emi reads in silence to the last line. Then she turns the sheet over, as if the rest were on the back."
+  },
+  {
+   "id": "m5l-16",
+   "who": "midori",
+   "it": "Ah! È proprio quello che dirà la mia relatrice. …La pagina dopo è a metà. Domani.",
+   "en": "Ha! That’s exactly what my supervisor will say. …The next page is half done. Tomorrow."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "sent"
+  },
+  {
+   "id": "m5l-17",
+   "who": "narr",
+   "it": "Midori fotografa la pagina, scrive tre righe, preme invio. Poi posa il telefono sul banco a faccia in giù, come una carta da gioco.",
+   "en": "Midori photographs the page, types three lines, presses send. Then she lays the phone face down on the counter, like a playing card."
+  },
+  {
+   "id": "m5l-18",
+   "who": "midori",
+   "it": "La leggerà alle otto. A quell’ora io dormo. Il trucco è tutto lì.",
+   "en": "She’ll read it at eight. By then I’ll be asleep. That’s the whole trick."
+  },
+  {
+   "label": "end"
+  },
+  {
+   "id": "m5l-19",
+   "who": "midori",
+   "it": "Il titolo provvisorio è “La stazione che sento”. Provvisorio vuol dire definitivo, ma non lo dico a nessuno.",
+   "en": "The working title is ‘The station I can hear’. Working means final, but I don’t tell anyone that."
+  },
+  {
+   "id": "m5l-20",
+   "who": "emi",
+   "style": "thought",
+   "it": "Una pagina. Fumiko dice che la prima [[tokkuri]] è la più lenta a scaldarsi: dopo, l’acqua è già calda.",
+   "en": "One page. Fumiko says the first [[tokkuri]] is the slowest to warm: after that, the water’s already hot."
+  }
+ ]
+}

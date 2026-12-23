@@ -1,0 +1,203 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-4-board.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-4-board",
+ "beat": "ottavio-4",
+ "budget": 22,
+ "cast": [
+  "ottavio"
+ ],
+ "lines": [
+  {
+   "id": "o4o-01",
+   "who": "narr",
+   "it": "Zero e quaranta, in orario. Ma stanotte Ottavio non piega la giacca: la butta sullo sgabello, appallottolata come un giornale già letto.",
+   "en": "Twenty to one, on time. But tonight Ottavio doesn’t fold his jacket: he drops it on the stool, balled up like a newspaper already read."
+  },
+  {
+   "id": "o4o-02",
+   "who": "ottavio",
+   "it": "Due [[tokkuri]]. Insieme. Così non deve fare avanti e indietro.",
+   "en": "Two [[tokkuri]]. Together. Saves you the trips."
+  },
+  {
+   "id": "o4o-03",
+   "who": "emi",
+   "it": "Brutto turno?",
+   "en": "Bad shift?"
+  },
+  {
+   "id": "o4o-04",
+   "who": "ottavio",
+   "note": "o_mouse",
+   "it": "Ultimo turno col quadro. Da lunedì i treni si muovono da un computer. Col mouse.",
+   "en": "Last shift with the board. From Monday the trains get moved from a computer. With a mouse."
+  },
+  {
+   "id": "o4o-05",
+   "who": "ottavio",
+   "it": "Trentun anni a leggere le luci: rosso occupato, bianco libero. Adesso c’è uno schermo che fa bip.",
+   "en": "Thirty-one years reading lights: red for occupied, white for clear. Now there’s a screen that beeps."
+  },
+  {
+   "id": "o4o-06",
+   "who": "ottavio",
+   "it": "Il ragazzo che me l’ha spiegato è nato dopo il quadro. Bravissimo. Mi ha dato del lei tutta la notte.",
+   "en": "The lad who showed me how was born after the board was. Very good. He called me ‘sir’ all night."
+  },
+  {
+   "id": "o4o-07",
+   "choice": [
+    {
+     "id": "o4o-c1",
+     "it": "Portagli una [[hojicha|hōjicha]] bollente. “Le [[tokkuri]] vengono dopo.”",
+     "en": "Bring him a scalding [[hojicha|hōjicha]]. “The [[tokkuri]] come after.”",
+     "tag": {
+      "it": "si scalda senza sakè",
+      "en": "he warms up without sake"
+     },
+     "set": {
+      "flag": {
+       "ottavio_board": "tea"
+      },
+      "wants": [
+       "hojicha"
+      ]
+     },
+     "goto": "tea"
+    },
+    {
+     "id": "o4o-c2",
+     "it": "Una [[tokkuri]] sola. Versa piano, alla velocità di un regionale.",
+     "en": "Just one [[tokkuri]]. Pour slowly, at the speed of a stopping train.",
+     "tag": {
+      "it": "rallenta con te",
+      "en": "he slows down with you"
+     },
+     "set": {
+      "flag": {
+       "ottavio_board": "slow"
+      },
+      "wants": [
+       "sake"
+      ],
+      "temp": "atsukan"
+     },
+     "goto": "slow"
+    },
+    {
+     "id": "o4o-c3",
+     "it": "“Trentun anni e la sostituiscono con un topo? Io avrei preso un gatto.”",
+     "en": "“Thirty-one years and they replace you with a mouse? I’d have got a cat.”",
+     "tag": {
+      "it": "ride suo malgrado",
+      "en": "he laughs despite himself"
+     },
+     "set": {
+      "flag": {
+       "ottavio_board": "tease"
+      },
+      "wants": [
+       "sake",
+       "yakitori"
+      ],
+      "temp": "atsukan"
+     },
+     "goto": "tease"
+    }
+   ]
+  },
+  {
+   "label": "tea"
+  },
+  {
+   "id": "o4o-08",
+   "who": "narr",
+   "it": "Lui guarda la tazza fumante come un treno che non era in orario.",
+   "en": "He looks at the steaming cup like a train that wasn’t in the timetable."
+  },
+  {
+   "id": "o4o-09",
+   "who": "ottavio",
+   "it": "Tè. Marrone. …Sa di castagne bruciate.",
+   "en": "Tea. Brown. …Tastes of burnt chestnuts."
+  },
+  {
+   "id": "o4o-10",
+   "who": "ottavio",
+   "it": "Tostato. Come me. Va bene, [[okami]]: prima questo.",
+   "en": "Roasted. Like me. All right, [[okami]]: this first."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "slow"
+  },
+  {
+   "id": "o4o-11",
+   "who": "narr",
+   "it": "Emi versa un filo alla volta. Ottavio aspetta con l’[[ochoko]] a mezz’aria, e senza accorgersene comincia a respirare allo stesso ritmo.",
+   "en": "Emi pours a thread at a time. Ottavio waits, [[ochoko]] in mid-air, and without noticing starts breathing at the same pace."
+  },
+  {
+   "id": "o4o-12",
+   "who": "ottavio",
+   "it": "Lei mi sta facendo andare in marcia a vista.",
+   "en": "You’ve got me running on caution."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "tease"
+  },
+  {
+   "id": "o4o-13",
+   "who": "ottavio",
+   "it": "Un gatto. Un gatto, dice.",
+   "en": "A cat. A cat, she says."
+  },
+  {
+   "id": "o4o-14",
+   "who": "narr",
+   "it": "La risata gli scappa dal naso, come il vapore da una pentola col coperchio storto.",
+   "en": "The laugh escapes through his nose, like steam from a pot with a crooked lid."
+  },
+  {
+   "id": "o4o-15",
+   "who": "ottavio",
+   "it": "Una sola, allora. E due spiedini: se rido a stomaco vuoto mi gira la testa.",
+   "en": "Just the one flask, then. And two skewers: if I laugh on an empty stomach my head spins."
+  },
+  {
+   "label": "end"
+  },
+  {
+   "id": "o4o-16",
+   "who": "ottavio",
+   "it": "Il quadro di Hamada l’avranno tolto da un pezzo. Loro cambiano prima di noi.",
+   "en": "They’ll have taken Hamada’s board out long ago. They change before we do."
+  },
+  {
+   "id": "o4o-17",
+   "who": "ottavio",
+   "note": "o_nowrite",
+   "it": "Me lo mostrò come si mostra la casa. E io non gli ho mai risposto. Neanche due righe.",
+   "en": "He showed it to me the way you show someone your home. And I never wrote back. Not even two lines."
+  },
+  {
+   "id": "o4o-18",
+   "who": "narr",
+   "it": "Dalla pentola dell’[[oden]] sale un vapore dritto, senza vento.",
+   "en": "Steam rises straight from the [[oden]] pot, without a breath of wind."
+  },
+  {
+   "id": "o4o-19",
+   "who": "emi",
+   "style": "thought",
+   "it": "Luci rosse e luci bianche, per trentun anni. Stanotte qualcuno le ha spente con un clic.",
+   "en": "Red lights and white lights, for thirty-one years. Tonight someone switched them off with a click."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-rosaria-nurse.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-rosaria-nurse",
+ "overheard": true,
+ "pair": [
+  "rosaria",
+  "nurse"
+ ],
+ "budget": 10,
+ "cast": [
+  "rosaria",
+  "nurse"
+ ],
+ "teaser": {
+  "it": "“…alle quattro parla un prete, alle cinque uno che vende materassi…”",
+  "en": "“…at four there’s a priest, at five a man selling mattresses…”"
+ },
+ "lines": [
+  {
+   "id": "rosan-01",
+   "who": "nurse",
+   "it": "Anche lei smonta adesso? Ha la faccia di chi ha fatto la notte.",
+   "en": "Just off shift too? You’ve got a night-shift face."
+  },
+  {
+   "id": "rosan-02",
+   "who": "rosaria",
+   "it": "La notte la faccio gratis, cara. Dieci anni di pensione e non ho mai dormito così poco.",
+   "en": "I work nights for free, dear. Ten years retired and I’ve never slept so little."
+  },
+  {
+   "id": "rosan-03",
+   "who": "nurse",
+   "it": "Ha provato con le tapparelle giù? I tappi nelle orecchie? Niente telefono a letto?",
+   "en": "Have you tried shutters down? Earplugs? No phone in bed?"
+  },
+  {
+   "id": "rosan-04",
+   "who": "rosaria",
+   "it": "Il telefono a letto non ce l’ho. Ho la radio. Alle quattro parla un prete, alle cinque uno che vende materassi.",
+   "en": "No phone in bed. I have the radio. At four there’s a priest, at five a man selling mattresses."
+  },
+  {
+   "id": "rosan-05",
+   "who": "nurse",
+   "it": "E quale dei due la fa dormire?",
+   "en": "And which one sends you off?"
+  },
+  {
+   "id": "rosan-06",
+   "who": "rosaria",
+   "it": "Nessuno. Ma il materasso, quasi quasi, lo compro.",
+   "en": "Neither. But I’m half tempted by the mattress."
+  },
+  {
+   "id": "rosan-07",
+   "who": "nurse",
+   "it": "Abita qui vicino?",
+   "en": "Do you live nearby?"
+  },
+  {
+   "id": "rosan-08",
+   "who": "rosaria",
+   "it": "Due strade più in là. Ma questo palazzo è mezzo mio: ci sono nata. Mio fratello lo vuole vendere ai turisti, io voglio solo dormire.",
+   "en": "Two streets over. But this building is half mine: I was born in it. My brother wants to sell it to tourists, I just want to sleep.",
+   "note": "r_sell"
+  },
+  {
+   "id": "rosan-09",
+   "who": "narr",
+   "it": "L’infermiera ride nel suo tè d’orzo. Rosaria no, ma l’angolo della bocca la tradisce.",
+   "en": "The nurse laughs into her barley tea. Rosaria doesn’t, but the corner of her mouth gives her away."
+  }
+ ]
+}

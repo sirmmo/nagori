@@ -1,0 +1,186 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/rosaria-6-lease.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "rosaria-6-lease",
+ "beat": "rosaria-6",
+ "budget": 26,
+ "cast": [
+  "rosaria"
+ ],
+ "lines": [
+  {
+   "id": "ros6-01",
+   "who": "narr",
+   "it": "Fine luglio. La porta è aperta sul Pratello, e per una volta il posto uno è il più fresco del locale.",
+   "en": "Late July. The door stands open onto the Pratello, and for once seat one is the coolest in the house."
+  },
+  {
+   "id": "ros6-02",
+   "who": "rosaria",
+   "it": "Ho portato una cosa. Due, anzi. Si sieda un momento anche lei: a guardarla dal basso mi viene il torcicollo.",
+   "en": "I’ve brought something. Two things, in fact. Sit down a moment yourself: looking up at you gives me a crick in the neck."
+  },
+  {
+   "id": "ros6-03",
+   "who": "rosaria",
+   "if": "flag:rosaria_ask=asked",
+   "it": "Quest’inverno mi ha chiesto una cosa, dritta. Le avevo detto che ci pensavo. Ci ho pensato.",
+   "en": "This winter you asked me something, straight out. I said I’d think about it. I’ve thought."
+  },
+  {
+   "id": "ros6-04",
+   "who": "rosaria",
+   "if": "flag:rosaria_ask=nothing",
+   "it": "Lei non mi ha mai chiesto niente. Era il suo modo di chiedere, e lo sapevamo tutte e due.",
+   "en": "You never asked me for anything. That was your way of asking, and we both knew it."
+  },
+  {
+   "id": "ros6-05",
+   "who": "rosaria",
+   "if": "flag:rosaria_ask=gino",
+   "it": "Quell’inverno mi chiese di Gino. Tutti mi chiedono del palazzo. Di Gino, nessuno.",
+   "en": "That winter you asked me about Gino. Everyone asks about the building. About Gino, nobody."
+  },
+  {
+   "id": "ros6-06",
+   "who": "narr",
+   "if": "outcome:rosaria=resolved",
+   "it": "Rosaria posa sul banco una busta gialla. Dentro, fogli battuti a macchina, con le virgole al posto giusto.",
+   "en": "Rosaria lays a yellow envelope on the counter. Inside, typewritten pages, every comma in its place."
+  },
+  {
+   "id": "ros6-07",
+   "who": "rosaria",
+   "if": "outcome:rosaria=resolved",
+   "it": "Il contratto nuovo. Sei anni più sei, come si deve. Firmato Bertelli Rosaria e Bertelli Gino, che ha una firma da medico.",
+   "en": "The new lease. Six years plus six, done properly. Signed Bertelli Rosaria and Bertelli Gino, who signs like a doctor."
+  },
+  {
+   "id": "ros6-08",
+   "who": "rosaria",
+   "if": "outcome:rosaria=resolved",
+   "it": "Gino ha detto: meglio una ragazza che fa i tortellini nel brodo sbagliato che sei valigette col codice.",
+   "en": "Gino said: better a girl who makes tortellini in the wrong broth than six suitcases with a key code."
+  },
+  {
+   "id": "ros6-09",
+   "who": "rosaria",
+   "if": [
+    "outcome:rosaria=resolved",
+    "flag:rosaria_gino=emi"
+   ],
+   "it": "E dice che il trucco del mignolo gliel’ha insegnato lui. Non è vero: era della mamma.",
+   "en": "And he says he taught you the little-finger trick. Not true: it was Mum’s."
+  },
+  {
+   "id": "ros6-10",
+   "who": "rosaria",
+   "if": [
+    "outcome:rosaria=resolved",
+    "flag:rosaria_chair=green"
+   ],
+   "it": "Articolo nove: la sedia verde resta dov’è. L’ho scritto io. Gino non legge mai fino all’articolo nove.",
+   "en": "Clause nine: the green chair stays where it is. I wrote it. Gino never reads as far as clause nine."
+  },
+  {
+   "id": "ros6-11",
+   "who": "rosaria",
+   "if": "outcome:rosaria=resolved",
+   "it": "Quelli della società hanno trovato un altro palazzo. Brava gente, eh: fanno il loro mestiere. Solo, non qui.",
+   "en": "The company people found another building. Decent people, mind: they’re doing their job. Just not here."
+  },
+  {
+   "id": "ros6-12",
+   "who": "rosaria",
+   "if": "outcome:rosaria=resolved",
+   "it": "E dormo. Non tutte le notti, ma dormo. Il sabato vengo lo stesso: per vizio, non per bisogno.",
+   "en": "And I sleep. Not every night, but I sleep. I’ll still come on Saturdays: out of habit, not need."
+  },
+  {
+   "id": "ros6-13",
+   "who": "emi",
+   "style": "thought",
+   "if": "outcome:rosaria=resolved",
+   "it": "Sei anni più sei. Rosaria ne avrà ottantadue. Me la vedo, ancora qui, a correggermi le virgole.",
+   "en": "Six years plus six. Rosaria will be eighty-two. I can see her still here, correcting my commas."
+  },
+  {
+   "id": "ros6-14",
+   "who": "narr",
+   "if": "outcome:rosaria=open",
+   "it": "Rosaria posa sul banco una busta con l’intestazione di una società. Non la apre.",
+   "en": "Rosaria lays an envelope with a company letterhead on the counter. She doesn’t open it."
+  },
+  {
+   "id": "ros6-15",
+   "who": "rosaria",
+   "if": "outcome:rosaria=open",
+   "it": "Gino non ha deciso. Gino non decide: aspetta che decida il tempo, e lo chiama prudenza.",
+   "en": "Gino hasn’t decided. Gino doesn’t decide: he waits for time to decide and calls it caution."
+  },
+  {
+   "id": "ros6-16",
+   "who": "rosaria",
+   "if": "outcome:rosaria=open",
+   "it": "Loro vogliono una risposta a settembre. Sono gentili: scrivono su carta buona.",
+   "en": "They want an answer by September. They’re polite: they write on good paper."
+  },
+  {
+   "id": "ros6-17",
+   "who": "rosaria",
+   "if": [
+    "outcome:rosaria=open",
+    "flag:rosaria_gino"
+   ],
+   "it": "Al telefono, però, chiede sempre dei tortellini. Uno che chiede dei tortellini non ha ancora venduto.",
+   "en": "On the phone, though, he always asks about the tortellini. A man who asks about tortellini hasn’t sold yet."
+  },
+  {
+   "id": "ros6-18",
+   "who": "rosaria",
+   "if": "outcome:rosaria=open",
+   "it": "Io intanto vengo. Mercoledì e sabato, alle due. Se vendono, vendono i muri. Il brodo no.",
+   "en": "Meanwhile I’ll come. Wednesdays and Saturdays, at two. If they sell, they sell the walls. Not the broth."
+  },
+  {
+   "id": "ros6-19",
+   "who": "rosaria",
+   "if": "outcome:rosaria=open",
+   "it": "La sedia me la lasci dov’è. Le sedie, a forza di stare ferme, diventano di qualcuno.",
+   "en": "Leave my chair where it is. A chair that stays put long enough ends up belonging to someone."
+  },
+  {
+   "id": "ros6-20",
+   "who": "emi",
+   "style": "thought",
+   "if": "outcome:rosaria=open",
+   "it": "Settembre. Fino ad allora, il posto uno ha un nome sopra.",
+   "en": "September. Until then, seat one has a name on it."
+  },
+  {
+   "id": "ros6-21",
+   "who": "narr",
+   "it": "La seconda cosa è avvolta in un tovagliolo a quadretti: un mestolo di rame, consumato da una parte sola.",
+   "en": "The second thing is wrapped in a checked napkin: a copper ladle, worn down on one side only."
+  },
+  {
+   "id": "ros6-22",
+   "who": "rosaria",
+   "it": "Il mestolo del babbo. Gino lo voleva per Cesenatico, ma lui il brodo non lo fa più. Lei sì.",
+   "en": "Father’s ladle. Gino wanted it for Cesenatico, but he doesn’t make broth any more. You do."
+  },
+  {
+   "id": "ros6-23",
+   "who": "rosaria",
+   "it": "È consumato a sinistra: il babbo era mancino. Lei si arrangi.",
+   "en": "It’s worn on the left: Father was left-handed. You’ll manage."
+  },
+  {
+   "id": "ros6-24",
+   "who": "emi",
+   "style": "thought",
+   "it": "[[nagori|Nagori]]: la traccia che resta. A volte è un sapore. A volte è un mestolo storto.",
+   "en": "[[nagori|Nagori]]: the trace that lingers. Sometimes it’s a taste. Sometimes it’s a crooked ladle."
+  }
+ ]
+}

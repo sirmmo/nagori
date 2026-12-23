@@ -1,0 +1,82 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-walkin-taxi-rider.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-walkin-taxi-rider",
+ "overheard": true,
+ "pair": [
+  "taxi",
+  "rider"
+ ],
+ "budget": 10,
+ "cast": [
+  "taxi",
+  "rider"
+ ],
+ "teaser": {
+  "it": "“…una settimana sì e una no. Le notti sono quelle che restano…”",
+  "en": "“…every other week. The nights are what’s left…”"
+ },
+ "lines": [
+  {
+   "id": "cwtr-01",
+   "who": "rider",
+   "it": "Lei è la macchina sessantadue? Ieri all’incrocio mi ha quasi preso.",
+   "en": "Aren’t you car sixty-two? You nearly got me at the crossing yesterday."
+  },
+  {
+   "id": "cwtr-02",
+   "who": "taxi",
+   "it": "Eri tu senza la luce dietro? Ti ho suonato due volte. Con garbo.",
+   "en": "Was that you with no rear light? I honked twice. Politely."
+  },
+  {
+   "id": "cwtr-03",
+   "who": "rider",
+   "it": "La luce me l’hanno rubata. La luce, non la bici. Strano posto, Bologna.",
+   "en": "Someone nicked my light. The light, not the bike. Strange place, Bologna."
+  },
+  {
+   "id": "cwtr-04",
+   "who": "taxi",
+   "it": "Quando piove tu guadagni di più. Io quando piove ho tutti in macchina, e nessuno di buon umore.",
+   "en": "When it rains you earn more. When it rains I’ve got everyone in the car, and nobody in a good mood."
+  },
+  {
+   "id": "cwtr-05",
+   "who": "rider",
+   "it": "E perché fa le notti? Di giorno almeno la gente è sveglia.",
+   "en": "So why do you do nights? At least in the day people are awake."
+  },
+  {
+   "id": "cwtr-06",
+   "who": "taxi",
+   "it": "Perché di giorno ho mia figlia. Una settimana sì e una no. Le notti sono quelle che restano.",
+   "en": "Because in the daytime I’ve got my daughter. Every other week. The nights are what’s left.",
+   "note": "w_taxi_daughter"
+  },
+  {
+   "id": "cwtr-07",
+   "who": "taxi",
+   "it": "Sul parasole ho i suoi disegni. I clienti li guardano e diventano più gentili. Funziona meglio del tassametro.",
+   "en": "I keep her drawings on the sun visor. Passengers look at them and get nicer. Works better than the meter."
+  },
+  {
+   "id": "cwtr-08",
+   "who": "rider",
+   "it": "Io sul manubrio ho il telefono. E i clienti non li vedo mai: vedo una porta, una mano, una porta.",
+   "en": "On my handlebars I’ve got my phone. And I never see the customers: a door, a hand, a door."
+  },
+  {
+   "id": "cwtr-09",
+   "who": "taxi",
+   "it": "Allora disegnaci qualcosa, sullo zaino. Che almeno chi apre la porta veda una faccia.",
+   "en": "Then draw something on your delivery bag. So whoever opens the door at least sees a face."
+  },
+  {
+   "id": "cwtr-10",
+   "who": "narr",
+   "it": "Il rider guarda lo zaino termico, quadrato e muto. Poi chiede a Emi un pennarello.",
+   "en": "The rider looks at his insulated bag, square and blank. Then he asks Emi for a marker."
+  }
+ ]
+}

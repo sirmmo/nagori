@@ -1,0 +1,214 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/bruno-5-record.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "bruno-5-record",
+ "beat": "bruno-5",
+ "budget": 26,
+ "cast": [
+  "bruno"
+ ],
+ "lines": [
+  {
+   "id": "bru5-01",
+   "who": "narr",
+   "it": "Bruno posa sul banco un registratore grande come un pacchetto di sigarette, con due microfoni incrociati in cima. Al collo, le cuffie.",
+   "en": "Bruno sets a recorder the size of a cigarette packet on the counter, two crossed microphones on top. Round his neck, headphones."
+  },
+  {
+   "id": "bru5-02",
+   "who": "bruno",
+   "it": "È per Midori. La tesi nuova: i suoni di una città che lei sente davvero. Le ho promesso il Pratello di notte. E questo posto.",
+   "en": "It’s for Midori. Her new thesis: the sounds of a city she can actually hear. I promised her the Pratello at night. And this place."
+  },
+  {
+   "id": "bru5-03",
+   "who": "midori",
+   "if": "present:midori",
+   "it": "Non gliel’ho chiesto io. Si è offerto. Ha insistito, anzi. Molto forte.",
+   "en": "I didn’t ask him. He offered. Insisted, in fact. Very loudly."
+  },
+  {
+   "id": "bru5-04",
+   "who": "bruno",
+   "it": "La stazione l’ho già fatta: alle quattro e mezza, il primo regionale, gli annunci, i piccioni sotto la pensilina.",
+   "en": "I’ve done the station already: half four in the morning, the first regional train, the announcements, the pigeons under the canopy."
+  },
+  {
+   "id": "bru5-05",
+   "who": "bruno",
+   "it": "Però c’è un problema. Metà di quello che registro non lo sento. Lo vedo qui, sul meter: le lucine saltano, e io non so cosa c’è.",
+   "en": "But there’s a problem. Half of what I record, I can’t hear. I see it here, on the meter: the little lights jump, and I don’t know what’s there."
+  },
+  {
+   "id": "bru5-06",
+   "who": "bruno",
+   "it": "Tu me lo dici, cosa c’è lassù, negli acuti? Io lo scrivo.",
+   "en": "Will you tell me what’s up there, in the highs? I’ll write it down."
+  },
+  {
+   "id": "bru5-07",
+   "who": "narr",
+   "if": "flag:bruno_volume=pad",
+   "it": "Tira fuori un blocco delle comande, identico a quello di Emi. Se l’è comprato apposta.",
+   "en": "He takes out an order pad, just like Emi’s. He bought it specially."
+  },
+  {
+   "id": "bru5-08",
+   "choice": [
+    {
+     "id": "bru5-c1",
+     "it": "Chiedi silenzio al banco: tre minuti per Nagori.",
+     "en": "Ask the counter for silence: three minutes for Nagori.",
+     "tag": {
+      "it": "il locale tace per lui",
+      "en": "the bar hushes for him"
+     },
+     "set": {
+      "flag": {
+       "bruno_record": "done",
+       "bruno_sound": "room"
+      }
+     },
+     "goto": "room"
+    },
+    {
+     "id": "bru5-c2",
+     "it": "“Non fermiamo niente. Registra il lavoro.”",
+     "en": "“We won’t stop anything. Record the work.”",
+     "tag": {
+      "it": "registra la tua cucina",
+      "en": "he records your kitchen"
+     },
+     "set": {
+      "flag": {
+       "bruno_record": "done",
+       "bruno_sound": "kitchen"
+      }
+     },
+     "goto": "kitchen"
+    },
+    {
+     "id": "bru5-c3",
+     "it": "Apri la porta sul Pratello.",
+     "en": "Open the door onto the Pratello.",
+     "tag": {
+      "it": "registra la strada",
+      "en": "he records the street"
+     },
+     "set": {
+      "flag": {
+       "bruno_record": "done",
+       "bruno_sound": "street"
+      }
+     },
+     "goto": "street"
+    }
+   ]
+  },
+  {
+   "label": "room"
+  },
+  {
+   "id": "bru5-09",
+   "who": "narr",
+   "it": "Emi batte un cucchiaio su un bicchiere. A uno a uno i clienti abbassano la voce, poi il telefono, poi gli occhi.",
+   "en": "Emi taps a spoon on a glass. One by one the customers lower their voices, then their phones, then their eyes."
+  },
+  {
+   "id": "bru5-10",
+   "who": "narr",
+   "it": "Resta la pentola. Il frigo. Un motorino, lontano, che non chiede permesso a nessuno.",
+   "en": "What’s left is the pot. The fridge. A scooter, far off, asking nobody’s permission."
+  },
+  {
+   "goto": "listen"
+  },
+  {
+   "label": "kitchen"
+  },
+  {
+   "id": "bru5-11",
+   "who": "narr",
+   "it": "Emi continua. Il coltello sul tagliere, la griglia che sfrigola, una [[tokkuri]] calata nell’acqua calda.",
+   "en": "Emi carries on. The knife on the board, the grill hissing, a [[tokkuri]] lowered into hot water."
+  },
+  {
+   "id": "bru5-12",
+   "who": "narr",
+   "it": "Il bar, senza che nessuno lo chieda, abbassa la voce per sentirla lavorare.",
+   "en": "Without anyone asking, the bar lowers its voice to hear her work."
+  },
+  {
+   "goto": "listen"
+  },
+  {
+   "label": "street"
+  },
+  {
+   "id": "bru5-13",
+   "who": "narr",
+   "it": "Emi solleva il [[noren]] e lo aggancia di lato. Entra il Pratello: passi sotto il portico, una catena di bicicletta, qualcuno che canta lontano.",
+   "en": "Emi lifts the [[noren]] and hooks it aside. In comes the Pratello: footsteps under the portico, a bicycle chain, someone singing far off."
+  },
+  {
+   "id": "bru5-14",
+   "who": "narr",
+   "it": "Al banco nessuno parla più. Ascoltano la strada come se non ci fossero mai passati.",
+   "en": "At the counter nobody speaks any more. They listen to the street as if they’d never walked down it."
+  },
+  {
+   "label": "listen"
+  },
+  {
+   "id": "bru5-15",
+   "who": "narr",
+   "it": "Bruno tiene il registratore come un bicchiere troppo pieno. Tre minuti. Poi si toglie le cuffie e ne porge un lato a Emi.",
+   "en": "Bruno holds the recorder like an over-full glass. Three minutes. Then he takes off the headphones and offers Emi one side."
+  },
+  {
+   "id": "bru5-16",
+   "who": "bruno",
+   "it": "Dimmi. Cosa c’è sopra?",
+   "en": "Tell me. What’s on top?"
+  },
+  {
+   "id": "bru5-17",
+   "who": "emi",
+   "it": "Le [[ochoko]] che si toccano. Il vapore che fischia appena. Una ragazza che ride, fuori. E un ronzio sottile, sempre uguale.",
+   "en": "The [[ochoko]] touching. The steam, barely whistling. A girl laughing outside. And a thin hum, always the same."
+  },
+  {
+   "id": "bru5-18",
+   "who": "bruno",
+   "it": "Il ronzio è la lampada sopra la cassa. Quella la vedo sul meter da mezz’ora.",
+   "en": "The hum is the lamp over the till. I’ve been watching it on the meter for half an hour."
+  },
+  {
+   "id": "bru5-19",
+   "who": "narr",
+   "it": "Scrive tutto su un foglietto, in stampatello: TAZZINE. VAPORE. RAGAZZA CHE RIDE. LAMPADA. I sottotitoli di una sera.",
+   "en": "He writes it all on a slip, in capitals: CUPS. STEAM. GIRL LAUGHING. LAMP. The subtitles of one evening.",
+   "note": "b_list"
+  },
+  {
+   "id": "bru5-20",
+   "who": "midori",
+   "if": "present:midori",
+   "it": "Questo va nel capitolo. Col suo nome, e con la lista.",
+   "en": "This goes in the chapter. With his name, and the list."
+  },
+  {
+   "id": "bru5-21",
+   "who": "bruno",
+   "it": "In trent’anni non avevo mai registrato il silenzio: nei locali non c’è. E non era nemmeno silenzio. Era pieno. Io ne sentivo la metà di sotto, ma era pieno.",
+   "en": "Thirty years and I’d never recorded silence: clubs don’t have any. And it wasn’t even silence. It was full. I only heard the bottom half, but it was full."
+  },
+  {
+   "id": "bru5-22",
+   "who": "emi",
+   "style": "thought",
+   "it": "Nagori di notte ha un suono. Non l’avevo mai ascoltato nemmeno io.",
+   "en": "Nagori at night has a sound. I’d never listened to it either."
+  }
+ ]
+}

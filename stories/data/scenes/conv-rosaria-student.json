@@ -1,0 +1,76 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-rosaria-student.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-rosaria-student",
+ "overheard": true,
+ "pair": [
+  "rosaria",
+  "student"
+ ],
+ "budget": 10,
+ "cast": [
+  "rosaria",
+  "student"
+ ],
+ "teaser": {
+  "it": "“…al supermercato? Madonna santa…”",
+  "en": "“…from the supermarket? Holy Mother…”"
+ },
+ "lines": [
+  {
+   "id": "rosas-01",
+   "who": "student",
+   "it": "Signora, lei è di qui? Dove si mangiano i tortellini veri? Io li ho presi al supermercato.",
+   "en": "Excuse me, are you from here? Where do you get proper tortellini? I bought mine at the supermarket."
+  },
+  {
+   "id": "rosas-02",
+   "who": "rosaria",
+   "it": "Al supermercato. Madonna santa. Di dove sei, cinno? Vuol dire ragazzino, in bolognese: non offenderti.",
+   "en": "At the supermarket. Holy Mother. Where are you from, cinno? That’s Bolognese for kid: don’t take offence."
+  },
+  {
+   "id": "rosas-03",
+   "who": "student",
+   "it": "Di Bari.",
+   "en": "Bari."
+  },
+  {
+   "id": "rosas-04",
+   "who": "rosaria",
+   "it": "Allora la pasta fatta in casa la conosci. Le orecchiette col pollice, giusto? Il tortellino è uguale, col mignolo.",
+   "en": "Then you know homemade pasta. Orecchiette with the thumb, right? Tortellini are the same, with the little finger."
+  },
+  {
+   "id": "rosas-05",
+   "who": "student",
+   "it": "Mia nonna le fa sul tavolo di cucina, mille alla volta. Io ne ho fatte tre e mi è venuto il crampo.",
+   "en": "My grandma makes them on the kitchen table, a thousand at a time. I made three and got cramp."
+  },
+  {
+   "id": "rosas-06",
+   "who": "rosaria",
+   "it": "Qui, alle due di notte, mio fratello faceva i tortellini in brodo per chi usciva dal turno. Venti persone al banco, d’inverno.",
+   "en": "Right here, at two in the morning, my brother made tortellini in brodo for people coming off shift. Twenty at the counter, in winter."
+  },
+  {
+   "id": "rosas-07",
+   "who": "rosaria",
+   "it": "Adesso lui è al mare, e a me non li fa più nessuno. Chiuderli li so, eh. Ma per una persona sola non si chiudono.",
+   "en": "Now he’s at the seaside, and nobody makes them for me. I know how to fold them, mind. But you don’t fold them for one.",
+   "note": "r_tortellini"
+  },
+  {
+   "id": "rosas-08",
+   "who": "student",
+   "it": "Neanche le orecchiette. Mia nonna dice che la pasta, da soli, è triste.",
+   "en": "Nor orecchiette. My grandma says pasta on your own is sad."
+  },
+  {
+   "id": "rosas-09",
+   "who": "rosaria",
+   "it": "Tua nonna è una donna intelligente. Salutamela, cinno.",
+   "en": "Your grandma’s a clever woman. Give her my regards, cinno."
+  }
+ ]
+}

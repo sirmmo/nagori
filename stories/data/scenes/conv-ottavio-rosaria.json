@@ -1,0 +1,82 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-ottavio-rosaria.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-ottavio-rosaria",
+ "overheard": true,
+ "pair": [
+  "ottavio",
+  "rosaria"
+ ],
+ "budget": 10,
+ "cast": [
+  "ottavio",
+  "rosaria"
+ ],
+ "teaser": {
+  "it": "“…ha una crepa a forma di linea per Porretta. Con tutte le fermate…”",
+  "en": "“…there’s a crack shaped like the Porretta line. All the stops…”"
+ },
+ "lines": [
+  {
+   "id": "oro-01",
+   "who": "rosaria",
+   "it": "Allora? Com’è il soffitto, da pensionato?",
+   "en": "Well? How’s the ceiling, now you’re retired?"
+  },
+  {
+   "id": "oro-02",
+   "who": "ottavio",
+   "it": "Ha una crepa a forma di linea per Porretta. Con tutte le fermate.",
+   "en": "There’s a crack shaped like the Porretta line. All the stops."
+  },
+  {
+   "id": "oro-03",
+   "who": "rosaria",
+   "it": "Il mio ha l’Italia. La Sardegna è venuta un po’ storta.",
+   "en": "Mine has Italy. Sardinia came out a bit crooked."
+  },
+  {
+   "id": "oro-04",
+   "who": "ottavio",
+   "note": "o_ceiling",
+   "it": "A mezzanotte il corpo mi dice: il regionale. Mi alzo, guardo l’orologio, mi rimetto giù. Alle tre conto le crepe.",
+   "en": "At midnight my body says: the regional. I get up, check the clock, lie back down. At three I count the cracks."
+  },
+  {
+   "id": "oro-05",
+   "who": "rosaria",
+   "it": "Benvenuto nel club. La tessera non c’è, ma le riunioni sono qui.",
+   "en": "Welcome to the club. There’s no membership card, but the meetings are here."
+  },
+  {
+   "id": "oro-06",
+   "who": "ottavio",
+   "it": "L’infermiera dice: tapparelle, tappi, niente telefono.",
+   "en": "The nurse says: shutters, earplugs, no phone."
+  },
+  {
+   "id": "oro-07",
+   "who": "rosaria",
+   "it": "L’infermiera ha trent’anni. A trent’anni si dorme anche in piedi sull’autobus.",
+   "en": "The nurse is thirty. At thirty you can sleep standing up on the bus."
+  },
+  {
+   "id": "oro-08",
+   "who": "ottavio",
+   "it": "E allora, alla nostra età, cosa si fa?",
+   "en": "So at our age, what do you do?"
+  },
+  {
+   "id": "oro-09",
+   "who": "rosaria",
+   "it": "Si viene qui. Si mangia una cosa calda. E poi ci si accompagna fino all’angolo: il buio, in due, è più corto.",
+   "en": "You come here. You eat something hot. Then you walk each other to the corner: the dark is shorter for two."
+  },
+  {
+   "id": "oro-10",
+   "who": "narr",
+   "it": "Alle tre escono insieme sotto il portico. Lui le offre il braccio; lei finge di non averne bisogno, e lo prende.",
+   "en": "At three they step out together under the portico. He offers his arm; she pretends she doesn’t need it, and takes it."
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-6-last.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-6-last",
+ "beat": "ottavio-6",
+ "budget": 30,
+ "cast": [
+  "ottavio"
+ ],
+ "lines": [
+  {
+   "id": "o6l-01",
+   "who": "narr",
+   "it": "Ottavio si alza, va al gancio vicino alla porta e ci appende la giacca. Nessuno gliel’aveva mai visto fare.",
+   "en": "Ottavio gets up, goes to the hook by the door and hangs his jacket on it. No one has ever seen him do it."
+  },
+  {
+   "id": "o6l-02",
+   "who": "ottavio",
+   "if": "note:o_jacket",
+   "it": "L’avevo detto al ragazzo delle consegne: la giacca si appende quando non ci sono più treni da far partire.",
+   "en": "I told the delivery lad: you hang up the jacket when there are no more trains to send off."
+  },
+  {
+   "id": "o6l-03",
+   "who": "ottavio",
+   "if": "flag:postcard=kept",
+   "it": "E ho letto le ultime due righe. Da solo, col dizionario. Ci ho messo fino a giugno, come avevo detto.",
+   "en": "And I’ve read the last two lines. Myself, with the dictionary. It took me till June, as I said it would."
+  },
+  {
+   "id": "o6l-04",
+   "who": "ottavio",
+   "if": "flag:postcard=kept",
+   "it": "“Se un giorno tornerai, il quadro sarà ancora qui. E anche io.” …Ecco. Adesso lo so anch’io.",
+   "en": "‘If you ever come back, the board will still be here. And so will I.’ …There. Now I know too."
+  },
+  {
+   "id": "o6l-05",
+   "who": "narr",
+   "if": "outcome:ottavio=resolved",
+   "it": "Dal portafoglio, dove stava la tessera di servizio, esce una busta azzurra con i francobolli giapponesi.",
+   "en": "From his wallet, where his staff card used to be, comes a pale blue envelope with Japanese stamps."
+  },
+  {
+   "id": "o6l-06",
+   "who": "ottavio",
+   "if": "outcome:ottavio=resolved",
+   "it": "Ha risposto. Hamada. Ha sessantun anni ed è andato in pensione a marzo. Pure lui.",
+   "en": "He answered. Hamada. He’s sixty-one and he retired in March. Him too."
+  },
+  {
+   "id": "o6l-07",
+   "who": "ottavio",
+   "if": "outcome:ottavio=resolved",
+   "it": "Scrive: “Il quadro non c’è più. Io sì.”",
+   "en": "He writes: ‘The board isn’t here any more. I am.’"
+  },
+  {
+   "id": "o6l-08",
+   "who": "ottavio",
+   "if": [
+    "outcome:ottavio=resolved",
+    "flag:hamada_letter=timetable"
+   ],
+   "it": "E in fondo, un orario anche lui. Fukui, sei e due del mattino. “Prenda il treno che vuole: io sarò al binario.”",
+   "en": "And at the bottom, a timetable of his own. Fukui, two minutes past six in the morning. ‘Take whatever train you like: I’ll be on the platform.’"
+  },
+  {
+   "id": "o6l-09",
+   "who": "ottavio",
+   "if": [
+    "outcome:ottavio=resolved",
+    "flag:hamada_letter=own_hand"
+   ],
+   "it": "Dice che scrivo come un bambino. Midori giura che è un complimento. Io comincio a crederci.",
+   "en": "He says I write like a child. Midori swears it’s a compliment. I’m starting to believe her."
+  },
+  {
+   "id": "o6l-10",
+   "who": "ottavio",
+   "if": [
+    "outcome:ottavio=resolved",
+    "flag:hamada_letter=translated"
+   ],
+   "it": "Me l’ha letta Midori, qui, martedì. Si è commossa lei. Io no: sono un dirigente movimento.",
+   "en": "Midori read it to me, here, on Tuesday. She was the one who got emotional. Not me: I’m a dispatcher."
+  },
+  {
+   "id": "o6l-11",
+   "who": "ottavio",
+   "if": "outcome:ottavio=resolved",
+   "it": "A ottobre vado. Tre settimane, come allora. Il biglietto l’ho già guardato quattro volte.",
+   "en": "In October I’m going. Three weeks, like back then. I’ve looked at the ticket four times already."
+  },
+  {
+   "id": "o6l-12",
+   "who": "ottavio",
+   "if": [
+    "outcome:ottavio=resolved",
+    "flag:emi_told_wakasa"
+   ],
+   "it": "E da sua nonna, a Wakasa: sei posti, mi ha detto. Me ne faccia tenere uno. Sono puntuale.",
+   "en": "And your grandmother’s, in Wakasa: six seats, you said. Have her keep one for me. I’m punctual."
+  },
+  {
+   "id": "o6l-13",
+   "who": "emi",
+   "style": "thought",
+   "if": "outcome:ottavio=resolved",
+   "it": "Fumiko dice che le lettere sono come la [[heshiko]]: più aspettano, più sanno di qualcosa.",
+   "en": "Fumiko says letters are like [[heshiko]]: the longer they wait, the more they taste of something."
+  },
+  {
+   "id": "o6l-14",
+   "who": "narr",
+   "if": "outcome:ottavio=open",
+   "it": "Dal portafoglio esce la cartolina di sempre: il binario sotto la neve, gli angoli ancora più tondi.",
+   "en": "From his wallet comes the same old postcard: the platform under snow, its corners rounder than ever."
+  },
+  {
+   "id": "o6l-15",
+   "who": "ottavio",
+   "if": [
+    "outcome:ottavio=open",
+    "flag:hamada_letter"
+   ],
+   "it": "Niente risposta. Tre settimane per andare, tre per tornare. Ne sono passate dodici.",
+   "en": "No answer. Three weeks there, three back. It’s been twelve."
+  },
+  {
+   "id": "o6l-16",
+   "who": "ottavio",
+   "if": [
+    "outcome:ottavio=open",
+    "flag:hamada_letter"
+   ],
+   "it": "Magari ha cambiato casa. Magari la lettera è ancora per strada, come lo sgombro.",
+   "en": "Maybe he’s moved. Maybe the letter’s still on the road, like the mackerel."
+  },
+  {
+   "id": "o6l-17",
+   "who": "ottavio",
+   "if": [
+    "outcome:ottavio=open",
+    "!flag:hamada_letter"
+   ],
+   "it": "Alla fine non gli ho scritto. Ogni sera avevo la penna in tasca. Ogni sera era tardi.",
+   "en": "In the end I never wrote. Every night I had a pen in my pocket. Every night it was too late."
+  },
+  {
+   "id": "o6l-18",
+   "who": "ottavio",
+   "if": "outcome:ottavio=open",
+   "it": "Lo so cosa pensa. Ma in ferrovia si dice: si perdono le coincidenze, non i treni.",
+   "en": "I know what you’re thinking. But on the railway we say: you lose connections, not trains."
+  },
+  {
+   "id": "o6l-19",
+   "who": "ottavio",
+   "if": "outcome:ottavio=open",
+   "it": "La cartolina la tengo qui. Dietro la tessera che non apre più niente.",
+   "en": "I’ll keep the postcard here. Behind the staff card that doesn’t open anything any more."
+  },
+  {
+   "id": "o6l-20",
+   "who": "ottavio",
+   "if": "outcome:ottavio=open",
+   "it": "E la bottiglia me la lasci sullo scaffale, col nome. Un pensionato deve avere un indirizzo.",
+   "en": "And leave my bottle on the shelf, with the name on. A pensioner needs an address."
+  },
+  {
+   "id": "o6l-21",
+   "who": "emi",
+   "style": "thought",
+   "if": "outcome:ottavio=open",
+   "it": "Certe lettere arrivano tardi. Alcune arrivano a settembre.",
+   "en": "Some letters arrive late. Some arrive in September."
+  },
+  {
+   "id": "o6l-22",
+   "who": "ottavio",
+   "if": "flag:ottavio_board=tea",
+   "it": "Si ricorda il tè marrone, a dicembre? Quella sera mi ha salvato da due [[tokkuri]].",
+   "en": "Remember the brown tea, in December? That night it saved me from two [[tokkuri]]."
+  },
+  {
+   "id": "o6l-23",
+   "who": "ottavio",
+   "if": "flag:ottavio_board=slow",
+   "it": "A dicembre mi ha versato il sakè in marcia a vista. Me ne ricordo ogni volta che vado troppo forte.",
+   "en": "In December you poured my sake on caution. I remember it every time I go too fast."
+  },
+  {
+   "id": "o6l-24",
+   "who": "ottavio",
+   "if": "flag:ottavio_board=tease",
+   "it": "E dica al suo gatto che il topo è andato in pensione.",
+   "en": "And tell your cat the mouse has retired."
+  },
+  {
+   "id": "o6l-25",
+   "who": "ottavio",
+   "it": "Da domani vengo all’apertura. Alle undici e mezza. In orario: ma l’orario, adesso, lo decido io.",
+   "en": "From tomorrow I’ll come at opening. Half past eleven. On time: but now I set the timetable."
+  },
+  {
+   "id": "o6l-26",
+   "who": "narr",
+   "it": "La giacca delle ferrovie resta appesa fino alle tre. Quando se ne va, la dimentica lì. Emi non lo richiama.",
+   "en": "The railway jacket stays on its hook until three. When he leaves, he forgets it. Emi doesn’t call him back."
+  }
+ ]
+}

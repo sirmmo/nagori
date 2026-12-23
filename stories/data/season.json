@@ -1,0 +1,231 @@
+{
+ "_about": "Nagori's year for the stories: four weeks of seven nights, a season each; Fumiko's letter at the end of each.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "seasons": {
+  "autumn": {
+   "it": "autunno",
+   "en": "autumn"
+  },
+  "winter": {
+   "it": "inverno",
+   "en": "winter"
+  },
+  "spring": {
+   "it": "primavera",
+   "en": "spring"
+  },
+  "summer": {
+   "it": "estate",
+   "en": "summer"
+  }
+ },
+ "days": [
+  "wed",
+  "thu",
+  "fri",
+  "sat",
+  "sun",
+  "mon",
+  "tue"
+ ],
+ "coldBelow": 6,
+ "weeks": [
+  {
+   "w": 1,
+   "season": "autumn",
+   "label": {
+    "it": "fine ottobre",
+    "en": "late October"
+   },
+   "span": 1,
+   "letter": "letter-w1",
+   "nights": [
+    {
+     "day": "wed",
+     "weather": "clear",
+     "deg": 9
+    },
+    {
+     "day": "thu",
+     "weather": "clear",
+     "deg": 9
+    },
+    {
+     "day": "fri",
+     "weather": "clear",
+     "deg": 9
+    },
+    {
+     "day": "sat",
+     "weather": "clear",
+     "deg": 9
+    },
+    {
+     "day": "sun",
+     "weather": "clear",
+     "deg": 9
+    },
+    {
+     "day": "mon",
+     "weather": "clear",
+     "deg": 9
+    },
+    {
+     "day": "tue",
+     "weather": "clear",
+     "deg": 9
+    }
+   ]
+  },
+  {
+   "w": 2,
+   "season": "winter",
+   "label": {
+    "it": "l’ultima settimana di dicembre",
+    "en": "the last week of December"
+   },
+   "span": 1,
+   "letter": "letter-w4",
+   "nights": [
+    {
+     "day": "wed",
+     "weather": "clear",
+     "deg": 3
+    },
+    {
+     "day": "thu",
+     "weather": "clear",
+     "deg": 3
+    },
+    {
+     "day": "fri",
+     "weather": "clear",
+     "deg": 3
+    },
+    {
+     "day": "sat",
+     "weather": "clear",
+     "deg": 3
+    },
+    {
+     "day": "sun",
+     "weather": "clear",
+     "deg": 3
+    },
+    {
+     "day": "mon",
+     "weather": "clear",
+     "deg": 3
+    },
+    {
+     "day": "tue",
+     "weather": "clear",
+     "deg": 3
+    }
+   ]
+  },
+  {
+   "w": 3,
+   "season": "spring",
+   "label": {
+    "it": "metà marzo",
+    "en": "mid March"
+   },
+   "span": 1,
+   "letter": "letter-w7",
+   "nights": [
+    {
+     "day": "wed",
+     "weather": "clear",
+     "deg": 15
+    },
+    {
+     "day": "thu",
+     "weather": "clear",
+     "deg": 15
+    },
+    {
+     "day": "fri",
+     "weather": "clear",
+     "deg": 15
+    },
+    {
+     "day": "sat",
+     "weather": "clear",
+     "deg": 15
+    },
+    {
+     "day": "sun",
+     "weather": "clear",
+     "deg": 15
+    },
+    {
+     "day": "mon",
+     "weather": "clear",
+     "deg": 15
+    },
+    {
+     "day": "tue",
+     "weather": "clear",
+     "deg": 15
+    }
+   ]
+  },
+  {
+   "w": 4,
+   "season": "summer",
+   "label": {
+    "it": "metà giugno",
+    "en": "mid June"
+   },
+   "span": 1,
+   "letter": "letter-w10",
+   "nights": [
+    {
+     "day": "wed",
+     "weather": "clear",
+     "deg": 24
+    },
+    {
+     "day": "thu",
+     "weather": "clear",
+     "deg": 24
+    },
+    {
+     "day": "fri",
+     "weather": "clear",
+     "deg": 24
+    },
+    {
+     "day": "sat",
+     "weather": "clear",
+     "deg": 24
+    },
+    {
+     "day": "sun",
+     "weather": "clear",
+     "deg": 24
+    },
+    {
+     "day": "mon",
+     "weather": "clear",
+     "deg": 24
+    },
+    {
+     "day": "tue",
+     "weather": "clear",
+     "deg": 24
+    }
+   ]
+  }
+ ],
+ "eventRules": {},
+ "economy": {
+  "weekly": {},
+  "offNightFactor": 0,
+  "ingredientShare": 0,
+  "overdraft": 0,
+  "offNightFloor": 0
+ },
+ "walkins": {}
+}

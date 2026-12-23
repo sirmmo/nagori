@@ -1,0 +1,255 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/midori-4-soba.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "midori-4-soba",
+ "beat": "midori-4",
+ "budget": 32,
+ "cast": [
+  "midori"
+ ],
+ "lines": [
+  {
+   "id": "m4s-01",
+   "who": "narr",
+   "it": "Emi posa davanti a Midori una ciotola fumante: [[toshikoshisoba|soba]] con il [[daikon]] grattugiato sopra, come si fa a Fukui.",
+   "en": "Emi sets a steaming bowl in front of Midori: [[toshikoshisoba|soba]] with grated [[daikon]] on top, the way they do it in Fukui."
+  },
+  {
+   "id": "m4s-02",
+   "who": "emi",
+   "it": "[[toshikoshisoba|Toshikoshi soba]]. Si mangia l’ultima notte dell’anno: si spezzano facilmente, e ci si lascia dietro l’anno vecchio.",
+   "en": "[[toshikoshisoba|Toshikoshi soba]]. You eat it on the last night of the year: the noodles break easily, and you leave the old year behind."
+  },
+  {
+   "id": "m4s-03",
+   "who": "midori",
+   "if": [
+    "!event:newyear",
+    "week:4"
+   ],
+   "it": "L’ultima notte dell’anno è sabato. Siamo in anticipo.",
+   "en": "The last night of the year is Saturday. We’re early."
+  },
+  {
+   "id": "m4s-04",
+   "who": "midori",
+   "if": [
+    "!event:newyear",
+    "week:5"
+   ],
+   "it": "L’anno è finito da due settimane. Mia zia direbbe che non vale.",
+   "en": "The year ended a fortnight ago. My aunt would say it doesn’t count."
+  },
+  {
+   "id": "m4s-05",
+   "who": "emi",
+   "if": "!event:newyear",
+   "it": "Allora non glielo diciamo. Certi anni ci mettono di più, a finire.",
+   "en": "Then we won’t tell her. Some years take longer to end."
+  },
+  {
+   "id": "m4s-06",
+   "who": "narr",
+   "if": "event:newyear",
+   "it": "Dalla piazza arriva un boato lontano: bruciano il Vecchione. Sul Pratello qualcuno conta alla rovescia, in ritardo.",
+   "en": "A distant roar from the square: they’re burning the Vecchione. Out on the Pratello someone counts down, late."
+  },
+  {
+   "id": "m4s-07",
+   "who": "midori",
+   "if": "event:newyear",
+   "it": "Mezzanotte. A Tsuruga sono le otto del mattino del primo gennaio. Mia zia ha già il brodo dell’[[ozoni|ozōni]] sul fuoco.",
+   "en": "Midnight. In Tsuruga it’s eight in the morning on New Year’s Day. My aunt already has the [[ozoni|ozōni]] broth on the stove."
+  },
+  {
+   "id": "m4s-08",
+   "who": "midori",
+   "if": "!event:newyear",
+   "it": "Mezzanotte, qui. A Tsuruga sono le otto del mattino: mia zia ha già fatto colazione e sgridato il gatto.",
+   "en": "Midnight, here. In Tsuruga it’s eight in the morning: my aunt has already had breakfast and told off the cat."
+  },
+  {
+   "id": "m4s-09",
+   "who": "midori",
+   "it": "Lei il telefono non lo usa. Ha un apparecchio nero nel corridoio: per le disgrazie e per Capodanno.",
+   "en": "She doesn’t use the phone. She has a black handset in the hall: for disasters and New Year."
+  },
+  {
+   "id": "m4s-10",
+   "who": "midori",
+   "note": "m_letters",
+   "it": "Il resto dell’anno le scrivo. A mano, con la stilografica: tre settimane ad andare, tre a tornare.",
+   "en": "The rest of the year I write to her. By hand, in fountain pen: three weeks there, three back."
+  },
+  {
+   "id": "m4s-11",
+   "who": "midori",
+   "if": "!event:newyear",
+   "it": "Stanotte però vorrei sentirla. Anche se non è Capodanno, e si spaventerà.",
+   "en": "Tonight, though, I’d like to hear her. Even if it isn’t New Year, and she’ll get a fright."
+  },
+  {
+   "id": "m4s-12",
+   "who": "midori",
+   "it": "Se chiamo, mi chiede della tesi. Me lo chiede sempre, per prima cosa.",
+   "en": "If I call, she’ll ask about the thesis. It’s always the first thing she asks."
+  },
+  {
+   "id": "m4s-13",
+   "choice": [
+    {
+     "id": "m4s-c1",
+     "it": "“Le dica la verità. All’inizio di un anno pesa meno.”",
+     "en": "“Tell her the truth. At the start of a year it weighs less.”",
+     "tag": {
+      "it": "la zia saprà",
+      "en": "her aunt will know"
+     },
+     "set": {
+      "flag": {
+       "midori_call": "truth"
+      }
+     },
+     "goto": "truth"
+    },
+    {
+     "id": "m4s-c2",
+     "it": "“Le dica che va tutto bene. Per stanotte è vero abbastanza.”",
+     "en": "“Tell her it’s all going well. For tonight that’s true enough.”",
+     "tag": {
+      "it": "una notte di tregua",
+      "en": "one night’s truce"
+     },
+     "set": {
+      "flag": {
+       "midori_call": "fine"
+      }
+     },
+     "goto": "fine"
+    },
+    {
+     "id": "m4s-c3",
+     "it": "“La chiami solo per sentirla. Il resto glielo scriva, a mano.”",
+     "en": "“Call just to hear her voice. Write her the rest, by hand.”",
+     "tag": {
+      "it": "glielo scriverà",
+      "en": "she’ll put it in writing"
+     },
+     "set": {
+      "flag": {
+       "midori_call": "write"
+      }
+     },
+     "goto": "write"
+    }
+   ]
+  },
+  {
+   "label": "truth"
+  },
+  {
+   "id": "m4s-14",
+   "who": "narr",
+   "it": "Midori parla piano, in giapponese, girata verso il muro. Emi riconosce la parola “tesi”, poi un silenzio lungo, poi una risata dall’altra parte.",
+   "en": "Midori speaks softly in Japanese, turned to the wall. Emi catches the word ‘thesis’, then a long silence, then a laugh at the other end."
+  },
+  {
+   "id": "m4s-15",
+   "who": "midori",
+   "it": "Ha detto: anche la [[heshiko]] ci mette un anno. Poi mi ha chiesto se ho un cappotto pesante.",
+   "en": "She said: even [[heshiko]] takes a year. Then she asked if I’ve got a proper winter coat."
+  },
+  {
+   "id": "m4s-16",
+   "who": "midori",
+   "it": "Le ho detto di sì. Questa, almeno, era la verità.",
+   "en": "I said yes. That, at least, was true."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "fine"
+  },
+  {
+   "id": "m4s-17",
+   "who": "narr",
+   "it": "Midori parla in giapponese con una voce allegra che Emi non le ha mai sentito. Ride nei punti giusti. Annuisce a un telefono.",
+   "en": "Midori speaks Japanese in a bright voice Emi has never heard from her. She laughs in the right places. She nods at a telephone."
+  },
+  {
+   "id": "m4s-18",
+   "who": "midori",
+   "it": "Va tutto bene. Gliel’ho detto tre volte. Alla terza ci credevo quasi anch’io.",
+   "en": "It’s all going well. I told her three times. By the third I almost believed it myself."
+  },
+  {
+   "id": "m4s-19",
+   "who": "emi",
+   "style": "thought",
+   "it": "È brava a far credere. Stanotte, almeno, mi ha lasciato guardare.",
+   "en": "She’s good at making people believe. Tonight, at least, she let me watch."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "write"
+  },
+  {
+   "id": "m4s-20",
+   "who": "narr",
+   "it": "Una telefonata di due minuti. Poi Midori tira fuori la stilografica e un foglio azzurro, e lo posa accanto alla ciotola.",
+   "en": "A two-minute call. Then Midori takes out her fountain pen and a sheet of pale blue paper, and lays it beside the bowl."
+  },
+  {
+   "id": "m4s-21",
+   "who": "midori",
+   "it": "Al telefono si dice “bene” per abitudine. Con l’inchiostro no: l’inchiostro non si ritira.",
+   "en": "On the phone you say ‘fine’ out of habit. Not in ink: ink can’t take things back."
+  },
+  {
+   "id": "m4s-22",
+   "who": "midori",
+   "it": "Le scrivo tutto. Arriverà fra tre settimane, quando nessuno se l’aspetta.",
+   "en": "I’ll write her everything. It’ll arrive in three weeks, when nobody’s expecting it."
+  },
+  {
+   "label": "end"
+  },
+  {
+   "id": "m4s-23",
+   "who": "midori",
+   "if": "event:newyear",
+   "it": "[[akemashite|Akemashite omedetō]], Emi-san. Buon anno.",
+   "en": "[[akemashite|Akemashite omedetō]], Emi-san. Happy New Year."
+  },
+  {
+   "id": "m4s-24",
+   "who": "emi",
+   "if": "event:newyear",
+   "it": "[[akemashite|Akemashite omedetō]]. Ha finito la [[toshikoshisoba|soba]] in tempo: l’anno vecchio è rimasto di là.",
+   "en": "[[akemashite|Akemashite omedetō]]. You finished your [[toshikoshisoba|soba]] in time: the old year stayed on the other side."
+  },
+  {
+   "id": "m4s-25",
+   "who": "midori",
+   "if": "!event:newyear",
+   "it": "Si è spezzata tutta. Vuol dire che l’anno vecchio è finito davvero?",
+   "en": "They all broke. Does that mean the old year’s really over?"
+  },
+  {
+   "id": "m4s-26",
+   "who": "emi",
+   "if": "!event:newyear",
+   "it": "Vuol dire che l’ho cotta un minuto di troppo. Ma prendiamolo per un segno.",
+   "en": "It means I cooked them a minute too long. But let’s take it as a sign."
+  },
+  {
+   "id": "m4s-27",
+   "who": "narr",
+   "it": "Midori beve il brodo fino in fondo, con tutte e due le mani sulla ciotola, come si fa a casa.",
+   "en": "Midori drinks the broth to the last drop, both hands round the bowl, the way you do at home."
+  }
+ ]
+}

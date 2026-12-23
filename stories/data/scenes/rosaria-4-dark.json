@@ -1,0 +1,220 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/rosaria-4-dark.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "rosaria-4-dark",
+ "beat": "rosaria-4",
+ "budget": 26,
+ "cast": [
+  "rosaria"
+ ],
+ "lines": [
+  {
+   "id": "ros4-01",
+   "who": "narr",
+   "if": "event:blackout",
+   "it": "Stanotte la luce è andata via alle undici e non è più tornata. Sul banco, dodici candele; nella pentola a gas, l’[[oden]] borbotta come se niente fosse.",
+   "en": "Tonight the power went at eleven and never came back. Twelve candles on the counter; in the gas pot, the [[oden]] mutters as if nothing had happened."
+  },
+  {
+   "id": "ros4-02",
+   "who": "rosaria",
+   "if": "event:blackout",
+   "it": "Ah, finalmente un buio come si deve. In via del Pratello sembrava sempre mezzogiorno.",
+   "en": "Ah, proper dark at last. The Pratello always looked like noon."
+  },
+  {
+   "id": "ros4-03",
+   "who": "narr",
+   "if": "!event:blackout",
+   "it": "Alle due e un quarto salta un fusibile. Emi lo rimette. Poi guarda il banco quasi vuoto, spegne le luci grandi e accende le candele della dispensa.",
+   "en": "At quarter past two a fuse blows. Emi resets it. Then she looks at the nearly empty counter, switches off the big lights and lights the pantry candles."
+  },
+  {
+   "id": "ros4-04",
+   "who": "rosaria",
+   "if": "!event:blackout",
+   "it": "Ha spento apposta? Brava. Il babbo lo faceva per mandare a casa i ragazzi. Su di me faceva l’effetto contrario.",
+   "en": "You switched them off on purpose? Well done. Father did that to send the young ones home. On me it had the opposite effect."
+  },
+  {
+   "id": "ros4-05",
+   "who": "rosaria",
+   "it": "Nel settantatré, con l’austerità, le insegne erano spente e la televisione finiva alle undici. Il babbo metteva le candele nei fiaschi.",
+   "en": "In seventy-three, with the austerity, the shop signs were dark and the television ended at eleven. Father put candles in the wine flasks."
+  },
+  {
+   "id": "ros4-06",
+   "who": "rosaria",
+   "it": "La gente veniva apposta, per non stare al buio in casa da sola. Il buio in compagnia è un’altra cosa.",
+   "en": "People came on purpose, so as not to sit in the dark at home alone. Dark in company is another thing."
+  },
+  {
+   "id": "ros4-07",
+   "who": "rosaria",
+   "it": "Gino aveva vent’anni e i capelli lunghi, e serviva ai tavoli cantando. Io ne avevo diciassette e una gonna che il babbo non approvava.",
+   "en": "Gino was twenty, with long hair, and sang as he waited tables. I was seventeen, in a skirt Father didn’t approve of."
+  },
+  {
+   "id": "ros4-08",
+   "who": "rosaria",
+   "it": "Franco l’ho conosciuto qui, al buio. Mi sembrava bello. Alla luce era simpatico, che dura di più.",
+   "en": "I met Franco here, in the dark. I thought he was handsome. In the light he turned out to be funny, which lasts longer."
+  },
+  {
+   "id": "ros4-09",
+   "who": "narr",
+   "it": "A metà di una frase su Franco, Rosaria appoggia la guancia alla mano. Il respiro cambia.",
+   "en": "Halfway through a sentence about Franco, Rosaria rests her cheek on her hand. Her breathing changes."
+  },
+  {
+   "id": "ros4-10",
+   "who": "emi",
+   "style": "thought",
+   "it": "Dorme. La signora che non dorme da settimane dorme sul mio banco, tra una candela e la pentola.",
+   "en": "She’s asleep. The lady who hasn’t slept in weeks is asleep on my counter, between a candle and the pot."
+  },
+  {
+   "id": "ros4-11",
+   "who": "narr",
+   "it": "Emi abbassa il fuoco sotto l’[[oden]]. Chi è rimasto parla a voce bassa, senza che nessuno l’abbia chiesto. Una candela cala di un dito.",
+   "en": "Emi turns the flame down under the [[oden]]. Whoever’s left talks quietly, without anyone asking. A candle burns down a finger’s width."
+  },
+  {
+   "id": "ros4-12",
+   "who": "narr",
+   "it": "Venti minuti dopo Rosaria apre gli occhi di colpo, come chi ha perso la fermata.",
+   "en": "Twenty minutes later Rosaria’s eyes snap open, like someone who’s missed their stop."
+  },
+  {
+   "id": "ros4-13",
+   "who": "rosaria",
+   "face": "surprised",
+   "it": "Ho… dormito? Qui? Davanti alla gente?",
+   "en": "Did I… sleep? Here? In front of people?"
+  },
+  {
+   "id": "ros4-14",
+   "choice": [
+    {
+     "id": "ros4-c1",
+     "it": "“Venti minuti. Ha russato un pochino. Con grazia.”",
+     "en": "“Twenty minutes. You snored a little. Gracefully.”",
+     "tag": {
+      "it": "ride di sé",
+      "en": "she laughs at herself"
+     },
+     "set": {
+      "flag": {
+       "rosaria_nap": "laughed"
+      }
+     },
+     "goto": "laughed"
+    },
+    {
+     "id": "ros4-c2",
+     "it": "“Non ha dormito. Ha riposato gli occhi.”",
+     "en": "“You didn’t sleep. You rested your eyes.”",
+     "tag": {
+      "it": "il suo orgoglio resta intero",
+      "en": "her pride stays whole"
+     },
+     "set": {
+      "flag": {
+       "rosaria_nap": "eyes"
+      }
+     },
+     "goto": "eyes"
+    },
+    {
+     "id": "ros4-c3",
+     "it": "“Torni sabato. Le tengo accesa una candela.”",
+     "en": "“Come back on Saturday. I’ll keep a candle lit for you.”",
+     "tag": {
+      "it": "ha un posto dove dormire",
+      "en": "she has somewhere to sleep"
+     },
+     "set": {
+      "flag": {
+       "rosaria_nap": "candle"
+      }
+     },
+     "goto": "candle"
+    }
+   ]
+  },
+  {
+   "label": "laughed"
+  },
+  {
+   "id": "ros4-15",
+   "who": "rosaria",
+   "it": "Con grazia. Franco diceva che russavo come un motorino in salita.",
+   "en": "Gracefully. Franco said I snored like a moped going uphill."
+  },
+  {
+   "id": "ros4-16",
+   "who": "narr",
+   "it": "Ride, una risata da ragazza, e si copre la bocca troppo tardi.",
+   "en": "She laughs, a girl’s laugh, and covers her mouth too late."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "eyes"
+  },
+  {
+   "id": "ros4-17",
+   "who": "rosaria",
+   "it": "Esatto. Riposato gli occhi. Lei è una signora.",
+   "en": "Exactly. Rested my eyes. You’re a lady."
+  },
+  {
+   "id": "ros4-18",
+   "who": "rosaria",
+   "it": "…Venti minuti, però. Glielo leggo in faccia.",
+   "en": "…Twenty minutes, though. I can read it on your face."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "candle"
+  },
+  {
+   "id": "ros4-19",
+   "who": "rosaria",
+   "it": "Mi sta offrendo un letto?",
+   "en": "Are you offering me a bed?"
+  },
+  {
+   "id": "ros4-20",
+   "who": "emi",
+   "it": "Un banco. Il letto è troppo grande, ha detto lei.",
+   "en": "A counter. The bed’s too big, you said."
+  },
+  {
+   "id": "ros4-21",
+   "who": "rosaria",
+   "it": "…Ha buona memoria. Alla sua età è un difetto.",
+   "en": "…You’ve a good memory. At your age that’s a flaw."
+  },
+  {
+   "label": "end"
+  },
+  {
+   "id": "ros4-22",
+   "who": "rosaria",
+   "it": "Venti minuti di fila. Erano settimane che non mi capitava.",
+   "en": "Twenty minutes straight. It hasn’t happened in weeks.",
+   "note": "r_nap"
+  },
+  {
+   "id": "ros4-23",
+   "who": "rosaria",
+   "it": "E ho sognato i tortellini di Gino. Nessuno me li fa più. Si figuri: sognare il brodo.",
+   "en": "And I dreamt of Gino’s tortellini. Nobody makes them for me any more. Imagine: dreaming of broth.",
+   "note": "r_tortellini"
+  }
+ ]
+}

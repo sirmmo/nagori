@@ -1,0 +1,216 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/rosaria-5-broth.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "rosaria-5-broth",
+ "beat": "rosaria-5",
+ "budget": 26,
+ "cast": [
+  "rosaria"
+ ],
+ "join": "tortellini",
+ "lines": [
+  {
+   "id": "ros5-01",
+   "who": "narr",
+   "it": "Emi posa davanti a Rosaria una ciotola fumante: tortellini chiusi a mano nel [[dashi]] chiaro, con un filo di erba cipollina.",
+   "en": "Emi sets a steaming bowl in front of Rosaria: hand-folded tortellini in clear [[dashi]], with a thread of chives."
+  },
+  {
+   "id": "ros5-02",
+   "who": "emi",
+   "it": "Tortellini in brodo. Il brodo è giapponese, i tortellini li ho chiusi io. Li facevo con mio padre, a Natale, a San Donato.",
+   "en": "Tortellini in brodo. The broth is Japanese; I folded the tortellini myself. I made them with my father at Christmas, in San Donato."
+  },
+  {
+   "id": "ros5-03",
+   "who": "narr",
+   "it": "Rosaria li guarda a lungo, come un compito in classe. Poi ne assaggia uno.",
+   "en": "Rosaria studies them a long while, like an exam paper. Then she tries one."
+  },
+  {
+   "id": "ros5-04",
+   "who": "rosaria",
+   "it": "Il ripieno è giusto. Il brodo è sbagliato.",
+   "en": "The filling’s right. The broth is wrong."
+  },
+  {
+   "id": "ros5-05",
+   "who": "rosaria",
+   "face": "happy",
+   "it": "…Ed è buonissimo. Se lo dice in giro, nego.",
+   "en": "…And it’s wonderful. Tell anyone and I’ll deny it."
+  },
+  {
+   "id": "ros5-06",
+   "who": "rosaria",
+   "if": "flag:rosaria_nap",
+   "it": "Da quella notte al buio dormo un’ora in più. Non lo dica al soffitto: si offende.",
+   "en": "Since that night in the dark I sleep an hour longer. Don’t tell the ceiling: it’ll take offence."
+  },
+  {
+   "id": "ros5-07",
+   "who": "rosaria",
+   "it": "Gino li chiudeva sul mignolo. Diceva che il mignolo è il dito degli osti: non serve a niente, tranne che a questo.",
+   "en": "Gino folded them round his little finger. He said it’s the innkeeper’s finger: no use for anything except this."
+  },
+  {
+   "id": "ros5-08",
+   "who": "narr",
+   "it": "Rosaria tira fuori dalla borsetta un telefono coi tasti grandi. Le due e venti.",
+   "en": "Rosaria takes a phone with big buttons out of her handbag. Twenty past two."
+  },
+  {
+   "id": "ros5-09",
+   "who": "rosaria",
+   "it": "A quest’ora Gino dorme come un ghiro. Bene.",
+   "en": "At this hour Gino sleeps like a dormouse. Good."
+  },
+  {
+   "id": "ros5-10",
+   "who": "narr",
+   "it": "Squilla sei volte. Lei tiene il telefono come si teneva la cornetta di casa, con tutte e due le mani.",
+   "en": "It rings six times. She holds the phone the way you held the receiver at home, in both hands."
+  },
+  {
+   "id": "ros5-11",
+   "who": "rosaria",
+   "it": "Gino. Sono io. No, non è morto nessuno. Sto mangiando i tortellini.",
+   "en": "Gino. It’s me. No, nobody’s died. I’m eating tortellini."
+  },
+  {
+   "id": "ros5-12",
+   "who": "rosaria",
+   "it": "In un brodo giapponese. Sì, giapponese. Dalla ragazza a cui hai dato le chiavi. Zitto e ascolta.",
+   "en": "In a Japanese broth. Yes, Japanese. At the girl’s you gave the keys to. Hush and listen."
+  },
+  {
+   "id": "ros5-13",
+   "choice": [
+    {
+     "id": "ros5-c1",
+     "it": "Falle cenno di passarti il telefono.",
+     "en": "Signal her to pass you the phone.",
+     "tag": {
+      "it": "Gino sente la tua voce",
+      "en": "Gino hears your voice"
+     },
+     "set": {
+      "flag": {
+       "rosaria_gino": "emi"
+      }
+     },
+     "goto": "emi"
+    },
+    {
+     "id": "ros5-c2",
+     "it": "Torna alla griglia e lasciali soli.",
+     "en": "Go back to the grill and leave them to it.",
+     "tag": {
+      "it": "parlano da fratello e sorella",
+      "en": "they talk as brother and sister"
+     },
+     "set": {
+      "flag": {
+       "rosaria_gino": "alone"
+      }
+     },
+     "goto": "alone"
+    },
+    {
+     "id": "ros5-c3",
+     "it": "Riempile di nuovo la ciotola. “Gli dica che sapore ha.”",
+     "en": "Fill her bowl again. “Tell him what it tastes like.”",
+     "tag": {
+      "it": "gli racconta il sapore",
+      "en": "she tells him the taste"
+     },
+     "set": {
+      "flag": {
+       "rosaria_gino": "taste"
+      }
+     },
+     "goto": "taste"
+    }
+   ]
+  },
+  {
+   "label": "emi"
+  },
+  {
+   "id": "ros5-14",
+   "who": "emi",
+   "it": "Buonasera, Gino. Sono Emi. Li ho chiusi sul mignolo, come lei. Venga ad assaggiarli, prima di decidere.",
+   "en": "Good evening, Gino. It’s Emi. I folded them round my little finger, like you. Come and taste them before you decide."
+  },
+  {
+   "id": "ros5-15",
+   "who": "narr",
+   "it": "Dall’altra parte, una risata che sa di mare e di quarant’anni di sigarette.",
+   "en": "At the other end, a laugh full of sea air and forty years of cigarettes."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "alone"
+  },
+  {
+   "id": "ros5-16",
+   "who": "narr",
+   "it": "Emi gira spiedini che non hanno bisogno di essere girati. Dal posto uno arriva solo il dialetto, a voce bassa.",
+   "en": "Emi turns skewers that don’t need turning. From seat one comes only dialect, low."
+  },
+  {
+   "id": "ros5-17",
+   "who": "rosaria",
+   "it": "Mo dai, Gino. Mo dai.",
+   "en": "Mo dai, Gino. Mo dai."
+  },
+  {
+   "id": "ros5-18",
+   "who": "emi",
+   "style": "thought",
+   "it": "“Mo dai”: in bolognese vuol dire tutto, da “ma smettila” a “ti voglio bene”.",
+   "en": "“Mo dai”: in Bolognese it means everything, from “oh, stop it” to “I love you”."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "taste"
+  },
+  {
+   "id": "ros5-19",
+   "who": "rosaria",
+   "it": "Senti, Gino. È come il nostro, ma sa di mare. Come quando la mamma ci portava a Cesenatico e il brodo ce lo faceva la pensione.",
+   "en": "Listen, Gino. It’s like ours, but it tastes of the sea. Like when Mum took us to Cesenatico and the guest house made our broth."
+  },
+  {
+   "id": "ros5-20",
+   "who": "rosaria",
+   "it": "…Sì. Proprio quello. Te lo ricordi anche tu.",
+   "en": "…Yes. That one. You remember too."
+  },
+  {
+   "label": "end"
+  },
+  {
+   "id": "ros5-21",
+   "who": "narr",
+   "it": "Rosaria chiude la telefonata e resta un po’ col telefono in grembo.",
+   "en": "Rosaria ends the call and sits a while with the phone in her lap."
+  },
+  {
+   "id": "ros5-22",
+   "who": "rosaria",
+   "it": "Dice che ci pensa. Gino pensa come guida: piano, in mezzo alla strada, con la freccia sempre accesa.",
+   "en": "He says he’ll think about it. Gino thinks the way he drives: slowly, down the middle of the road, with the indicator always on."
+  },
+  {
+   "id": "ros5-23",
+   "who": "rosaria",
+   "it": "Stanotte dormo. Me lo sento nelle ginocchia, come la pioggia.",
+   "en": "I’ll sleep tonight. I can feel it in my knees, like rain."
+  }
+ ]
+}

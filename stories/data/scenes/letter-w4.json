@@ -1,0 +1,77 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/letter-w4.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "letter-w4",
+ "budget": 9,
+ "cast": [],
+ "title": {
+  "it": "Tre piani",
+  "en": "Three tiers"
+ },
+ "lines": [
+  {
+   "id": "ltr04-01",
+   "who": "narr",
+   "it": "Capodanno. Il Pratello dorme sotto i tappi e i coriandoli. La lettera della nonna è arrivata il trenta, ed Emi l’ha tenuta per oggi.",
+   "en": "New Year’s Day. The Pratello sleeps under corks and confetti. Grandma’s letter came on the thirtieth, and Emi has saved it for today."
+  },
+  {
+   "id": "ltr04-02",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Cara Emi, quando leggerai sarà già [[shogatsu|shōgatsu]]. Ho fatto l’[[osechi]] come ogni anno, ma in scatole più piccole.",
+   "en": "Dear Emi, by the time you read this it will be [[shogatsu|shōgatsu]]. I made the [[osechi]] as every year, but in smaller boxes."
+  },
+  {
+   "id": "ltr04-03",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Tre piani invece di cinque. Le ginocchia non reggono tre giorni in cucina, e i nipoti dei clienti preferiscono la pizza.",
+   "en": "Three tiers instead of five. My knees can’t take three days in the kitchen, and my customers’ grandchildren prefer pizza."
+  },
+  {
+   "id": "ltr04-04",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Fagioli neri, per lavorare sodo. Uova di aringa, per avere figli. Gamberi, per invecchiare curvi e contenti. Te lo dico per il menù.",
+   "en": "Black beans, to work hard. Herring roe, for children. Prawns, to grow old bent and happy. I’m telling you for the menu."
+  },
+  {
+   "id": "ltr04-05",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Le uova di aringa le ho mangiate io, per te. Poi fai come vuoi.",
+   "en": "I ate the herring roe for you. After that, do as you please."
+  },
+  {
+   "id": "ltr04-06",
+   "who": "fumiko",
+   "style": "letter",
+   "if": "beat:bruno-1",
+   "it": "Quello che grida gli ordini: da noi c’era un pescatore così. Gli parlavo guardandolo in faccia, e capiva tutto.",
+   "en": "The one who shouts his orders: we had a fisherman like that. I spoke to him looking him in the face, and he understood everything."
+  },
+  {
+   "id": "ltr04-07",
+   "who": "emi",
+   "style": "thought",
+   "it": "Ieri a mezzanotte, a Wakasa, erano le otto del mattino. Il primo sole dell’anno sul mare, e io qui a servire [[toshikoshisoba|toshikoshi soba]].",
+   "en": "At midnight last night it was eight in the morning in Wakasa. The year’s first sun on the sea, and me here serving [[toshikoshisoba|toshikoshi soba]]."
+  },
+  {
+   "id": "ltr04-08",
+   "who": "emi",
+   "style": "thought",
+   "if": "beat:midori-4",
+   "it": "Midori ha telefonato a sua zia alle otto del mattino di Tsuruga. Chissà se anche la nonna era sveglia, a guardare il mare.",
+   "en": "Midori phoned her aunt at eight in the morning, Tsuruga time. I wonder if Grandma was awake too, looking at the sea."
+  },
+  {
+   "id": "ltr04-09",
+   "who": "emi",
+   "style": "thought",
+   "it": "Tre piani invece di cinque. La nonna non scrive mai che è stanca. Scrive la misura delle scatole.",
+   "en": "Three tiers instead of five. Grandma never writes that she’s tired. She writes the size of the boxes."
+  }
+ ]
+}

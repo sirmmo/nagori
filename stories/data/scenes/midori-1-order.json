@@ -1,0 +1,109 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/midori-1-order.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "midori-1-order",
+ "beat": "midori-1",
+ "budget": 12,
+ "cast": [
+  "midori"
+ ],
+ "lines": [
+  {
+   "id": "m1o-01",
+   "who": "narr",
+   "it": "Legge le strisce del menù. Le labbra si muovono, in giapponese.",
+   "en": "She reads the menu strips. Her lips move, in Japanese."
+  },
+  {
+   "id": "m1o-02",
+   "who": "midori",
+   "it": "[[sumimasen|Sumimasen]]… nurukan, ichigō, onegaishimasu.",
+   "en": "[[sumimasen|Sumimasen]]… nurukan, ichigō, onegaishimasu."
+  },
+  {
+   "id": "m1o-03",
+   "who": "narr",
+   "it": "(Scusi… un [[go|gō]] di sakè tiepido, per favore.)",
+   "en": "(Excuse me… one [[go|gō]] of lukewarm sake, please.)"
+  },
+  {
+   "id": "m1o-04",
+   "who": "midori",
+   "it": "Oh, scusi. Volevo dire: un sakè tiepido, per favore. L’abitudine.",
+   "en": "Oh, sorry. I mean: a lukewarm sake, please. Habit."
+  },
+  {
+   "id": "m1o-05",
+   "choice": [
+    {
+     "id": "m1o-c1",
+     "it": "Rispondi in giapponese: “Hai, nurukan ichigō. Oden mo ikaga desu ka?”",
+     "en": "Answer in Japanese: “Hai, nurukan ichigō. Oden mo ikaga desu ka?”",
+     "tag": {
+      "it": "si sente meno lontana",
+      "en": "she feels less far away"
+     },
+     "set": {
+      "flag": {
+       "midori_japanese": true
+      },
+      "wants": [
+       "sake",
+       "oden"
+      ],
+      "temp": "nurukan",
+      "mood": 1
+     },
+     "goto": "jp"
+    },
+    {
+     "id": "m1o-c2",
+     "it": "Rispondi in italiano: “Tiepido, certo. Anche un po’ di oden?”",
+     "en": "Answer in Italian: “Lukewarm, of course. Some oden as well?”",
+     "tag": {
+      "it": "rispetti la sua scelta",
+      "en": "you respect her choice"
+     },
+     "set": {
+      "wants": [
+       "sake",
+       "oden"
+      ],
+      "temp": "nurukan"
+     },
+     "goto": "it"
+    }
+   ]
+  },
+  {
+   "label": "jp"
+  },
+  {
+   "id": "m1o-06",
+   "who": "narr",
+   "it": "(Certo, un gō tiepido. Gradisce anche dell’[[oden]]?)",
+   "en": "(Of course, one gō lukewarm. Would you like some [[oden]] too?)"
+  },
+  {
+   "id": "m1o-07",
+   "who": "midori",
+   "it": "…Hai. Onegaishimasu. Lei parla giapponese!",
+   "en": "…Hai. Onegaishimasu. You speak Japanese!"
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "it"
+  },
+  {
+   "id": "m1o-08",
+   "who": "midori",
+   "it": "Sì, grazie. Un daikon e un uovo, se ci sono.",
+   "en": "Yes, thank you. A daikon and an egg, if you have them."
+  },
+  {
+   "label": "end"
+  }
+ ]
+}

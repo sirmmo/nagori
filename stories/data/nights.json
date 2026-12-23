@@ -1,0 +1,56 @@
+{
+ "_about": "The clock of a Nagori night (210 minutes from 23:30), and who the first nights ask the shop to bring.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "clock": {
+  "open": 0,
+  "lastOrders": 180,
+  "close": 210,
+  "closingFrom": 150
+ },
+ "nights": [
+  {
+   "n": 1,
+   "expect": [],
+   "conversations": [
+    "conv-n1-nightwork"
+   ]
+  },
+  {
+   "n": 2,
+   "expect": [
+    {
+     "who": "midori",
+     "at": 12
+    },
+    {
+     "who": "ottavio",
+     "at": 15,
+     "with": "midori"
+    }
+   ],
+   "conversations": [
+    "conv-n2-ottavio-midori",
+    "conv-n2-money"
+   ],
+   "stories": [
+    {
+     "who": "ottavio",
+     "scenes": [
+      "ottavio-2-door",
+      "ottavio-2-order",
+      "ottavio-2-food",
+      "ottavio-2-bill"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "expect": [],
+   "conversations": [
+    "conv-n3-nightwork"
+   ],
+   "intro": "night3-intro"
+  }
+ ]
+}

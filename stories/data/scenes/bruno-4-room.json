@@ -1,0 +1,190 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/bruno-4-room.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "bruno-4-room",
+ "beat": "bruno-4",
+ "budget": 22,
+ "cast": [
+  "bruno"
+ ],
+ "lines": [
+  {
+   "id": "bru4-01",
+   "who": "narr",
+   "it": "Bruno ride più forte del solito, da solo, davanti al [[karaage]]. Poi smette di colpo.",
+   "en": "Bruno laughs louder than usual, alone, over his [[karaage]]. Then stops dead."
+  },
+  {
+   "id": "bru4-02",
+   "who": "bruno",
+   "it": "Mi hanno promosso. Alla sala piccola.",
+   "en": "I’ve been promoted. To the small room."
+  },
+  {
+   "id": "bru4-03",
+   "who": "bruno",
+   "it": "Cantautori. Una chitarra e trenta persone che piangono piano. Il volume massimo è un sospiro.",
+   "en": "Singer-songwriters. One guitar and thirty people crying quietly. Maximum volume: a sigh."
+  },
+  {
+   "id": "bru4-04",
+   "who": "bruno",
+   "it": "Dicono che i miei mix tagliano. Che fischiano, che fanno male. Per forza: alzo gli acuti che non sento.",
+   "en": "They say my mixes cut. That they’re shrill, they hurt. Of course they are: I’m boosting the highs I can’t hear."
+  },
+  {
+   "id": "bru4-05",
+   "who": "bruno",
+   "it": "La sala grande adesso la fa Ilaria. Ventiquattro anni. Le ho insegnato io ad avvolgere un cavo.",
+   "en": "The big room is Ilaria’s now. Twenty-four. I’m the one who taught her to coil a cable.",
+   "note": "b_smallroom"
+  },
+  {
+   "id": "bru4-06",
+   "who": "bruno",
+   "if": "flag:bruno_test=booked",
+   "it": "L’audiometria l’ho fatta. Ti chiudono in una cabina tipo frigorifero, cuffie, bip. «Alzi la mano quando sente il bip.»",
+   "en": "I did the hearing test. They shut you in a booth like a fridge, headphones, beeps. “Raise your hand when you hear the beep.”"
+  },
+  {
+   "id": "bru4-07",
+   "who": "bruno",
+   "if": "flag:bruno_test=booked",
+   "it": "A un certo punto ho alzato la mano senza sentire niente. Per orgoglio. Il tecnico ha fatto finta di niente.",
+   "en": "At one point I put my hand up without hearing a thing. Out of pride. The technician pretended not to notice."
+  },
+  {
+   "id": "bru4-08",
+   "who": "bruno",
+   "if": "flag:bruno_test=booked",
+   "it": "La curva scende a destra come una pista da sci. Calo da rumore, sugli acuti. Apparecchi: costano come un mixer buono.",
+   "en": "The curve slopes down to the right like a ski run. Noise damage, in the highs. Hearing aids: they cost as much as a good mixing desk.",
+   "note": "b_skislope"
+  },
+  {
+   "id": "bru4-09",
+   "who": "bruno",
+   "if": "flag:bruno_test=later",
+   "it": "Il test non l’ho fatto. Lo so. Non guardarmi così: ormai le facce le leggo meglio delle parole.",
+   "en": "I haven’t done the test. I know. Don’t look at me like that: these days I read faces better than words."
+  },
+  {
+   "id": "bru4-10",
+   "who": "bruno",
+   "if": "!flag:bruno_test",
+   "it": "Il capo dice che sto diventando sordo. Non sono sordo: sono stanco. …Sono anche un po’ sordo.",
+   "en": "The boss says I’m going deaf. I’m not deaf: I’m tired. …I’m a bit deaf as well."
+  },
+  {
+   "id": "bru4-11",
+   "choice": [
+    {
+     "id": "bru4-c1",
+     "it": "“Gente che ascolta davvero, in silenzio. Non è poco.”",
+     "en": "“People actually listening, in silence. That’s not nothing.”",
+     "tag": {
+      "it": "ci ride sopra",
+      "en": "he can laugh about it"
+     },
+     "set": {
+      "mood": 1
+     },
+     "goto": "joke"
+    },
+    {
+     "id": "bru4-c2",
+     "it": "“E Ilaria? È brava?”",
+     "en": "“And Ilaria? Is she good?”",
+     "tag": {
+      "it": "è generoso con lei",
+      "en": "he’s generous about her"
+     },
+     "goto": "ilaria"
+    },
+    {
+     "id": "bru4-c3",
+     "if": "!flag:bruno_test=booked",
+     "it": "“Prenota il test. Per la sala piccola, se non per te.”",
+     "en": "“Book the test. For the small room, if not for yourself.”",
+     "tag": {
+      "it": "prenota il test",
+      "en": "he books the test"
+     },
+     "set": {
+      "flag": {
+       "bruno_test": "booked"
+      }
+     },
+     "goto": "book"
+    }
+   ]
+  },
+  {
+   "label": "joke"
+  },
+  {
+   "id": "bru4-12",
+   "who": "bruno",
+   "it": "Non è poco, no. Ieri uno ha sussurrato una canzone su sua nonna, e io l’ho portata fino in fondo alla sala. Senza alzare niente.",
+   "en": "It isn’t nothing, no. Last night a lad whispered a song about his gran, and I carried it to the back of the room. Without boosting a thing."
+  },
+  {
+   "id": "bru4-13",
+   "who": "bruno",
+   "it": "Accidenti a te. Hai ragione.",
+   "en": "Damn you. You’re right."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "ilaria"
+  },
+  {
+   "id": "bru4-14",
+   "who": "bruno",
+   "it": "È brava. È bravissima. Gliel’ho insegnato io, ed è questa la parte peggiore.",
+   "en": "She’s good. She’s very good. I taught her, and that’s the worst part."
+  },
+  {
+   "id": "bru4-15",
+   "who": "bruno",
+   "it": "Il primo giorno le ho regalato i tappi su misura, quelli coi filtri. «Mettili sempre. Fai come dico, non come faccio.»",
+   "en": "On her first day I gave her custom earplugs, the filtered kind. “Always wear them. Do as I say, not as I do.”"
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "book"
+  },
+  {
+   "id": "bru4-16",
+   "who": "narr",
+   "it": "Bruno guarda il pollo a lungo, come se dovesse firmarlo.",
+   "en": "Bruno looks at the chicken for a long time, as if he had to sign it."
+  },
+  {
+   "id": "bru4-17",
+   "who": "bruno",
+   "it": "Per la sala piccola. …Va bene. Lunedì chiamo. Ma se mi danno gli apparecchi, li voglio rossi. Che si vedano.",
+   "en": "For the small room. …All right. I’ll ring on Monday. But if they give me hearing aids, I want red ones. Let them show."
+  },
+  {
+   "label": "end"
+  },
+  {
+   "id": "bru4-18",
+   "who": "bruno",
+   "it": "Sai qual è la cosa? Non è il lavoro. È che la musica la sento ancora, ma come da dietro una porta.",
+   "en": "You know what it is? It’s not the job. It’s that I still hear music, but as if through a door."
+  },
+  {
+   "id": "bru4-19",
+   "who": "emi",
+   "style": "thought",
+   "it": "Da dietro una porta. Come la cucina di Fumiko, la notte, quando io dormivo di sopra.",
+   "en": "Through a door. Like Fumiko’s kitchen at night, when I slept upstairs."
+  }
+ ]
+}

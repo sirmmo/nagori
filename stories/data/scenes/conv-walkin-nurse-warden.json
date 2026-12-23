@@ -1,0 +1,82 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-walkin-nurse-warden.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-walkin-nurse-warden",
+ "overheard": true,
+ "pair": [
+  "nurse",
+  "warden"
+ ],
+ "budget": 10,
+ "cast": [
+  "nurse",
+  "warden"
+ ],
+ "teaser": {
+  "it": "“…davanti all’ospedale, di notte, le macchine storte non le vedo…”",
+  "en": "“…outside the hospital, at night, I don’t see the crooked cars…”"
+ },
+ "lines": [
+  {
+   "id": "cwnw-01",
+   "who": "warden",
+   "it": "Lei è una di quelle del reparto qui dietro? Ha il passo di chi ha fatto dodici ore.",
+   "en": "You’re one of the ward lot from round the back? You walk like someone who’s done twelve hours."
+  },
+  {
+   "id": "cwnw-02",
+   "who": "nurse",
+   "it": "Dodici e mezza. E lei è quello che fa le multe alle tre di notte?",
+   "en": "Twelve and a half. And you’re the one who writes tickets at three in the morning?"
+  },
+  {
+   "id": "cwnw-03",
+   "who": "warden",
+   "it": "Quello. Ma davanti all’ospedale, di notte, le macchine storte non le vedo.",
+   "en": "That’s me. But outside the hospital, at night, I don’t see the crooked cars."
+  },
+  {
+   "id": "cwnw-04",
+   "who": "nurse",
+   "it": "Non le vede?",
+   "en": "You don’t see them?"
+  },
+  {
+   "id": "cwnw-05",
+   "who": "warden",
+   "it": "Sono di chi è dentro a lavorare, o di chi è dentro ad aspettare. Una multa, a quell’ora, è una cattiveria.",
+   "en": "They belong to people inside working, or inside waiting. A ticket, at that hour, is just spite.",
+   "note": "w_warden_cars"
+  },
+  {
+   "id": "cwnw-06",
+   "who": "nurse",
+   "it": "Allora la mia utilitaria bianca, quella con lo specchietto attaccato col nastro…",
+   "en": "So my little white car, the one with the wing mirror taped on…"
+  },
+  {
+   "id": "cwnw-07",
+   "who": "warden",
+   "it": "Mai vista. E cambi quel nastro: è grigio, si nota.",
+   "en": "Never seen it. And change that tape: it’s grey, it shows."
+  },
+  {
+   "id": "cwnw-08",
+   "who": "nurse",
+   "it": "E lei, di giorno, dorme?",
+   "en": "And you, do you sleep in the daytime?"
+  },
+  {
+   "id": "cwnw-09",
+   "who": "warden",
+   "it": "Mia moglie dice di sì. Io dico che chiudo gli occhi e conto i motorini.",
+   "en": "My wife says I do. I say I close my eyes and count scooters."
+  },
+  {
+   "id": "cwnw-10",
+   "who": "narr",
+   "it": "L’infermiera ride. Il vigile si toglie il berretto e lo posa sul banco, come un gatto che si accuccia.",
+   "en": "The nurse laughs. The warden takes off his cap and sets it on the counter, like a cat settling down."
+  }
+ ]
+}

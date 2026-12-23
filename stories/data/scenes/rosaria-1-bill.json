@@ -1,0 +1,45 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/rosaria-1-bill.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "rosaria-1-bill",
+ "beat": "rosaria-1",
+ "budget": 6,
+ "cast": [
+  "rosaria"
+ ],
+ "lines": [
+  {
+   "id": "ros1b-01",
+   "who": "rosaria",
+   "it": "Quanto le devo? Mi dica la cifra giusta: trentotto anni di segreteria in una scuola media, i conti li rifaccio.",
+   "en": "What do I owe you? Give me the right figure: thirty-eight years in a school office, I’ll check your sums."
+  },
+  {
+   "id": "ros1b-02",
+   "who": "rosaria",
+   "it": "Lo sa che quel muro è mezzo mio? Quello con la crepa. Metà a me e metà a Gino: ce l’ha lasciato il babbo.",
+   "en": "Did you know that wall is half mine? The one with the crack. Half mine, half Gino’s: our father left it to us.",
+   "note": "r_owner"
+  },
+  {
+   "id": "ros1b-03",
+   "who": "rosaria",
+   "it": "Stia tranquilla: le crepe le pago io. Buonanotte. Si fa per dire.",
+   "en": "Don’t worry: the cracks are on me. Good night. So to speak."
+  },
+  {
+   "id": "ros1b-04",
+   "who": "rosaria",
+   "if": "flag:rosaria_chair=green",
+   "it": "E la sedia la lasci lì. Torno, eh.",
+   "en": "And leave the chair where it is. I’ll be back, mind."
+  },
+  {
+   "id": "ros1b-05",
+   "who": "emi",
+   "style": "thought",
+   "it": "La padrona di casa, allora. Il contratto l’ho firmato con Gino, in un bar di Cesenatico. Di una sorella non aveva parlato.",
+   "en": "My landlady, then. I signed the lease with Gino, in a café in Cesenatico. He never mentioned a sister."
+  }
+ ]
+}

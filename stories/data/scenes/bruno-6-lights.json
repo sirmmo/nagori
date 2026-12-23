@@ -1,0 +1,211 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/bruno-6-lights.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "bruno-6-lights",
+ "beat": "bruno-6",
+ "budget": 28,
+ "cast": [
+  "bruno"
+ ],
+ "lines": [
+  {
+   "id": "bru6-01",
+   "who": "narr",
+   "it": "Fa caldo. La porta è aperta sul Pratello, e Bruno entra con la maglietta di un tour del novantanove, il nome del gruppo lavato via.",
+   "en": "It’s hot. The door stands open onto the Pratello, and Bruno comes in wearing a tour T-shirt from ’99, the band’s name washed away."
+  },
+  {
+   "id": "bru6-02",
+   "who": "bruno",
+   "it": "Sai cosa sono le luci in sala? Alla fine del concerto le accendono tutte insieme. È finita, e la gente si guarda in faccia.",
+   "en": "You know house lights? At the end of a show they bring them all up at once. It’s over, and people look each other in the face."
+  },
+  {
+   "id": "bru6-03",
+   "who": "narr",
+   "if": "outcome:bruno=resolved",
+   "it": "Bruno gira la testa. Dietro ogni orecchio, un apparecchio piccolo e rosso, come il fanalino di una bici.",
+   "en": "Bruno turns his head. Behind each ear, a small red hearing aid, like a bicycle’s rear light."
+  },
+  {
+   "id": "bru6-04",
+   "who": "bruno",
+   "if": "outcome:bruno=resolved",
+   "it": "Rossi. Se li devo portare, che si vedano.",
+   "en": "Red. If I have to wear them, let them show."
+  },
+  {
+   "id": "bru6-05",
+   "who": "bruno",
+   "if": "outcome:bruno=resolved",
+   "it": "Il primo mese è stato un inferno. Il frigo. I miei passi. Il sacchetto del pane: un incendio.",
+   "en": "The first month was hell. The fridge. My own footsteps. The bread bag: a forest fire."
+  },
+  {
+   "id": "bru6-06",
+   "who": "bruno",
+   "if": "outcome:bruno=resolved",
+   "it": "E la tua pentola. Lo sapevi che la pentola dell’[[oden]] fa tic? Fa tic. Da anni. E io niente.",
+   "en": "And your pot. Did you know the [[oden]] pot ticks? It ticks. For years. And me, nothing."
+  },
+  {
+   "id": "bru6-07",
+   "who": "bruno",
+   "if": "outcome:bruno=resolved",
+   "it": "Il fischio c’è ancora, eh. Non è un miracolo, è un apparecchio. Ma adesso il fischio ha compagnia.",
+   "en": "The ringing’s still there, mind. It’s not a miracle, it’s a hearing aid. But now the ringing has company."
+  },
+  {
+   "id": "bru6-08",
+   "who": "bruno",
+   "if": "outcome:bruno=resolved",
+   "it": "La sala grande non la rifaccio: è di Ilaria, e la fa meglio di me. A settembre insegno, a un corso per tecnici del suono.",
+   "en": "I’m not going back to the big room: it’s Ilaria’s, and she does it better than me. In September I teach, on a course for sound technicians."
+  },
+  {
+   "id": "bru6-09",
+   "who": "bruno",
+   "if": "outcome:bruno=resolved",
+   "it": "Ragazzi di vent’anni. Prima lezione: i tappi. Seconda lezione: i tappi. Dalla terza decidono loro.",
+   "en": "Kids of twenty. Lesson one: earplugs. Lesson two: earplugs. From lesson three, they decide."
+  },
+  {
+   "id": "bru6-10",
+   "who": "bruno",
+   "if": [
+    "outcome:bruno=resolved",
+    "flag:bruno_sound=room"
+   ],
+   "it": "E i tre minuti di Nagori li ho fatti sentire a Midori in cuffia. Ha pianto. Dice di no, ma ha pianto.",
+   "en": "And I played Midori Nagori’s three minutes on headphones. She cried. She says she didn’t, but she cried."
+  },
+  {
+   "id": "bru6-11",
+   "who": "bruno",
+   "if": [
+    "outcome:bruno=resolved",
+    "flag:bruno_sound=kitchen"
+   ],
+   "it": "E il tuo coltello sul tagliere è finito in una tesi, con la nota a piè di pagina. La nota sono io.",
+   "en": "And your knife on the board has ended up in a thesis, with a footnote. I’m the footnote."
+  },
+  {
+   "id": "bru6-12",
+   "who": "bruno",
+   "if": [
+    "outcome:bruno=resolved",
+    "flag:bruno_sound=street"
+   ],
+   "it": "E adesso registro la città. Il Pratello, i portici, la stazione alle quattro. Qualcuno deve pur sentirla, di notte.",
+   "en": "And now I record the city. The Pratello, the porticoes, the station at four. Somebody has to hear it, at night."
+  },
+  {
+   "id": "bru6-13",
+   "who": "emi",
+   "style": "thought",
+   "if": "outcome:bruno=resolved",
+   "it": "Ha parlato tutta la sera a voce normale. Me ne accorgo solo adesso.",
+   "en": "He’s talked all evening in a normal voice. I only notice now."
+  },
+  {
+   "id": "bru6-14",
+   "who": "narr",
+   "if": "outcome:bruno=open",
+   "it": "Bruno ride forte, più forte di tutti. Le [[ochoko]] tintinnano sul banco. Lui non se ne accorge.",
+   "en": "Bruno laughs loud, louder than anyone. The [[ochoko]] ring on the counter. He doesn’t notice."
+  },
+  {
+   "id": "bru6-15",
+   "who": "bruno",
+   "if": "outcome:bruno=open",
+   "it": "Io sono sempre lì, alla sala piccola. Alzo un po’. Poi un altro po’.",
+   "en": "I’m still there, in the small room. I turn it up a bit. Then a bit more."
+  },
+  {
+   "id": "bru6-16",
+   "who": "bruno",
+   "if": [
+    "outcome:bruno=open",
+    "flag:bruno_test=booked"
+   ],
+   "it": "L’audiometria l’ho fatta. La ricetta per gli apparecchi è nel cassetto, sotto i cavi. A settembre.",
+   "en": "I did the hearing test. The prescription for the hearing aids is in the drawer, under the cables. September."
+  },
+  {
+   "id": "bru6-17",
+   "who": "bruno",
+   "if": [
+    "outcome:bruno=open",
+    "!flag:bruno_test=booked"
+   ],
+   "it": "Il test lo faccio a settembre. Lo dico da due settembri, lo so.",
+   "en": "I’ll do the test in September. I’ve been saying so for two Septembers, I know."
+  },
+  {
+   "id": "bru6-18",
+   "who": "bruno",
+   "if": "outcome:bruno=open",
+   "it": "Ilaria mi copre. Quando un mix taglia, viene al mixer e me lo dice piano, dal lato buono.",
+   "en": "Ilaria covers for me. When a mix cuts, she comes to the desk and tells me quietly, on my good side."
+  },
+  {
+   "id": "bru6-19",
+   "who": "bruno",
+   "if": [
+    "outcome:bruno=open",
+    "flag:bruno_record=done"
+   ],
+   "it": "E Midori ha il Pratello di notte nella tesi. Quello almeno l’ho sentito a metà e registrato intero.",
+   "en": "And Midori has the Pratello at night in her thesis. That, at least, I heard half of and recorded whole."
+  },
+  {
+   "id": "bru6-20",
+   "who": "bruno",
+   "if": "outcome:bruno=open",
+   "it": "Non guardarmi così. Le facce le leggo, ricordi?",
+   "en": "Don’t look at me like that. I read faces, remember?"
+  },
+  {
+   "id": "bru6-21",
+   "who": "emi",
+   "style": "thought",
+   "if": "outcome:bruno=open",
+   "it": "Non dico niente. Alzo il fuoco sotto la pentola, perché borbotti più forte.",
+   "en": "I say nothing. I turn up the flame under the pot, so it mutters louder."
+  },
+  {
+   "id": "bru6-22",
+   "who": "bruno",
+   "it": "Luci in sala, Emi. Si va a casa. Però il due tienimelo: settembre arriva presto.",
+   "en": "House lights, Emi. Time to go home. But keep two for me: September comes round fast."
+  },
+  {
+   "id": "bru6-23",
+   "who": "bruno",
+   "if": "flag:bruno_volume=face",
+   "it": "E tu continua a parlarmi guardandomi. Ci ho fatto l’abitudine.",
+   "en": "And keep facing me when you talk. I’ve got used to it."
+  },
+  {
+   "id": "bru6-24",
+   "who": "bruno",
+   "if": "flag:bruno_volume=pad",
+   "it": "Il foglietto del [[karaage]] ce l’ho ancora. È diventato il mio portafortuna.",
+   "en": "I’ve still got the [[karaage]] slip. It’s become my lucky charm."
+  },
+  {
+   "id": "bru6-25",
+   "who": "bruno",
+   "if": "flag:bruno_volume=loud",
+   "it": "E con me non abbassare mai la voce. È la cosa più gentile che mi abbiano fatto.",
+   "en": "And never lower your voice with me. It’s the kindest thing anyone’s done for me."
+  },
+  {
+   "id": "bru6-26",
+   "who": "emi",
+   "style": "thought",
+   "it": "[[nagori|Nagori]]: quello che resta quando si accendono le luci.",
+   "en": "[[nagori|Nagori]]: what lingers when the house lights come up."
+  }
+ ]
+}

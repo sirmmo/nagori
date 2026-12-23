@@ -1,0 +1,87 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/letter-w7.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "letter-w7",
+ "budget": 11,
+ "cast": [],
+ "title": {
+  "it": "Il pruno",
+  "en": "Plum blossom"
+ },
+ "lines": [
+  {
+   "id": "ltr07-01",
+   "who": "narr",
+   "it": "Nella busta, con la lettera, un fiore di pruno schiacciato. A Wakasa la primavera arriva prima delle lettere.",
+   "en": "In the envelope, with the letter, a pressed plum blossom. In Wakasa, spring arrives before the letters do."
+  },
+  {
+   "id": "ltr07-02",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Cara Emi, i pruni dietro il tempio sono fioriti. Il ginocchio ha deciso di fiorire anche lui: è grosso come un pompelmo.",
+   "en": "Dear Emi, the plum trees behind the temple are in flower. My knee has decided to bloom too: it’s the size of a grapefruit."
+  },
+  {
+   "id": "ltr07-03",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Il dottore giovane dice che il banco è troppo alto per me. Il banco è lo stesso da cinquantadue anni. Sono io che mi abbasso.",
+   "en": "The young doctor says my counter is too high for me. The counter has been the same for fifty-two years. It’s me who’s getting lower."
+  },
+  {
+   "id": "ltr07-04",
+   "who": "fumiko",
+   "style": "letter",
+   "if": "flag:emi_heshiko=yes",
+   "it": "La tua [[heshiko]]: alza il sasso e annusa. Se sa di mare, va bene. Se sa di cantina, scrivimi subito.",
+   "en": "Your [[heshiko]]: lift the stone and sniff. If it smells of the sea, it’s fine. If it smells of the cellar, write to me at once."
+  },
+  {
+   "id": "ltr07-05",
+   "who": "emi",
+   "style": "thought",
+   "if": "flag:emi_heshiko=yes",
+   "it": "Sa di mare. E un po’ di cantina. Decido che è il mare del Pratello.",
+   "en": "It smells of the sea. And a bit of cellar. I decide it’s the Pratello’s sea."
+  },
+  {
+   "id": "ltr07-06",
+   "who": "fumiko",
+   "style": "letter",
+   "if": "!flag:emi_heshiko=yes",
+   "it": "La mia [[heshiko]] di quest’anno è venuta bene. Te ne tengo un pesce. Il più brutto: sono i più buoni.",
+   "en": "This year’s [[heshiko]] has come out well. I’m keeping a fish for you. The ugliest one: they’re the best."
+  },
+  {
+   "id": "ltr07-07",
+   "who": "fumiko",
+   "style": "letter",
+   "if": "beat:giulia-1",
+   "it": "I due ragazzi che arrivano bagnati: dagli sempre i posti vicini. Le coppie giovani stanno vicine finché qualcuno tiene loro i posti.",
+   "en": "The two young ones who come in wet: always give them seats side by side. Young couples stay close as long as someone keeps the seats for them."
+  },
+  {
+   "id": "ltr07-08",
+   "who": "fumiko",
+   "style": "letter",
+   "if": "beat:ottavio-3",
+   "it": "Il tuo ferroviere con la cartolina: chi aspetta una risposta per quarant’anni, di solito, alla fine la scrive lui.",
+   "en": "Your railwayman with the postcard: whoever waits forty years for an answer usually ends up writing it himself."
+  },
+  {
+   "id": "ltr07-09",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Sto mettendo in ordine il mio quaderno delle ricette. Cinquant’anni di macchie. Ti dirò.",
+   "en": "I’m putting my recipe notebook in order. Fifty years of stains. I’ll let you know."
+  },
+  {
+   "id": "ltr07-10",
+   "who": "emi",
+   "style": "thought",
+   "it": "La nonna mette in ordine. La nonna non ha mai messo in ordine niente: sa dove sono le cose.",
+   "en": "Grandma is putting things in order. Grandma has never put anything in order: she just knows where things are."
+  }
+ ]
+}

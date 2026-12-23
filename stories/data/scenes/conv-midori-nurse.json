@@ -1,0 +1,91 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-midori-nurse.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-midori-nurse",
+ "overheard": true,
+ "pair": [
+  "midori",
+  "nurse"
+ ],
+ "budget": 11,
+ "cast": [
+  "midori",
+  "nurse"
+ ],
+ "teaser": {
+  "it": "“…otto ore avanti. Quando qui è mezzanotte, lei fa colazione…”",
+  "en": "“…eight hours ahead. When it’s midnight here, she’s having breakfast…”"
+ },
+ "lines": [
+  {
+   "id": "mnu-01",
+   "who": "nurse",
+   "it": "Anche tu lontana da casa? Hai la faccia di una che fa i conti col fuso.",
+   "en": "Far from home too? You’ve got the face of someone counting time zones."
+  },
+  {
+   "id": "mnu-02",
+   "who": "midori",
+   "it": "Otto ore avanti. Quando qui è mezzanotte, mia zia fa colazione.",
+   "en": "Eight hours ahead. When it’s midnight here, my aunt’s having breakfast."
+  },
+  {
+   "id": "mnu-03",
+   "who": "nurse",
+   "it": "Mia madre è giù al Sud e mi chiama alle sette di sera. Cioè quando dormo. Da sei anni.",
+   "en": "My mum’s down south and she rings me at seven in the evening. When I’m asleep, in other words. For six years."
+  },
+  {
+   "id": "mnu-04",
+   "who": "midori",
+   "it": "E lei risponde?",
+   "en": "And do you answer?"
+  },
+  {
+   "id": "mnu-05",
+   "who": "nurse",
+   "it": "Sempre. Con la voce di una che è sveglia da ore. Mia madre ci crede ancora.",
+   "en": "Always. In the voice of someone who’s been up for hours. Mum still believes it."
+  },
+  {
+   "id": "mnu-06",
+   "who": "midori",
+   "note": "m_phone",
+   "it": "Mia zia ha un telefono nero, nel corridoio. Lo usa una volta all’anno, a Capodanno. Il resto sono lettere.",
+   "en": "My aunt has a black telephone in the hall. She uses it once a year, at New Year. The rest is letters."
+  },
+  {
+   "id": "mnu-07",
+   "who": "midori",
+   "if": "flag:midori_call=truth",
+   "it": "Quest’anno, al telefono nero, le ho detto la verità. Non è caduto niente. Nemmeno il telefono.",
+   "en": "This year, on the black phone, I told her the truth. Nothing fell. Not even the phone."
+  },
+  {
+   "id": "mnu-08",
+   "who": "midori",
+   "if": "flag:midori_call=fine",
+   "it": "Quest’anno le ho detto che va tutto bene. Anch’io ho la voce di una che è sveglia da ore.",
+   "en": "This year I told her it’s all going well. I’ve got the voice of someone who’s been up for hours too."
+  },
+  {
+   "id": "mnu-09",
+   "who": "midori",
+   "if": "flag:midori_call=write",
+   "it": "Quest’anno le ho solo fatto sentire la voce. Il resto gliel’ho scritto. Tre settimane ad andare, tre a tornare.",
+   "en": "This year I just let her hear my voice. The rest I wrote. Three weeks there, three back."
+  },
+  {
+   "id": "mnu-10",
+   "who": "nurse",
+   "it": "Le madri e le zie lo sanno comunque. Fanno finta anche loro. È un lavoro di squadra.",
+   "en": "Mums and aunts know anyway. They pretend too. It’s teamwork."
+  },
+  {
+   "id": "mnu-11",
+   "who": "narr",
+   "it": "Ridono piano, ognuna nella sua tazza. Il tè d’orzo e l’[[amazake]] fumano allo stesso modo.",
+   "en": "They laugh quietly, each into her own cup. The barley tea and the [[amazake]] steam just the same."
+  }
+ ]
+}

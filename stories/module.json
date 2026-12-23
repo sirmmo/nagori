@@ -1,0 +1,181 @@
+{
+ "_about": "Nagori's stories: an OpenIzakaya module (vendor/openizakaya/docs/FORMAT.md) whose room is Nagori's OpenInn shop (`room`). Built by tools/stories.mjs from Izakaya di mezzanotte.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "format": "openizakaya/1",
+ "id": "nagori-stories",
+ "version": "nagori-1",
+ "title": {
+  "it": "Le storie di Nagori",
+  "en": "Nagori's stories"
+ },
+ "venueName": {
+  "it": "Nagori",
+  "en": "Nagori"
+ },
+ "languages": [
+  "it",
+  "en"
+ ],
+ "storage": "nagori-stories",
+ "people": {
+  "host": "emi",
+  "narrator": "narr",
+  "letters": "fumiko"
+ },
+ "money": {
+  "symbol": "€",
+  "decimals": 2,
+  "locales": {
+   "it": "it-IT",
+   "en": "en-GB"
+  },
+  "start": 2400
+ },
+ "time": {
+  "from": "23:30"
+ },
+ "listeners": 1,
+ "attention": 3,
+ "timing": {
+  "overheardAfter": 3,
+  "overheardFor": 25
+ },
+ "respect": {
+  "careAfter": 2,
+  "careDrink": "mugicha",
+  "smokingOutside": true,
+  "drunkennessRewarded": false,
+  "alcoholFreeEqual": true
+ },
+ "stages": [
+  {
+   "id": "stranger"
+  },
+  {
+   "id": "kaomishiri",
+   "visits": 1
+  },
+  {
+   "id": "joren",
+   "visits": 2
+  },
+  {
+   "id": "bottle",
+   "keepsake": true
+  },
+  {
+   "id": "friend",
+   "keepsake": true,
+   "afterBeat": 5
+  }
+ ],
+ "keepsake": {
+  "afterBeat": 3,
+  "shelf": 4
+ },
+ "tutorial": {
+  "joinsFrom": 2,
+  "returning": [
+   "conv-n2-ottavio-midori",
+   "conv-n2-money",
+   "conv-n3-nightwork",
+   "conv-n1-nightwork"
+  ]
+ },
+ "scheduler": {
+  "maxBeats": 2,
+  "regularChance": 0.55,
+  "start": 8,
+  "walkins": {
+   "min": 2,
+   "max": 10,
+   "crowd": 3,
+   "repeat": 0.8,
+   "base": 2
+  }
+ },
+ "outcomes": {
+  "drift": {
+   "from": 2,
+   "to": 5,
+   "min": 3
+  },
+  "resolvedStages": [
+   "bottle",
+   "friend"
+  ]
+ },
+ "closing": {
+  "item": "ochazuke"
+ },
+ "room": {
+  "phase": "night",
+  "week": 7,
+  "people": {
+   "ottavio": "ottavio",
+   "midori": "midori",
+   "bruno": "bruno",
+   "rosaria": "rosaria"
+  },
+  "walkins": {
+   "nightshift": [
+    "nurse",
+    "rider",
+    "taxi",
+    "warden",
+    "porter",
+    "baker"
+   ],
+   "student": [
+    "student",
+    "erasmus"
+   ],
+   "crowd": [
+    "fans"
+   ]
+  },
+  "items": {
+   "sake": "atsukan",
+   "tortellini_dashi": "ochazuke",
+   "shochu": "hiya",
+   "pignoletto": "hiya"
+  },
+  "seasons": {
+   "autunno": "autumn",
+   "inverno": "winter",
+   "primavera": "spring",
+   "estate": "summer"
+  },
+  "cold": [
+   "autumn",
+   "winter"
+  ],
+  "events": {
+   "newyear": [
+    2,
+    7
+   ],
+   "blackout": [
+    3,
+    3
+   ]
+  },
+  "arrive": [
+   8,
+   150
+  ],
+  "meet": 3,
+  "shelf": "shelf",
+  "neighbours": {
+   "within": 0.6,
+   "same": [
+    "table2",
+    "table4",
+    "zataku",
+    "private_table",
+    "standtable",
+    "window_seat"
+   ]
+  }
+ }
+}

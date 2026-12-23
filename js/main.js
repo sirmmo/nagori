@@ -10,6 +10,8 @@ import { loadArt, portrait, icon, artPacks } from './art.js';
 import { startAchievements } from './achievements.js';
 import { toFoundryScene } from '../vendor/openinn/foundry.js';
 import { sceneCode, sceneFile, sceneFileName, sceneSummary } from '../vendor/openinn/ofm-scene.js';
+import * as stories from './stories.js';
+import { st } from './stories-i18n.js';
 
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
@@ -99,6 +101,8 @@ async function boot() {
   catalog = game.catalog;
   view.setSeed(seed);
   await view.load(catalog, (k) => { $('loadbar').style.width = `${Math.round(k * 100)}%`; });
+  // The stories (stories/, on OpenIzakaya): their settings and their log come with the save.
+  try { await stories.init(storyCtx, { seed, saved: commands ? saved?.stories : { settings: saved?.stories?.settings } }); } catch (e) { console.warn('stories:', e); }
   try { achievements = await startAchievements(catalog.look || {}, catalog); } catch (e) { console.warn('achievements:', e); }
   setupHud();
   // On a phone the preview lives at the top of the panel, out of the way of the scene.
@@ -111,7 +115,7 @@ async function boot() {
   $('loading').hidden = true;
   $('hud').hidden = false;
   frame();
-  window.__nagori = { send, foundry: showFoundry, state: () => S, game: () => game, view, setSpeed, setTab, setTool, setLevel, setLayer, forecast: (c) => forecast(c), guide: () => guideStep, options: () => options, report: () => report, skipGuide };
+  window.__nagori = { send, stories, foundry: showFoundry, state: () => S, game: () => game, view, setSpeed, setTab, setTool, setLevel, setLayer, forecast: (c) => forecast(c), guide: () => guideStep, options: () => options, report: () => report, skipGuide };
   if (!commands && options.guide) startGuide();
   else guideStep = null;
   render();
@@ -184,6 +188,7 @@ async function restart(opts = options, seed = newSeed()) {
   game = g;
   catalog = game.catalog;
   view.setSeed(seed);
+  stories.reset(seed);
   for (const m of [view.guests, view.cells, view.units, view.walls]) {
     for (const v of m.values()) view.scene.remove(v.obj || v.group);
     m.clear();
@@ -207,7 +212,7 @@ async function restart(opts = options, seed = newSeed()) {
 
 function save() {
   try {
-    localStorage.setItem(SAVE_KEY, JSON.stringify({ v: 1, options, ...game.save() }));
+    localStorage.setItem(SAVE_KEY, JSON.stringify({ v: 1, options, ...game.save(), stories: stories.save() }));
   } catch { /* full or private: play on */ }
 }
 
@@ -236,7 +241,7 @@ function localize(err) {
 function send(command, quiet = false) {
   const before = S;
   const money = game.money;
-  const r = game.apply(command);
+  const r = stories.apply(command);
   if (r.error) {
     if (!quiet) toast(localize(plain(r.error)));
     return false;
@@ -399,13 +404,20 @@ function stars(m) {
 }
 
 let toastTimer = null;
-function toast(text) {
+function toast(text, ms = 3200) {
   const el = $('toast');
   el.textContent = text;
   el.hidden = false;
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => { el.hidden = true; }, 3200);
+  toastTimer = setTimeout(() => { el.hidden = true; }, ms);
 }
+
+// What the stories (js/stories.js) use of the page.
+const storyCtx = {
+  game: () => game, get view() { return view; }, S: () => S, speed: () => speed, setSpeed: (n) => setSpeed(n),
+  render: () => render(), toast: (s, ms) => toast(s, ms), portrait: (k, n) => portrait(k, n), save: () => save(),
+  send: (c, quiet) => send(c, quiet), serviceName: (id) => plain(N('service', id)),
+};
 
 function floater(text, x, y, z = 0, bad = false) {
   const p = cellCenter(x, y, z).add({ x: 0, y: 3, z: 0 }).project(view.camera);
@@ -608,7 +620,7 @@ function setupHud() {
     if (!$('menu').hidden && !e.target.closest('#menu') && !e.target.closest('#bMenu')) $('menu').hidden = true;
     const j = e.target.closest('.jp');
     // A glossed word opens the glossary, except inside a button (the button wins).
-    if (j && !e.target.closest('#modal, button, label, .tool')) showGlossary(j.dataset.term);
+    if (j && !e.target.closest('#modal, #story, button, label, .tool')) showGlossary(j.dataset.term);
   });
   $('loadFile').onchange = async (e) => {
     const f = e.target.files[0];
@@ -676,16 +688,20 @@ function setTab(id) {
 
 function renderTabs() {
   const list = S.build ? ['shop', 'menu', 'supply', 'staff', 'report'] : ['night', 'menu', 'report'];
+  // the stories' notebook, after the shop's own tabs (or tonight's)
+  if (stories.on()) list.splice(S.build ? 4 : 1, 0, 'notebook');
   if (!list.includes(tab)) tab = list[0];
   const names = { shop: 'tabShop', menu: 'tabMenu', supply: 'tabSupply', staff: 'tabStaff', report: 'tabReport', night: 'tabNight' };
-  $('tabs').innerHTML = list.map((id) => `<button data-tab="${id}" class="${id === tab ? 'on' : ''}" id="tab-${id}">${t(names[id])}${guideWants(`tab-${id}`) ? '<span class="dot"></span>' : ''}</button>`).join('');
+  const label = (id) => (id === 'notebook' ? st('tabNotebook') : t(names[id]));
+  const dot = (id) => guideWants(`tab-${id}`) || (id === 'notebook' && stories.notebookDot());
+  $('tabs').innerHTML = list.map((id) => `<button data-tab="${id}" class="${id === tab ? 'on' : ''}" id="tab-${id}">${label(id)}${dot(id) ? '<span class="dot"></span>' : ''}</button>`).join('');
   $('tabs').onclick = (e) => { const b = e.target.closest('button[data-tab]'); if (b) setTab(b.dataset.tab); };
 }
 
 function renderPanel() {
   const body = $('panelBody');
   const scroll = body.scrollTop;
-  ({ shop: panelShop, menu: panelMenu, supply: panelSupply, staff: panelStaff, report: panelReport, night: panelNight })[tab]?.(body);
+  ({ shop: panelShop, menu: panelMenu, supply: panelSupply, staff: panelStaff, report: panelReport, night: panelNight, notebook: stories.panel })[tab]?.(body);
   body.scrollTop = scroll;
   const foot = $('panelFoot');
   if (S.build && !S.over) {
@@ -955,8 +971,9 @@ function renderGuestCard() {
   }).join('');
   card.innerHTML = `<h4><span data-p></span>${rich(N('guest', g.kind))}</h4><div class="mood">${t('guestMood')}: ${stars(g.mood)}</div>
     <div class="small">${doing(g)} · ${t('guestPurse')} ${euro(Math.floor(g.purse))}</div>${needs}
-    <button class="btn" id="eject" style="margin-top:6px">${t('showDoor')}</button>`;
+    ${stories.guestExtra(g)}<button class="btn" id="eject" style="margin-top:6px">${t('showDoor')}</button>`;
   card.querySelector('[data-p]').replaceWith(portrait(`guest/${g.kind}`, 32));
+  stories.bindCard(card, g);
   $('eject').onclick = () => { send({ do: 'eject', guest: g.id }); selected = null; renderGuestCard(); };
 }
 
@@ -1029,14 +1046,18 @@ function reportHtml(r) {
 
 function showReport(r) {
   const next = nextAdvice();
-  modal(`<h2><span class="kana">お会計</span>${t('reportTitle', r.night || S.day - 1)}</h2>${reportHtml(r)}
+  modal(`<h2><span class="kana">お会計</span>${t('reportTitle', r.night || S.day - 1)}</h2>${stories.reportHtml()}${reportHtml(r)}
     <p><b>${t('next')}:</b> ${next}</p>
     <div class="actions"><button class="primary" id="mClose">${t('continue')}</button></div>`);
   $('mClose').onclick = closeModal;
+  stories.bindReport($('modalCard'));
+  // a story still waiting at closing is told now, over the report
+  stories.atClosing();
 }
 
 function panelReport(body) {
-  body.innerHTML = report ? `<h3>${t('reportTitle', report.night)}</h3>${reportHtml(report)}` : `<p class="hint">${t('goal')}: ${t(MODE === 'endless' ? 'goalEndless' : 'goalSeason')}</p>`;
+  body.innerHTML = report ? `<h3>${t('reportTitle', report.night)}</h3>${stories.reportHtml()}${reportHtml(report)}` : `<p class="hint">${t('goal')}: ${t(MODE === 'endless' ? 'goalEndless' : 'goalSeason')}</p>`;
+  stories.bindReport(body);
 }
 
 function checkSeasonEnd() { /* the engine's `over` event shows the end */ }
@@ -1116,6 +1137,10 @@ function guideWants(id) { return guideTargets().includes(id); }
 const TOUCH = matchMedia('(pointer: coarse)').matches;
 
 function guideText() {
+  // during the night, once the guided steps are past the opening, the stories may have something to point at
+  // (at night, whatever step the guided afternoon is at: nothing of the afternoon can be done then)
+  const story = !S.build || !guideStep ? stories.guideLine() : null;
+  if (story) return story;
   const en = getLang() === 'en';
   const tap = (s) => (TOUCH ? s.replace(/hover/g, 'tap').replace(/Click to place it/g, 'Tap again to place it').replace(/click the/g, 'tap the').replace(/passa sopra/g, 'tocca').replace(/Clicca per metterla/g, 'Tocca di nuovo per metterla').replace(/clicca la/g, 'tocca la').replace(/Clicca un ospite/g, 'Tocca un ospite').replace(/Click a guest/g, 'Tap a guest') : s);
   return tap(guideText0(en));
@@ -1531,16 +1556,28 @@ function showGlossary(focus) {
 
 function showOptions() {
   let draft = { ...options };
+  let sdraft = stories.options();
   const draw = () => {
     modal(`<h2>${t('optionsTitle')}</h2><p class="hint">${t('optionsHint')}</p>
       <div class="actions" style="margin:0 0 8px">${['normal', 'relaxed', 'sandbox'].map((p) => `<button class="btn" data-preset="${p}">${t(`preset${p[0].toUpperCase()}${p.slice(1)}`)}</button>`).join('')}</div>
       ${Object.keys(OPTIONS).map((k) => `<div class="opt"><label for="o-${k}">${t(`opt.${k}`)}</label><input type="checkbox" class="toggle" id="o-${k}" data-opt="${k}" ${draft[k] ? 'checked' : ''}></div>`).join('')}
-      <div class="actions"><button class="primary" id="mApply">${t('apply')}</button><button class="btn" id="mClose">${t('close')}</button></div>`);
-    $('modalCard').onchange = (e) => { const c = e.target.closest('[data-opt]'); if (c) draft[c.dataset.opt] = c.checked; };
+      <div class="actions"><button class="primary" id="mApply">${t('apply')}</button><button class="btn" id="mClose">${t('close')}</button></div>
+      ${stories.optionsHtml(sdraft)}
+      <div class="actions"><button class="primary" id="mStories">${t('apply')}</button></div>`);
+    $('modalCard').onchange = (e) => {
+      const c = e.target.closest('[data-opt]');
+      if (c) draft[c.dataset.opt] = c.checked;
+      const s = e.target.closest('[data-sopt]');
+      if (s) { sdraft[s.dataset.sopt] = s.checked; draw(); }
+    };
     $('modalCard').onclick = (e) => {
       const p = e.target.closest('[data-preset]');
       if (p) { draft = { ...withPreset(p.dataset.preset), guide: draft.guide, preview: draft.preview }; draw(); }
+      const sp = e.target.closest('[data-spreset]');
+      if (sp) { sdraft = stories.storyPreset(sp.dataset.spreset); draw(); }
     };
+    // the stories' settings change at once, without starting over
+    $('mStories').onclick = () => { stories.setOptions(sdraft); save(); closeModal(); render(); };
     $('mApply').onclick = () => { closeModal(); restart(draft); };
     $('mClose').onclick = closeModal;
   };
@@ -1552,6 +1589,7 @@ function showCredits() {
   const en = getLang() === 'en';
   modal(`<h2>${t('credits')}</h2>
     <p>${en ? 'Nagori is a management version of <i>Izakaya di mezzanotte</i>, on the <a href="https://github.com/sirmmo/openinn">OpenInn</a> engine (GPL-3.0-or-later) and <a href="https://crates.io/crates/glassbox">GlassBox</a> rules. Code: GPL-3.0-or-later. Characters and places are invented; Via del Pratello, the Mercato delle Erbe and the porticoes are real places of Bologna.' : 'Nagori è la versione gestionale di <i>Izakaya di mezzanotte</i>, sul motore <a href="https://github.com/sirmmo/openinn">OpenInn</a> (GPL-3.0-or-later) e regole <a href="https://crates.io/crates/glassbox">GlassBox</a>. Codice: GPL-3.0-or-later. Personaggi e locale sono inventati; via del Pratello, il Mercato delle Erbe e i portici sono luoghi veri di Bologna.'}</p>
+    <p>${en ? 'The stories (Ottavio, Midori, Bruno, Rosaria, their notes and scenes) are the writing of <i>Izakaya di mezzanotte</i>, © Marco Montanari, all rights reserved, run by the story layer of <a href="https://github.com/sirmmo/openizakaya">OpenIzakaya</a> (GPL-3.0-or-later).' : 'Le storie (Ottavio, Midori, Bruno, Rosaria, i loro appunti e le loro scene) sono la scrittura di <i>Izakaya di mezzanotte</i>, © Marco Montanari, tutti i diritti riservati, sul livello delle storie di <a href="https://github.com/sirmmo/openizakaya">OpenIzakaya</a> (GPL-3.0-or-later).'}</p>
     <h3>${en ? '3D models' : 'Modelli 3D'}</h3>
     <ul><li>3D models by vinish.dev (<a href="https://vinish.dev/free-3d-models/">https://vinish.dev/free-3d-models/</a>), CC BY 4.0: counter, stools, grill, fryer, oden pot, cold board, fridge, sink, hood, low table and floor chairs, folding screen, paper lamp, shoe cabinet, kept-bottle shelf, cookware, yakitori.</li>
     <li>Kenney (<a href="https://kenney.nl">kenney.nl</a>), CC0: Furniture Kit (tables, chairs, walls, toilet, plants, stairs, cold room), Food Kit, Mini Characters (the guests).</li>

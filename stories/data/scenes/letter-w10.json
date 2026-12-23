@@ -1,0 +1,78 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/letter-w10.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "letter-w10",
+ "budget": 9,
+ "cast": [],
+ "title": {
+  "it": "Sei sgabelli",
+  "en": "Six stools"
+ },
+ "lines": [
+  {
+   "id": "ltr10-01",
+   "who": "narr",
+   "it": "La busta è leggera, ma dentro c’è una foto: sei sgabelli, sei clienti, tutti con più rughe del legno.",
+   "en": "The envelope is light, but there’s a photo inside: six stools, six customers, all with more wrinkles than the wood."
+  },
+  {
+   "id": "ltr10-02",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Cara Emi, i clienti l’hanno saputo. Il signor Ono ha pianto nella zuppa, poi ha detto che era troppo salata.",
+   "en": "Dear Emi, the customers have heard. Mr Ono cried into his soup, then said it was too salty."
+  },
+  {
+   "id": "ltr10-03",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Vogliono fare una festa l’ultima sera. Io voglio una sera normale. Faremo una sera normale, con molta gente.",
+   "en": "They want a party on the last night. I want an ordinary night. We’ll have an ordinary night, with a lot of people."
+  },
+  {
+   "id": "ltr10-04",
+   "who": "fumiko",
+   "style": "letter",
+   "if": "beat:ottavio-3",
+   "it": "Il tuo ferroviere avrà finito l’ultimo turno. Digli da parte mia: anche riposare è un mestiere, e all’inizio si sbaglia.",
+   "en": "Your railwayman will have finished his last shift. Tell him from me: resting is a trade too, and at first you get it wrong."
+  },
+  {
+   "id": "ltr10-05",
+   "who": "fumiko",
+   "style": "letter",
+   "if": "beat:rosaria-3",
+   "it": "E la signora del brodo, quella dei muri: dorme? Una padrona di casa che dorme è una buona padrona di casa.",
+   "en": "And the broth lady, the one with the walls: is she sleeping? A landlady who sleeps is a good landlady."
+  },
+  {
+   "id": "ltr10-06",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Il quaderno: usalo. I quaderni chiusi diventano ricordi, e io non voglio diventare un ricordo prima del tempo.",
+   "en": "The notebook: use it. Closed notebooks turn into keepsakes, and I don’t want to become a keepsake before my time."
+  },
+  {
+   "id": "ltr10-07",
+   "who": "emi",
+   "style": "thought",
+   "if": "flag:fumiko_book=shelf",
+   "it": "Il quaderno è ancora sullo scaffale. Lo guardo ogni sera, come un cliente che non ha ancora ordinato.",
+   "en": "The notebook is still on the shelf. I look at it every night, like a customer who hasn’t ordered yet."
+  },
+  {
+   "id": "ltr10-08",
+   "who": "emi",
+   "style": "thought",
+   "if": "!flag:fumiko_book=shelf",
+   "it": "Questa settimana ho cucinato tre pagine del quaderno. Nessuno se n’è accorto. Era quello il punto.",
+   "en": "This week I cooked three pages from the notebook. Nobody noticed. That was the point."
+  },
+  {
+   "id": "ltr10-09",
+   "who": "narr",
+   "it": "Emi appende la foto vicino alla cassa. Sei sgabelli a Wakasa, otto qui. Quattordici posti, e un mare in mezzo.",
+   "en": "Emi pins the photo up by the till. Six stools in Wakasa, eight here. Fourteen seats, and a sea in between."
+  }
+ ]
+}

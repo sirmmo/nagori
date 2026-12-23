@@ -1,0 +1,517 @@
+{
+ "_about": "Ottavio: a regular of Nagori's (Izakaya di mezzanotte's ottavio.json, the week windows on Nagori's calendar).",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio",
+ "person": {
+  "kind": "regular",
+  "sprite": "MaleBusinessManOld",
+  "portrait": {
+   "kind": "image",
+   "name": "portrait/ottavio",
+   "sprite": "MaleBusinessManOld"
+  },
+  "standin": {
+   "skin": "#e3b48f",
+   "hair": "#c9c4b8",
+   "coat": "#33384a",
+   "band": "#9aa3b5"
+  },
+  "name": {
+   "it": "Ottavio",
+   "en": "Ottavio"
+  },
+  "full": {
+   "it": "Ottavio Ferri",
+   "en": "Ottavio Ferri"
+  },
+  "role": {
+   "it": "dirigente movimento di notte in stazione, 63 anni",
+   "en": "night dispatcher at the central station, 63"
+  },
+  "topics": [
+   "trains",
+   "japan",
+   "city",
+   "retirement",
+   "nightwork"
+  ],
+  "traits": [],
+  "seat": 3,
+  "patience": 3,
+  "likes": {
+   "items": [
+    "saba",
+    "yakitori",
+    "oden"
+   ],
+   "tags": [
+    "grilled",
+    "warming"
+   ],
+   "temp": "atsukan"
+  },
+  "dislikes": {
+   "tags": [
+    "fried"
+   ]
+  },
+  "likesText": {
+   "it": "sakè caldo, pesce alla griglia",
+   "en": "hot sake, grilled fish"
+  },
+  "dislikesText": {
+   "it": "i fritti",
+   "en": "anything fried"
+  },
+  "remember": {
+   "firstOption": "ottavio_first_temp",
+   "is": "atsukan",
+   "line": {
+    "it": "caldo, come la prima volta",
+    "en": "hot, like the first time"
+   }
+  },
+  "barks": {
+   "good": [
+    {
+     "id": "b-ot-good1",
+     "it": "Ecco. Questo sì.",
+     "en": "There. That's right."
+    },
+    {
+     "id": "b-ot-good2",
+     "it": "Buono. Non lo dica in giro che l'ho detto.",
+     "en": "Good. Don't tell anyone I said so."
+    },
+    {
+     "id": "b-ot-good3",
+     "it": "Questo lo ordinavo anche da Gino, se Gino l’avesse saputo fare.",
+     "en": "I’d have ordered this at Gino’s too, if Gino could have made it."
+    }
+   ],
+   "ok": [
+    {
+     "id": "b-ot-ok1",
+     "it": "Mh. Si mangia.",
+     "en": "Mm. It's food."
+    },
+    {
+     "id": "b-ot-ok2",
+     "it": "Va bene. Va bene così.",
+     "en": "Fine. That’ll do."
+    }
+   ],
+   "bad": [
+    {
+     "id": "b-ot-bad3",
+     "it": "Mh. Non è la serata giusta, per questo.",
+     "en": "Mm. Not the right night for this."
+    }
+   ],
+   "wait": [
+    {
+     "id": "b-ot-wait1",
+     "it": "In stazione, un ritardo così lo segnalo.",
+     "en": "At the station I'd log a delay like this."
+    },
+    {
+     "id": "b-ot-wait2",
+     "it": "Io i treni li faccio partire in orario, sa.",
+     "en": "I send my trains off on time, you know."
+    }
+   ],
+   "temp": [
+    {
+     "id": "b-ot-temp1",
+     "it": "Caldo, come la prima volta. Se lo ricorda.",
+     "en": "Hot, like the first time. You remembered."
+    }
+   ],
+   "tempoff": [
+    {
+     "id": "b-ot-temp2",
+     "it": "Un po' più caldo, la prossima volta. Piove.",
+     "en": "A bit hotter next time. It's raining."
+    }
+   ],
+   "dislike": [
+    {
+     "id": "b-ot-bad1",
+     "it": "Fritto. A quest'ora. Va be'.",
+     "en": "Fried. At this hour. Fine."
+    }
+   ],
+   "cold": [
+    {
+     "id": "b-ot-bad2",
+     "it": "Freddo. Come il binario sette a gennaio.",
+     "en": "Cold. Like platform seven in January."
+    }
+   ],
+   "hello": [
+    {
+     "id": "b-ot-hello1",
+     "it": "Zero e quaranta. In orario.",
+     "en": "Twenty to one. On time."
+    },
+    {
+     "id": "b-ot-hello2",
+     "it": "Buonasera, [[okami]]. Il tre è ancora mio?",
+     "en": "Evening, [[okami]]. Is three still mine?"
+    },
+    {
+     "id": "b-ot-hello3",
+     "it": "Stasera il Milano è arrivato in anticipo. Non succede mai. È successo.",
+     "en": "The Milan train came in early tonight. It never happens. It happened."
+    },
+    {
+     "id": "b-ot-hello4",
+     "it": "Fuori c’è un’umidità che si taglia col coltello. Il solito, grazie.",
+     "en": "It’s damp enough out there to cut with a knife. The usual, thanks."
+    }
+   ],
+   "soldout": [
+    {
+     "id": "b-ot-sold1",
+     "it": "Finito? Allora è soppresso. Mi dia la coincidenza.",
+     "en": "Sold out? Cancelled, then. Give me the connection."
+    }
+   ]
+  },
+  "recolor": []
+ },
+ "notes": [
+  {
+   "id": "o_station",
+   "about": "ottavio",
+   "subject": "work",
+   "it": "Ottavio fa le notti in stazione da trentun anni.",
+   "en": "Ottavio has worked nights at the station for thirty-one years."
+  },
+  {
+   "id": "o_retire",
+   "about": "ottavio",
+   "subject": "sleep",
+   "it": "Ottavio va in pensione a giugno: \"dovrò imparare a dormire\".",
+   "en": "Ottavio retires in June: \"I'll have to learn to sleep.\""
+  },
+  {
+   "id": "o_gino",
+   "about": "ottavio",
+   "subject": "osteria",
+   "it": "Ottavio veniva da Gino ogni sera dopo il turno, per vent'anni.",
+   "en": "Ottavio came to Gino's every night after his shift, for twenty years."
+  },
+  {
+   "id": "o_chopsticks",
+   "about": "ottavio",
+   "subject": "chopsticks",
+   "it": "Ottavio tiene le bacchette come una penna e non chiede.",
+   "en": "Ottavio holds his chopsticks like a pen, and won't ask."
+  },
+  {
+   "id": "o_fukui",
+   "about": "ottavio",
+   "subject": "fukui",
+   "it": "Nella primavera del 1987 un dirigente di Fukui mostrò a Ottavio il suo quadro.",
+   "en": "In spring 1987 a dispatcher in Fukui showed Ottavio his board."
+  },
+  {
+   "id": "o_mouse",
+   "about": "ottavio",
+   "subject": "work",
+   "it": "Il quadro di Ottavio è stato sostituito da un computer: “i treni, adesso, col mouse”.",
+   "en": "Ottavio’s board has been replaced by a computer: “trains, now, with a mouse”."
+  },
+  {
+   "id": "o_nowrite",
+   "about": "ottavio",
+   "subject": "letters",
+   "it": "Ottavio non ha mai risposto alla cartolina di Hamada.",
+   "en": "Ottavio never wrote back to Hamada’s postcard."
+  },
+  {
+   "id": "o_jacket",
+   "about": "ottavio",
+   "subject": "work",
+   "it": "Ottavio non appende mai la giacca: “quando non ci saranno più treni da far partire”.",
+   "en": "Ottavio never hangs up his jacket: “when there are no more trains to send off”."
+  },
+  {
+   "id": "o_ceiling",
+   "about": "ottavio",
+   "subject": "sleep",
+   "it": "In pensione, a mezzanotte Ottavio si sveglia per il regionale che non deve più far partire.",
+   "en": "Retired, Ottavio wakes at midnight for the regional train he no longer has to send off."
+  }
+ ],
+ "joins": [
+  {
+   "id": "fukui",
+   "notes": [
+    "o_fukui",
+    "m_aunt"
+   ],
+   "kind": "question",
+   "who": "ottavio",
+   "stage": "joren",
+   "scene": "ottavio-3-postcard",
+   "it": "Chiedi a Ottavio del dirigente di Fukui.",
+   "en": "Ask Ottavio about the dispatcher in Fukui.",
+   "short": {
+    "it": "Chiedigli di Fukui",
+    "en": "Ask him about Fukui"
+   }
+  },
+  {
+   "id": "sleep",
+   "notes": [
+    "o_retire",
+    "w_nurse_sleep"
+   ],
+   "kind": "question",
+   "who": "ottavio",
+   "scene": "ottavio-sleep",
+   "it": "Racconta a Ottavio come dorme di giorno l'infermiera.",
+   "en": "Tell Ottavio how the nurse sleeps by day.",
+   "short": {
+    "it": "Parlagli del sonno",
+    "en": "Talk to him about sleep"
+   }
+  },
+  {
+   "id": "reply",
+   "notes": [
+    "o_nowrite",
+    "m_letters"
+   ],
+   "kind": "question",
+   "who": "ottavio",
+   "stage": "joren",
+   "scene": "ottavio-5-reply",
+   "it": "Chiedi a Ottavio se ha mai pensato di rispondere a Hamada.",
+   "en": "Ask Ottavio if he has ever thought of writing back to Hamada.",
+   "short": {
+    "it": "Chiedigli della risposta",
+    "en": "Ask him about a reply"
+   }
+  }
+ ],
+ "arc": {
+  "days": [
+   "wed",
+   "thu",
+   "fri"
+  ],
+  "from": 1,
+  "at": [
+   62,
+   80
+  ],
+  "beats": [
+   {
+    "n": 1,
+    "id": "ottavio-1",
+    "title": {
+     "it": "Il bianco",
+     "en": "The white"
+    },
+    "weeks": [
+     1,
+     1
+    ],
+    "main": "ottavio-1-order",
+    "summary": {
+     "it": "Cercava l’osteria di Gino e ha trovato il sakè caldo.",
+     "en": "He came looking for Gino’s osteria and found hot sake."
+    },
+    "visit": {
+     "greet": "ottavio-1-door",
+     "order": "ottavio-1-order",
+     "served": "ottavio-1-served",
+     "bill": "ottavio-1-bill"
+    }
+   },
+   {
+    "n": 2,
+    "id": "ottavio-2",
+    "title": {
+     "it": "In orario",
+     "en": "On time"
+    },
+    "weeks": [
+     1,
+     1
+    ],
+    "with": "midori",
+    "visit": {
+     "conversation": "conv-n3-ontime"
+    },
+    "main": "conv-n3-ontime",
+    "summary": {
+     "it": "Primavera 1987: un dirigente di Fukui gli mostrò il suo quadro.",
+     "en": "Spring 1987: a dispatcher in Fukui showed him his board."
+    },
+    "needs": [
+     "heard:conv-n2-ottavio-midori"
+    ]
+   },
+   {
+    "n": 3,
+    "id": "ottavio-3",
+    "title": {
+     "it": "La cartolina",
+     "en": "The postcard"
+    },
+    "weeks": [
+     1,
+     2
+    ],
+    "needs": [
+     "join:fukui"
+    ],
+    "visit": {
+     "question": "fukui"
+    },
+    "main": "ottavio-3-postcard",
+    "summary": {
+     "it": "La cartolina di Hamada, con due righe mai lette.",
+     "en": "Hamada’s postcard, with two lines he never read."
+    }
+   },
+   {
+    "n": 4,
+    "id": "ottavio-4",
+    "title": {
+     "it": "Il quadro va in pensione",
+     "en": "The board retires"
+    },
+    "summary": {
+     "it": "Il suo quadro di comando è stato sostituito da un computer. Ordina due tokkuri insieme.",
+     "en": "His signal board has been replaced by a computer. He orders two flasks at once."
+    },
+    "weeks": [
+     2,
+     2
+    ],
+    "needs": [],
+    "visit": {
+     "order": "ottavio-4-board",
+     "bill": "ottavio-4-bill"
+    },
+    "main": "ottavio-4-board"
+   },
+   {
+    "n": 5,
+    "id": "ottavio-5",
+    "title": {
+     "it": "La risposta",
+     "en": "The reply"
+    },
+    "summary": {
+     "it": "Quarant’anni dopo, risponde a Hamada. Midori lo aiuta; lo sgombro fa la sua strada.",
+     "en": "Forty years on, he writes back to Hamada. Midori helps; the mackerel goes its own road."
+    },
+    "weeks": [
+     3,
+     3
+    ],
+    "needs": [
+     "join:reply"
+    ],
+    "with": "midori",
+    "visit": {
+     "question": "reply"
+    },
+    "main": "ottavio-5-reply"
+   },
+   {
+    "n": 6,
+    "id": "ottavio-6",
+    "title": {
+     "it": "Ultimo turno",
+     "en": "Last shift"
+    },
+    "summary": {
+     "it": "Giugno: l’ultimo treno per Porretta, e una giacca appesa.",
+     "en": "June: the last train to Porretta, and a jacket hung up."
+    },
+    "weeks": [
+     4,
+     4
+    ],
+    "needs": [],
+    "visit": {
+     "greet": "ottavio-6-door",
+     "served": "ottavio-6-last"
+    },
+    "main": "ottavio-6-last"
+   }
+  ],
+  "resolved": [
+   "flag:hamada_letter",
+   "beat:ottavio-4"
+  ]
+ },
+ "postcards": {
+  "resolved": {
+   "it": "Cara [[okami]], il biglietto è nel portafoglio, dove stava la cartolina: Fukui, ottobre. Hamada mi aspetta al binario. Mi tenga il tre fino al ritorno. Ottavio Ferri, in orario.",
+   "en": "Dear [[okami]], the ticket’s in my wallet, where the postcard used to be: Fukui, October. Hamada will meet me on the platform. Keep seat three for me till I’m back. Ottavio Ferri, on time."
+  },
+  "open": {
+   "it": "Cara [[okami]], dal Giappone ancora niente. Ma la cassetta la apro ogni mattina alle otto: è il mio turno nuovo. La cartolina resta nel portafoglio, la bottiglia sullo scaffale. Ottavio.",
+   "en": "Dear [[okami]], still nothing from Japan. But I check the letterbox every morning at eight: it’s my new shift. The postcard stays in my wallet, the bottle on the shelf. Ottavio."
+  },
+  "drifted": {
+   "it": "Cara signora del sakè caldo, ho smesso con le notti e il corpo non l’ha ancora capito. Il medico dice di uscire di giorno: ci provo. Passo dal Pratello, ogni tanto, e tiro dritto. O. Ferri",
+   "en": "Dear hot-sake lady, I’ve given up nights and my body hasn’t noticed yet. The doctor says to go out by day: I’m trying. I pass along the Pratello now and then, and keep walking. O. Ferri"
+  }
+ },
+ "glossary": {
+  "ri": {
+   "kana": "里",
+   "romaji": "ri",
+   "it": "antica misura di distanza, circa 4 km",
+   "en": "an old measure of distance, about 4 km",
+   "note": {
+    "it": "Un ri valeva circa 3,9 chilometri. I diciotto ri della strada dello sgombro, da Obama a Kyoto, fanno poco più di settanta chilometri.",
+    "en": "One ri was about 3.9 kilometres. The mackerel road’s eighteen ri, from Obama to Kyoto, come to just over seventy kilometres."
+   }
+  }
+ },
+ "conversations": [
+  {
+   "id": "conv-ottavio-rider",
+   "weeks": [
+    1,
+    3
+   ],
+   "needs": []
+  },
+  {
+   "id": "conv-ottavio-midori-ink",
+   "weeks": [
+    2,
+    3
+   ],
+   "needs": []
+  },
+  {
+   "id": "conv-ottavio-rosaria",
+   "weeks": [
+    4,
+    4
+   ],
+   "needs": [
+    "beat:ottavio-6"
+   ]
+  }
+ ],
+ "bottle": {
+  "item": "sake",
+  "label": {
+   "it": "Ottavio Ferri — [[atsukan]]. Posto tre, in orario.",
+   "en": "Ottavio Ferri — [[atsukan]]. Seat three, on time."
+  }
+ }
+}

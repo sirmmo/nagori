@@ -1,0 +1,83 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-n1-nightwork.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-n1-nightwork",
+ "overheard": true,
+ "pair": [
+  "ottavio",
+  "nurse"
+ ],
+ "budget": 14,
+ "cast": [
+  "ottavio",
+  "nurse"
+ ],
+ "teaser": {
+  "it": "“…anche lei di notte? Da quanto?…”",
+  "en": "“…you work nights too? How long?…”"
+ },
+ "lines": [
+  {
+   "id": "c1-01",
+   "who": "nurse",
+   "it": "Anche lei di notte? Ha la faccia di uno che smonta adesso.",
+   "en": "You work nights too? You’ve got the face of someone just off shift."
+  },
+  {
+   "id": "c1-02",
+   "who": "ottavio",
+   "it": "Dirigente movimento, in stazione. I treni della notte li faccio partire io.",
+   "en": "Dispatcher, at the station. I’m the one who sends the night trains off."
+  },
+  {
+   "id": "c1-03",
+   "who": "ottavio",
+   "it": "Trentun anni di notti. Ho visto più albe io dei fornai.",
+   "en": "Thirty-one years of nights. I’ve seen more dawns than the bakers.",
+   "note": "o_station"
+  },
+  {
+   "id": "c1-04",
+   "who": "nurse",
+   "it": "Io sei, in reparto. E ancora non ho capito come si dorme di giorno.",
+   "en": "Six for me, on the ward. And I still haven’t worked out how to sleep by day."
+  },
+  {
+   "id": "c1-05",
+   "who": "ottavio",
+   "it": "Non si capisce. Ci si arrende.",
+   "en": "You don’t work it out. You give in."
+  },
+  {
+   "id": "c1-06",
+   "who": "nurse",
+   "it": "Io ho le mie regole: tapparelle giù, tappi nelle orecchie, e il telefono mai a letto. Mai.",
+   "en": "I’ve got my rules: shutters down, earplugs in, and never the phone in bed. Never.",
+   "note": "w_nurse_sleep"
+  },
+  {
+   "id": "c1-07",
+   "who": "ottavio",
+   "it": "Il telefono a letto. Ai miei tempi a letto c’era la moglie.",
+   "en": "The phone in bed. In my day it was the wife in bed."
+  },
+  {
+   "id": "c1-08",
+   "who": "nurse",
+   "it": "E adesso?",
+   "en": "And now?"
+  },
+  {
+   "id": "c1-09",
+   "who": "ottavio",
+   "it": "Adesso c’è il telefono.",
+   "en": "Now it’s the phone."
+  },
+  {
+   "id": "c1-10",
+   "who": "narr",
+   "it": "Ridono tutti e due, piano, come chi ha sonno.",
+   "en": "They both laugh, quietly, the way tired people laugh."
+  }
+ ]
+}

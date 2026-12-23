@@ -1,0 +1,460 @@
+{
+ "_about": "Only the dishes the stories name (gestures, keepsakes): the shop's menu is OpenInn's (game/menu.inn).",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "cover": {
+  "price": 0,
+  "cost": 0,
+  "name": {
+   "it": "kinpira di carote",
+   "en": "carrot kinpira"
+  }
+ },
+ "stations": [],
+ "options": [],
+ "items": [
+  {
+   "id": "saba",
+   "kind": "dish",
+   "name": {
+    "it": "Sgombro al sale",
+    "en": "Salt-grilled mackerel"
+   },
+   "sub": {
+    "it": "dell'Adriatico, di stagione",
+    "en": "from the Adriatic, in season"
+   },
+   "price": 0,
+   "cost": 0,
+   "station": "counter",
+   "minutes": 1
+  },
+  {
+   "id": "oden",
+   "kind": "dish",
+   "name": {
+    "it": "Oden, tre pezzi",
+    "en": "Oden, three pieces"
+   },
+   "sub": {
+    "it": "daikon, uovo, konnyaku",
+    "en": "daikon, egg, konnyaku"
+   },
+   "price": 0,
+   "cost": 0,
+   "station": "counter",
+   "minutes": 1
+  },
+  {
+   "id": "ochazuke",
+   "kind": "dish",
+   "name": {
+    "it": "Ochazuke",
+    "en": "Ochazuke"
+   },
+   "sub": {
+    "it": "riso nel tè, sgombro, alga",
+    "en": "rice in tea, mackerel, seaweed"
+   },
+   "price": 0,
+   "cost": 0,
+   "station": "counter",
+   "minutes": 1
+  },
+  {
+   "id": "tortellini_dashi",
+   "kind": "dish",
+   "name": {
+    "it": "Tortellini in dashi",
+    "en": "Tortellini in dashi"
+   },
+   "sub": {
+    "it": "due culture, una padrona: brodo di kombu e katsuobushi",
+    "en": "two cultures, one owner: kombu and katsuobushi broth"
+   },
+   "price": 0,
+   "cost": 0,
+   "station": "counter",
+   "minutes": 1
+  },
+  {
+   "id": "sake",
+   "kind": "drink",
+   "name": {
+    "it": "Sakè junmai, 1 gō",
+    "en": "Junmai sake, 1 gō"
+   },
+   "sub": {
+    "it": "cantina di Fukui (immaginaria), secco · 1 gō = 180 ml",
+    "en": "a Fukui brewery (made up), dry · 1 gō = 180 ml"
+   },
+   "price": 0,
+   "cost": 0,
+   "station": "counter",
+   "minutes": 1
+  },
+  {
+   "id": "shochu",
+   "kind": "drink",
+   "name": {
+    "it": "Shōchū con acqua calda",
+    "en": "Shōchū with hot water"
+   },
+   "sub": {
+    "it": "oyuwari: d’orzo, allungato caldo",
+    "en": "oyuwari: barley shōchū, topped up hot"
+   },
+   "price": 0,
+   "cost": 0,
+   "station": "counter",
+   "minutes": 1
+  },
+  {
+   "id": "pignoletto",
+   "kind": "drink",
+   "name": {
+    "it": "Un bicchiere di Pignoletto",
+    "en": "A glass of Pignoletto"
+   },
+   "sub": {
+    "it": "l'ultima bottiglia della cantina di Gino",
+    "en": "the last bottle from Gino's cellar"
+   },
+   "price": 0,
+   "cost": 0,
+   "station": "counter",
+   "minutes": 1
+  }
+ ],
+ "glossary": {
+  "potesara": {
+   "kana": "ポテサラ",
+   "romaji": "potesara",
+   "it": "insalata di patate",
+   "en": "potato salad",
+   "note": {
+    "it": "L’insalata di patate giapponese, schiacciata e cremosa: un classico da izakaya.",
+    "en": "Japanese potato salad, mashed and creamy: an izakaya classic."
+   }
+  },
+  "ohitashi": {
+   "kana": "お浸し",
+   "romaji": "ohitashi",
+   "it": "verdura in dashi",
+   "en": "greens in dashi",
+   "note": {
+    "it": "Verdura sbollentata e lasciata in un brodo leggero, servita fresca.",
+    "en": "Blanched greens steeped in a light broth, served cool."
+   }
+  },
+  "hiyashitomato": {
+   "kana": "冷やしトマト",
+   "romaji": "hiyashi tomato",
+   "it": "pomodoro freddo",
+   "en": "chilled tomato",
+   "note": {
+    "it": "Pomodoro a fette, ben freddo, con un pizzico di sale: l’estate da izakaya.",
+    "en": "Sliced tomato, well chilled, with a pinch of salt: summer in an izakaya."
+   }
+  },
+  "sashimi": {
+   "kana": "刺身",
+   "romaji": "sashimi",
+   "it": "pesce crudo",
+   "en": "raw fish",
+   "note": {
+    "it": "Pesce crudo a fette, freschissimo, con wasabi e soia.",
+    "en": "Very fresh raw fish, sliced, with wasabi and soy."
+   }
+  },
+  "onigiri": {
+   "kana": "おにぎり",
+   "romaji": "onigiri",
+   "it": "polpetta di riso",
+   "en": "rice ball",
+   "note": {
+    "it": "Riso modellato a mano attorno a un ripieno, spesso avvolto nell’alga.",
+    "en": "Rice shaped by hand around a filling, often wrapped in seaweed."
+   }
+  },
+  "tsukune": {
+   "kana": "つくね",
+   "romaji": "tsukune",
+   "it": "polpette di pollo",
+   "en": "chicken meatballs",
+   "note": {
+    "it": "Polpette di pollo tritato su spiedino, laccate di salsa tare.",
+    "en": "Minced chicken balls on a skewer, glazed with tare."
+   }
+  },
+  "nasudengaku": {
+   "kana": "茄子田楽",
+   "romaji": "nasu dengaku",
+   "it": "melanzana al miso",
+   "en": "miso aubergine",
+   "note": {
+    "it": "Melanzana grigliata e coperta di miso dolce.",
+    "en": "Grilled aubergine topped with sweet miso."
+   }
+  },
+  "ikayaki": {
+   "kana": "イカ焼き",
+   "romaji": "ika-yaki",
+   "it": "calamaro grigliato",
+   "en": "grilled squid",
+   "note": {
+    "it": "Calamaro intero alla griglia, spennellato di soia.",
+    "en": "A whole squid grilled and brushed with soy."
+   }
+  },
+  "kinoko": {
+   "kana": "きのこ",
+   "romaji": "kinoko",
+   "it": "funghi",
+   "en": "mushrooms",
+   "note": {
+    "it": "Funghi; in autunno si cuociono al cartoccio con burro e soia.",
+    "en": "Mushrooms; in autumn they are baked in foil with butter and soy."
+   }
+  },
+  "shishito": {
+   "kana": "ししとう",
+   "romaji": "shishitō",
+   "it": "peperoncino dolce",
+   "en": "sweet green pepper",
+   "note": {
+    "it": "Piccolo peperone verde giapponese; i friggitelli gli somigliano, e anche loro ogni tanto pizzicano.",
+    "en": "A small Japanese green pepper; friggitelli are close cousins, and now and then they bite too."
+   }
+  },
+  "tempura": {
+   "kana": "天ぷら",
+   "romaji": "tenpura",
+   "it": "frittura in pastella",
+   "en": "batter-fried",
+   "note": {
+    "it": "Pastella leggerissima e fredda, olio caldo, sale o brodo per intingere.",
+    "en": "A very light, cold batter, hot oil, salt or a dipping broth."
+   }
+  },
+  "kabocha": {
+   "kana": "かぼちゃ",
+   "romaji": "kabocha",
+   "it": "zucca",
+   "en": "pumpkin",
+   "note": {
+    "it": "La zucca giapponese; qui una zucca del Mercato, stufata in dashi.",
+    "en": "Japanese pumpkin; here a squash from the Mercato, simmered in dashi."
+   }
+  },
+  "nikujaga": {
+   "kana": "肉じゃが",
+   "romaji": "nikujaga",
+   "it": "carne e patate",
+   "en": "meat and potatoes",
+   "note": {
+    "it": "Stufato di casa: manzo, patate e cipolla in soia e mirin.",
+    "en": "A home stew: beef, potato and onion in soy and mirin."
+   }
+  },
+  "yudofu": {
+   "kana": "湯豆腐",
+   "romaji": "yudōfu",
+   "it": "tofu in brodo",
+   "en": "tofu hot pot",
+   "note": {
+    "it": "Tofu scaldato piano in un brodo di alga kombu: piatto d’inverno, di Kyoto.",
+    "en": "Tofu warmed slowly in kombu broth: a winter dish from Kyoto."
+   }
+  },
+  "sakamushi": {
+   "kana": "酒蒸し",
+   "romaji": "sakamushi",
+   "it": "al vapore di sakè",
+   "en": "steamed in sake",
+   "note": {
+    "it": "Cotto al vapore con il sakè: l’alcol evapora, resta il profumo.",
+    "en": "Steamed with sake: the alcohol cooks off, the fragrance stays."
+   }
+  },
+  "asari": {
+   "kana": "あさり",
+   "romaji": "asari",
+   "it": "vongole",
+   "en": "clams",
+   "note": {
+    "it": "Vongole; da Nagori arrivano da Goro, sul delta del Po.",
+    "en": "Clams; at Nagori they come from Goro, on the Po delta."
+   }
+  },
+  "tamagoyaki": {
+   "kana": "玉子焼き",
+   "romaji": "tamagoyaki",
+   "it": "frittata arrotolata",
+   "en": "rolled omelette",
+   "note": {
+    "it": "Uova sbattute con dashi, cotte a strati e arrotolate nella padella quadrata.",
+    "en": "Egg beaten with dashi, cooked in layers and rolled in a square pan."
+   }
+  },
+  "kinpira": {
+   "kana": "きんぴら",
+   "romaji": "kinpira",
+   "it": "verdure saltate",
+   "en": "braised root vegetables",
+   "note": {
+    "it": "Radici a fiammiferi saltate con soia, zucchero e sesamo.",
+    "en": "Root vegetables cut into matchsticks, braised with soy, sugar and sesame."
+   }
+  },
+  "gomaae": {
+   "kana": "胡麻和え",
+   "romaji": "goma-ae",
+   "it": "al sesamo",
+   "en": "with sesame",
+   "note": {
+    "it": "Verdura condita con sesamo tostato e pestato.",
+    "en": "Greens dressed with toasted, ground sesame."
+   }
+  },
+  "tsukemono": {
+   "kana": "漬物",
+   "romaji": "tsukemono",
+   "it": "verdure in salamoia",
+   "en": "pickles",
+   "note": {
+    "it": "Verdure conservate nel sale, nell’aceto o nella crusca di riso.",
+    "en": "Vegetables kept in salt, vinegar or rice bran."
+   }
+  },
+  "sunomono": {
+   "kana": "酢の物",
+   "romaji": "sunomono",
+   "it": "in aceto",
+   "en": "in vinegar",
+   "note": {
+    "it": "Verdure o alghe in aceto di riso: fresco, d’estate.",
+    "en": "Vegetables or seaweed in rice vinegar: fresh, for summer."
+   }
+  },
+  "ginjo": {
+   "kana": "吟醸",
+   "romaji": "ginjō",
+   "it": "sakè pregiato",
+   "en": "premium sake",
+   "note": {
+    "it": "Sakè da riso lucidato a fondo, profumato: si beve fresco, non caldo.",
+    "en": "Sake from highly polished rice, fragrant: drunk cool, not warm."
+   }
+  },
+  "oyuwari": {
+   "kana": "お湯割り",
+   "romaji": "oyuwari",
+   "it": "con acqua calda",
+   "en": "with hot water",
+   "note": {
+    "it": "Shōchū allungato con acqua calda: il grog delle sere fredde.",
+    "en": "Shōchū topped up with hot water: the toddy of cold nights."
+   }
+  },
+  "shochu": {
+   "kana": "焼酎",
+   "romaji": "shōchū",
+   "it": "distillato",
+   "en": "distilled spirit",
+   "note": {
+    "it": "Distillato giapponese di orzo, patata dolce o riso; più leggero di una grappa.",
+    "en": "A Japanese spirit from barley, sweet potato or rice; lighter than grappa."
+   }
+  },
+  "hojicha": {
+   "kana": "ほうじ茶",
+   "romaji": "hōjicha",
+   "it": "tè tostato",
+   "en": "roasted tea",
+   "note": {
+    "it": "Tè verde tostato: poca caffeina, sa di nocciola.",
+    "en": "Roasted green tea: little caffeine, a nutty taste."
+   }
+  },
+  "yuzu": {
+   "kana": "柚子",
+   "romaji": "yuzu",
+   "it": "agrume giapponese",
+   "en": "Japanese citrus",
+   "note": {
+    "it": "Agrume giapponese profumatissimo, tra il limone e il mandarino.",
+    "en": "A very fragrant Japanese citrus, between lemon and mandarin."
+   }
+  },
+  "toshikoshisoba": {
+   "kana": "年越しそば",
+   "romaji": "toshikoshi soba",
+   "it": "soba di fine anno",
+   "en": "year-crossing soba",
+   "note": {
+    "it": "Soba mangiati la notte di San Silvestro: lunghi e facili da spezzare, per lasciarsi alle spalle l’anno.",
+    "en": "Soba eaten on New Year’s Eve: long and easy to bite through, to leave the year behind."
+   }
+  },
+  "ehomaki": {
+   "kana": "恵方巻き",
+   "romaji": "ehōmaki",
+   "it": "rotolo di setsubun",
+   "en": "setsubun roll",
+   "note": {
+    "it": "Rotolo di sushi intero, mangiato a setsubun in silenzio, guardando nella direzione fortunata dell’anno.",
+    "en": "A whole sushi roll eaten in silence on setsubun, facing the year’s lucky direction."
+   }
+  },
+  "reishu": {
+   "kana": "冷酒",
+   "romaji": "reishu",
+   "it": "sakè freddo",
+   "en": "chilled sake",
+   "note": {
+    "it": "Sakè servito freddo; per i sakè profumati, che il caldo appiattirebbe.",
+    "en": "Sake served chilled; for fragrant sakes that heat would flatten."
+   }
+  },
+  "binchotan": {
+   "kana": "備長炭",
+   "romaji": "binchōtan",
+   "it": "carbone bianco",
+   "en": "white charcoal",
+   "note": {
+    "it": "Carbone di quercia durissimo: brucia a lungo, senza fumo né odore.",
+    "en": "Very hard oak charcoal: it burns long, with no smoke or smell."
+   }
+  },
+  "akachochin": {
+   "kana": "赤提灯",
+   "romaji": "akachōchin",
+   "it": "lanterna rossa",
+   "en": "red lantern",
+   "note": {
+    "it": "La lanterna di carta rossa fuori da un izakaya: vuol dire «qui si beve e si mangia».",
+    "en": "The red paper lantern outside an izakaya: it means “food and drink here”."
+   }
+  },
+  "shun": {
+   "kana": "旬",
+   "romaji": "shun",
+   "it": "di stagione",
+   "en": "in season",
+   "note": {
+    "it": "Il momento migliore di un ingrediente: costa meno ed è più buono.",
+    "en": "An ingredient’s best moment: cheaper and better."
+   }
+  },
+  "botorukipu": {
+   "kana": "ボトルキープ",
+   "romaji": "botoru kīpu",
+   "it": "bottiglia in serbo",
+   "en": "kept bottle",
+   "note": {
+    "it": "La bottiglia del cliente fisso, con il suo nome sull’etichetta, che il locale gli tiene da parte.",
+    "en": "A regular’s own bottle, with their name on the tag, kept for them by the bar."
+   }
+  }
+ }
+}

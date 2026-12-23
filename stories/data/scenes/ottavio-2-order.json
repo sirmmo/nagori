@@ -1,0 +1,33 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-2-order.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-2-order",
+ "beat": "ottavio-ambient",
+ "budget": 6,
+ "cast": [
+  "ottavio"
+ ],
+ "lines": [
+  {
+   "id": "o2o-01",
+   "who": "ottavio",
+   "if": "flag:ottavio_first_temp=atsukan",
+   "it": "Come la prima volta. Caldo.",
+   "en": "Like the first time. Hot."
+  },
+  {
+   "id": "o2o-02",
+   "who": "ottavio",
+   "if": "!flag:ottavio_first_temp=atsukan",
+   "it": "Il sakè. E stavolta me lo scelga lei, quanto caldo. Fuori si gela.",
+   "en": "The sake. And this time you choose how hot. It’s freezing out."
+  },
+  {
+   "id": "o2o-03",
+   "who": "emi",
+   "style": "thought",
+   "it": "Stanotte è limpida e fredda. Nove gradi. La prima notte d’inverno, a ottobre.",
+   "en": "Tonight is clear and cold. Nine degrees. The first winter night, in October."
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "_about": "The shared notes and joins (Izakaya di mezzanotte's notes.json).",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "subjects": {
+  "work": {
+   "it": "il lavoro",
+   "en": "work"
+  },
+  "sleep": {
+   "it": "il sonno",
+   "en": "sleep"
+  },
+  "osteria": {
+   "it": "l'osteria di Gino",
+   "en": "Gino's osteria"
+  },
+  "chopsticks": {
+   "it": "le bacchette",
+   "en": "chopsticks"
+  },
+  "fukui": {
+   "it": "Fukui",
+   "en": "Fukui"
+  },
+  "home": {
+   "it": "casa",
+   "en": "home"
+  },
+  "music": {
+   "it": "la musica",
+   "en": "music"
+  },
+  "mackerel": {
+   "it": "lo sgombro",
+   "en": "mackerel"
+  },
+  "letters": {
+   "it": "le lettere",
+   "en": "letters"
+  },
+  "writing": {
+   "it": "la tesi",
+   "en": "the thesis"
+  },
+  "money": {
+   "it": "i soldi",
+   "en": "money"
+  },
+  "rain": {
+   "it": "la pioggia",
+   "en": "rain"
+  },
+  "fumiko": {
+   "it": "la nonna Fumiko",
+   "en": "Grandma Fumiko"
+  },
+  "city": {
+   "it": "la città",
+   "en": "the city"
+  },
+  "family": {
+   "it": "la famiglia",
+   "en": "family"
+  },
+  "lease": {
+   "it": "l’affitto",
+   "en": "the lease"
+  }
+ },
+ "notes": [
+  {
+   "id": "e_heshiko",
+   "about": "emi",
+   "subject": "mackerel",
+   "it": "La nonna Fumiko metteva lo sgombro sotto crusca: la heshiko di Wakasa.",
+   "en": "Grandma Fumiko cured mackerel in rice bran: Wakasa's heshiko."
+  },
+  {
+   "id": "w_nurse_sleep",
+   "about": "nurse",
+   "subject": "sleep",
+   "it": "L'infermiera dorme di giorno: tapparelle giù, tappi, e mai il telefono a letto.",
+   "en": "The nurse sleeps by day: shutters down, earplugs, never the phone in bed."
+  },
+  {
+   "id": "w_student_rent",
+   "about": "student",
+   "subject": "money",
+   "it": "Lo studente paga 450 € per una stanza doppia in via Mascarella.",
+   "en": "The student pays €450 for a shared room on Via Mascarella."
+  },
+  {
+   "id": "w_rider_rain",
+   "about": "rider",
+   "subject": "rain",
+   "it": "Il rider guadagna di più quando piove: \"la pioggia è il mio bonus\".",
+   "en": "The rider earns more when it rains: \"rain is my bonus\"."
+  },
+  {
+   "id": "e_heshiko2",
+   "about": "emi",
+   "subject": "mackerel",
+   "it": "La [[heshiko]] della nonna: una settimana sotto sale, poi un anno sotto crusca e peperoncino, con un sasso sul coperchio.",
+   "en": "Grandma’s [[heshiko]]: a week under salt, then a year under rice bran and chilli, with a stone on the lid."
+  },
+  {
+   "id": "e_wakasa_cup",
+   "about": "emi",
+   "subject": "fumiko",
+   "it": "A Wakasa, quando muore un cliente, la nonna gli lascia una tazza di tè al posto per quarantanove giorni.",
+   "en": "In Wakasa, when a regular dies, Grandma leaves a cup of tea at his seat for forty-nine days."
+  },
+  {
+   "id": "e_book",
+   "about": "emi",
+   "subject": "fumiko",
+   "it": "Nel quaderno della nonna le dosi del [[dashi]] sono sbagliate apposta: “le correggerai a sentimento”.",
+   "en": "In Grandma’s notebook the [[dashi]] measures are wrong on purpose: “you’ll correct them by feel”."
+  },
+  {
+   "id": "e_close",
+   "about": "emi",
+   "subject": "fumiko",
+   "it": "La nonna chiude a fine agosto, dopo cinquantadue anni: “voglio chiudere io, non il ginocchio”.",
+   "en": "Grandma closes at the end of August, after fifty-two years: “I want to close it myself, not my knee”."
+  },
+  {
+   "id": "w_warden_cars",
+   "about": "warden",
+   "subject": "city",
+   "it": "Il vigile non multa mai di notte le macchine davanti all’ospedale: “sono di chi è dentro”.",
+   "en": "The warden never tickets the cars outside the hospital at night: “they belong to people inside”."
+  },
+  {
+   "id": "w_taxi_daughter",
+   "about": "taxi",
+   "subject": "family",
+   "it": "La tassista ha la figlia una settimana sì e una no: per questo fa le notti. I disegni sono sul parasole.",
+   "en": "The taxi driver has her daughter every other week: that’s why she works nights. The drawings are on her sun visor."
+  },
+  {
+   "id": "w_baker_lease",
+   "about": "baker",
+   "subject": "lease",
+   "it": "A settembre il forno di Iacopo chiude: il padrone ne fa un monolocale per turisti.",
+   "en": "Iacopo’s bakery closes in September: the landlord is turning it into a studio flat for tourists."
+  },
+  {
+   "id": "w_erasmus_portici",
+   "about": "erasmus",
+   "subject": "city",
+   "it": "Lo studente di Osaka studia i portici: “qui la città è l’ombrello”.",
+   "en": "The student from Osaka studies the porticoes: “here the city is the umbrella”."
+  }
+ ],
+ "joins": []
+}

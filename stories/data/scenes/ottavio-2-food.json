@@ -1,0 +1,61 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-2-food.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-2-food",
+ "beat": "ottavio-ambient",
+ "budget": 10,
+ "cast": [
+  "ottavio"
+ ],
+ "lines": [
+  {
+   "id": "o2f-01",
+   "who": "narr",
+   "it": "Ottavio tiene le bacchette come una penna. Il boccone gli scappa due volte. Non chiede niente.",
+   "en": "Ottavio holds his chopsticks like a pen. The morsel escapes him twice. He doesn’t ask.",
+   "note": "o_chopsticks"
+  },
+  {
+   "id": "o2f-02",
+   "choice": [
+    {
+     "id": "o2f-c1",
+     "it": "Lascialo fare.",
+     "en": "Let him be.",
+     "tag": {
+      "it": "è orgoglioso",
+      "en": "he’s proud"
+     },
+     "goto": "end"
+    },
+    {
+     "id": "o2f-c2",
+     "it": "Posa una [[renge]] accanto al piatto, senza dire niente.",
+     "en": "Set a [[renge]] beside his plate, without a word.",
+     "tag": {
+      "it": "forse la usa",
+      "en": "he might use it"
+     },
+     "set": {
+      "flag": {
+       "ottavio_renge": true
+      }
+     },
+     "goto": "spoon"
+    }
+   ]
+  },
+  {
+   "label": "spoon"
+  },
+  {
+   "id": "o2f-03",
+   "who": "narr",
+   "it": "Lui guarda il cucchiaio. Guarda Emi. Lo usa, senza commenti, per tutto il resto della cena.",
+   "en": "He looks at the spoon. He looks at Emi. He uses it, without comment, for the rest of the meal."
+  },
+  {
+   "label": "end"
+  }
+ ]
+}

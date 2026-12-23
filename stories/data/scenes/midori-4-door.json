@@ -1,0 +1,38 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/midori-4-door.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "midori-4-door",
+ "beat": "midori-4",
+ "budget": 5,
+ "cast": [
+  "midori"
+ ],
+ "lines": [
+  {
+   "id": "m4d-01",
+   "who": "narr",
+   "if": "event:newyear",
+   "it": "L’ultima notte dell’anno. Il Pratello è pieno di cappellini di carta che vanno verso la piazza, al rogo del Vecchione. Midori va nel senso opposto.",
+   "en": "The last night of the year. The Pratello is full of paper hats heading for the square, to the burning of the Vecchione. Midori is walking the other way."
+  },
+  {
+   "id": "m4d-02",
+   "who": "narr",
+   "if": "!event:newyear",
+   "it": "Midori entra con la sciarpa fino al naso e la borsa dei libri più leggera del solito.",
+   "en": "Midori comes in with her scarf up to her nose and her bag of books lighter than usual."
+  },
+  {
+   "id": "m4d-03",
+   "who": "midori",
+   "it": "Per le feste i miei coinquilini sono tornati tutti a casa. Io no. Il biglietto costava tre mesi d’affitto.",
+   "en": "For the holidays my flatmates all went home. Not me. The ticket cost three months’ rent."
+  },
+  {
+   "id": "m4d-04",
+   "who": "emi",
+   "it": "Il suo otto è libero. E stanotte, per lei, c’è la [[toshikoshisoba|soba]].",
+   "en": "Your eight is free. And tonight there’s [[toshikoshisoba|soba]] for you."
+  }
+ ]
+}

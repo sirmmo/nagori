@@ -1,0 +1,125 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-rosaria-ottavio.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-rosaria-ottavio",
+ "overheard": true,
+ "pair": [
+  "rosaria",
+  "ottavio"
+ ],
+ "beat": "rosaria-2",
+ "budget": 18,
+ "cast": [
+  "rosaria",
+  "ottavio"
+ ],
+ "teaser": {
+  "it": "“…lei è quello del tre. Quello che non si toglieva mai la giacca…”",
+  "en": "“…you’re number three. The one who never took his jacket off…”"
+ },
+ "lines": [
+  {
+   "id": "rosc2-01",
+   "who": "rosaria",
+   "it": "Lei. Il tre. Quello della stazione che non si toglieva mai la giacca.",
+   "en": "You. Number three. The station man who never took his jacket off."
+  },
+  {
+   "id": "rosc2-02",
+   "who": "ottavio",
+   "it": "Me la tolgo. La piego.",
+   "en": "I take it off. I fold it."
+  },
+  {
+   "id": "rosc2-03",
+   "who": "ottavio",
+   "it": "E lei è la signora del sabato. Alla cassa. Mi faceva lo scontrino prima che ordinassi.",
+   "en": "And you’re the Saturday lady. At the till. You rang me up before I’d ordered."
+  },
+  {
+   "id": "rosc2-04",
+   "who": "rosaria",
+   "it": "Ordinava la stessa cosa da vent’anni. Le facevo risparmiare tempo.",
+   "en": "You’d ordered the same thing for twenty years. I was saving you time."
+  },
+  {
+   "id": "rosc2-05",
+   "who": "ottavio",
+   "it": "Adesso il bianco lo prendo caldo. Ed è di riso.",
+   "en": "These days I take my white hot. And it’s made of rice."
+  },
+  {
+   "id": "rosc2-06",
+   "who": "rosaria",
+   "it": "Guardi come ci siamo ridotti. Io bevo brodo di alghe.",
+   "en": "Look what we’ve come to. I’m drinking seaweed broth."
+  },
+  {
+   "id": "rosc2-07",
+   "who": "ottavio",
+   "it": "E lei, alle due, cosa fa in giro?",
+   "en": "And what are you doing out at two?"
+  },
+  {
+   "id": "rosc2-08",
+   "who": "rosaria",
+   "it": "Quello che fa lei. Solo che io non ho treni da far partire.",
+   "en": "Same as you. Only I’ve no trains to send off."
+  },
+  {
+   "id": "rosc2-09",
+   "who": "ottavio",
+   "it": "A giugno nemmeno io. Vado in pensione.",
+   "en": "Come June, neither will I. I’m retiring."
+  },
+  {
+   "id": "rosc2-10",
+   "who": "rosaria",
+   "it": "Allora benvenuto. Si guarda il soffitto e si contano le crepe. Io ne ho un palazzo intero.",
+   "en": "Welcome to the club, then. You stare at the ceiling and count the cracks. I’ve got a whole building of them."
+  },
+  {
+   "id": "rosc2-11",
+   "who": "ottavio",
+   "it": "Il palazzo è ancora vostro? Suo e di Gino?",
+   "en": "The building’s still yours? Yours and Gino’s?"
+  },
+  {
+   "id": "rosc2-12",
+   "who": "rosaria",
+   "it": "Per adesso. Gino lo vuole vendere. Una società che fa appartamenti per turisti: valigette che rotolano sotto i portici tutta la notte.",
+   "en": "For now. Gino wants to sell. To a company that does holiday flats: little suitcases rolling under the porticoes all night.",
+   "note": "r_sell"
+  },
+  {
+   "id": "rosc2-13",
+   "who": "ottavio",
+   "it": "Gino. Che vende. Non ce lo vedo.",
+   "en": "Gino. Selling. I can’t picture it."
+  },
+  {
+   "id": "rosc2-14",
+   "who": "rosaria",
+   "it": "Ha settantatré anni, la pressione alta e il mare davanti. Non è avido: è stanco. Non è la stessa cosa.",
+   "en": "He’s seventy-three, with high blood pressure and the sea out front. He isn’t greedy: he’s tired. It’s not the same thing."
+  },
+  {
+   "id": "rosc2-15",
+   "who": "ottavio",
+   "it": "Se vende, io dopo il turno dove vado?",
+   "en": "If he sells, where do I go after my shift?"
+  },
+  {
+   "id": "rosc2-16",
+   "who": "ottavio",
+   "it": "…Già. A giugno il turno non c’è più.",
+   "en": "…Right. Come June there’s no shift."
+  },
+  {
+   "id": "rosc2-17",
+   "who": "narr",
+   "it": "Restano zitti tutti e due, come due che aspettano lo stesso treno. La pentola dell’[[oden]] borbotta al posto loro.",
+   "en": "They both fall quiet, like two people waiting for the same train. The [[oden]] pot mutters on their behalf."
+  }
+ ]
+}

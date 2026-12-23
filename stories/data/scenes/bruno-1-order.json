@@ -1,0 +1,194 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/bruno-1-order.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "bruno-1-order",
+ "beat": "bruno-1",
+ "budget": 22,
+ "cast": [
+  "bruno"
+ ],
+ "lines": [
+  {
+   "id": "bru1o-01",
+   "who": "narr",
+   "it": "Bruno si siede al posto due col giubbotto ancora umido. Al polso, come un braccialetto, un rotolo di nastro nero da palco.",
+   "en": "Bruno sits at seat two in a jacket still damp from the rain. Round his wrist, like a bracelet, a roll of black gaffer tape."
+  },
+  {
+   "id": "bru1o-02",
+   "who": "bruno",
+   "it": "BUONASERA! Cosa mi dai, a uno che ha appena smontato un palco?",
+   "en": "EVENING! What have you got for a man who’s just struck a stage?"
+  },
+  {
+   "id": "bru1o-03",
+   "who": "narr",
+   "it": "Nel locale non c’è musica. Solo la pentola dell’[[oden]] che borbotta.",
+   "en": "There’s no music in the bar. Only the [[oden]] pot, muttering."
+  },
+  {
+   "id": "bru1o-04",
+   "who": "emi",
+   "it": "Birra alla spina. E stasera il [[karaage]] è buono: pollo fritto, marinato nello zenzero.",
+   "en": "Draught beer. And the [[karaage]] is good tonight: fried chicken, marinated in ginger."
+  },
+  {
+   "id": "bru1o-05",
+   "who": "narr",
+   "it": "Bruno si sporge in avanti. Non guarda la lavagna: guarda la bocca di Emi.",
+   "en": "Bruno leans forward. He isn’t looking at the board: he’s watching Emi’s mouth."
+  },
+  {
+   "id": "bru1o-06",
+   "who": "bruno",
+   "it": "Il cara… cosa? Scusa, ho ancora le casse nelle orecchie. Me lo ripeti?",
+   "en": "The kara… what? Sorry, I’ve still got the speakers in my ears. Say it again?",
+   "note": "b_repeat"
+  },
+  {
+   "id": "bru1o-07",
+   "who": "emi",
+   "style": "thought",
+   "it": "L’ho detto con la voce di sempre. E il locale è quasi vuoto.",
+   "en": "I said it in my normal voice. And the bar’s nearly empty."
+  },
+  {
+   "id": "bru1o-08",
+   "choice": [
+    {
+     "id": "bru1o-c1",
+     "it": "Ripetilo più forte.",
+     "en": "Say it again, louder.",
+     "tag": {
+      "it": "ti sente",
+      "en": "he hears you"
+     },
+     "set": {
+      "flag": {
+       "bruno_volume": "loud"
+      }
+     },
+     "goto": "loud"
+    },
+    {
+     "id": "bru1o-c2",
+     "it": "Scrivilo sul blocco delle comande e giraglielo.",
+     "en": "Write it on the order pad and turn it round for him.",
+     "tag": {
+      "it": "ti legge",
+      "en": "he reads it"
+     },
+     "set": {
+      "flag": {
+       "bruno_volume": "pad"
+      }
+     },
+     "goto": "pad"
+    },
+    {
+     "id": "bru1o-c3",
+     "it": "Guardalo in faccia e ripeti, piano e chiaro.",
+     "en": "Look him in the face and say it again, slowly and clearly.",
+     "tag": {
+      "it": "ti guarda parlare",
+      "en": "he watches you speak"
+     },
+     "set": {
+      "flag": {
+       "bruno_volume": "face"
+      },
+      "mood": 1
+     },
+     "goto": "face"
+    }
+   ]
+  },
+  {
+   "label": "loud"
+  },
+  {
+   "id": "bru1o-09",
+   "who": "emi",
+   "it": "KARAAGE. POLLO FRITTO. E BIRRA.",
+   "en": "KARAAGE. FRIED CHICKEN. AND BEER."
+  },
+  {
+   "id": "bru1o-10",
+   "who": "bruno",
+   "it": "Ecco! Finalmente una che si fa sentire. Le altre bariste mi parlano come in biblioteca.",
+   "en": "There we go! Finally someone who makes herself heard. Everyone else behind a bar talks to me like it’s a library."
+  },
+  {
+   "id": "bru1o-11",
+   "who": "emi",
+   "style": "thought",
+   "it": "Adesso mezzo Pratello sa cosa c’è in menù stasera.",
+   "en": "Half the Pratello now knows what’s on tonight."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "pad"
+  },
+  {
+   "id": "bru1o-12",
+   "who": "narr",
+   "it": "Emi scrive «karaage = pollo fritto. Birra?» e gira il blocco. Bruno legge, e batte due colpi sul foglio come su un fader.",
+   "en": "Emi writes “karaage = fried chicken. Beer?” and turns the pad round. Bruno reads it and taps the page twice, like a fader."
+  },
+  {
+   "id": "bru1o-13",
+   "who": "bruno",
+   "it": "Sì e sì. Comodo, questo. Me lo tengo, se non ti serve.",
+   "en": "Yes and yes. Handy, that. I’ll keep it, if you don’t need it."
+  },
+  {
+   "id": "bru1o-14",
+   "who": "narr",
+   "it": "Strappa il foglietto, lo piega in quattro e lo infila nel portafoglio.",
+   "en": "He tears off the slip, folds it in four and tucks it into his wallet."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "face"
+  },
+  {
+   "id": "bru1o-15",
+   "who": "emi",
+   "it": "Ka-ra-a-ge. Pollo fritto. E una birra?",
+   "en": "Ka-ra-a-ge. Fried chicken. And a beer?"
+  },
+  {
+   "id": "bru1o-16",
+   "who": "bruno",
+   "it": "Sì! Ecco, così. Hai una bella dizione, sai? Dovresti fare la radio.",
+   "en": "Yes! That’s it. Lovely diction, you know? You should be on the radio."
+  },
+  {
+   "id": "bru1o-17",
+   "who": "emi",
+   "style": "thought",
+   "it": "Non ho parlato più forte. Mi ha letto le labbra.",
+   "en": "I didn’t speak any louder. He read my lips."
+  },
+  {
+   "label": "end"
+  },
+  {
+   "id": "bru1o-18",
+   "who": "bruno",
+   "it": "E la birra grande, eh. Sei ore di palco: ho la gola di un fabbro.",
+   "en": "A big one, mind. Six hours on stage: my throat’s a furnace."
+  },
+  {
+   "id": "bru1o-19",
+   "who": "emi",
+   "style": "thought",
+   "it": "Ha chiesto scusa due volte. Tutte e due a voce piena.",
+   "en": "He’s said sorry twice. Both times at full volume."
+  }
+ ]
+}

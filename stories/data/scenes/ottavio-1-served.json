@@ -1,0 +1,58 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-1-served.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-1-served",
+ "beat": "ottavio-1",
+ "budget": 10,
+ "cast": [
+  "ottavio"
+ ],
+ "lines": [
+  {
+   "id": "o1s-01",
+   "who": "narr",
+   "if": "flag:ottavio_drink=sake",
+   "it": "Emi versa il sakè dalla [[tokkuri]] nell’[[ochoko]]. Lui la tiene con due dita, come una tazzina da caffè.",
+   "en": "Emi pours from the [[tokkuri]] into the [[ochoko]]. He holds it with two fingers, like an espresso cup."
+  },
+  {
+   "id": "o1s-02",
+   "who": "ottavio",
+   "if": "flag:ottavio_drink=sake",
+   "it": "…Mh. Non me l’aspettavo. Scalda dalla gola in giù.",
+   "en": "…Mm. Didn’t expect that. It warms you from the throat down."
+  },
+  {
+   "id": "o1s-03",
+   "who": "narr",
+   "if": "flag:ottavio_drink=pignoletto",
+   "it": "Lui alza il bicchiere verso la luce, come per controllare che sia proprio quello.",
+   "en": "He holds the glass up to the light, as if to check it really is the one."
+  },
+  {
+   "id": "o1s-04",
+   "who": "ottavio",
+   "if": "flag:ottavio_drink=pignoletto",
+   "it": "Gino. Sempre troppo freddo. Come piaceva a lui.",
+   "en": "Gino. Always too cold. The way he liked it."
+  },
+  {
+   "id": "o1s-06",
+   "who": "ottavio",
+   "it": "Fuori viene giù che sembra novembre. Da Gino almeno c’era la stufa.",
+   "en": "It’s coming down out there like November. At Gino’s at least there was the stove."
+  },
+  {
+   "id": "o1s-07",
+   "who": "emi",
+   "it": "C’è anche qui, in fondo, dopo il posto otto. Per ora ci si scalda solo un ombrello di Gino che nessuno è tornato a prendere.",
+   "en": "There’s one here too, at the far end past seat eight. So far only an umbrella of Gino’s warms itself there; nobody came back for it."
+  },
+  {
+   "id": "o1s-05",
+   "who": "ottavio",
+   "it": "Adesso mangerei qualcosa. Faccia lei. Basta che non sia fritto.",
+   "en": "I’d eat something now. You choose. As long as it isn’t fried."
+  }
+ ]
+}

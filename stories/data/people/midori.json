@@ -1,0 +1,492 @@
+{
+ "_about": "Midori: a regular of Nagori's (Izakaya di mezzanotte's midori.json, the week windows on Nagori's calendar).",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "midori",
+ "person": {
+  "kind": "regular",
+  "sprite": "FemaleOfficeWorker",
+  "portrait": {
+   "kind": "image",
+   "name": "portrait/midori",
+   "sprite": "FemaleOfficeWorker"
+  },
+  "standin": {
+   "skin": "#efcfae",
+   "hair": "#4a78c8",
+   "coat": "#2f3346",
+   "band": "#e8e0d0"
+  },
+  "name": {
+   "it": "Midori",
+   "en": "Midori"
+  },
+  "full": {
+   "it": "Midori Asano",
+   "en": "Midori Asano"
+  },
+  "role": {
+   "it": "dottoranda in musicologia, da Kanazawa, 29 anni",
+   "en": "musicology PhD student from Kanazawa, 29"
+  },
+  "topics": [
+   "japan",
+   "music",
+   "home",
+   "trains",
+   "writing",
+   "family"
+  ],
+  "traits": [
+   "quiet"
+  ],
+  "seat": 8,
+  "patience": 3,
+  "likes": {
+   "items": [
+    "oden",
+    "amazake",
+    "saba"
+   ],
+   "tags": [
+    "comfort"
+   ],
+   "temp": "nurukan"
+  },
+  "dislikes": {
+   "tags": []
+  },
+  "likesText": {
+   "it": "sakè tiepido, oden, la quiete",
+   "en": "lukewarm sake, oden, quiet"
+  },
+  "dislikesText": {
+   "it": "i vicini rumorosi",
+   "en": "loud neighbours"
+  },
+  "barks": {
+   "good": [
+    {
+     "id": "b-mi-good1",
+     "it": "Mmh. Sa di casa.",
+     "en": "Mm. Tastes like home."
+    },
+    {
+     "id": "b-mi-good2",
+     "it": "Grazie. Davvero.",
+     "en": "Thank you. Really."
+    },
+    {
+     "id": "b-mi-good3",
+     "it": "Mia zia direbbe che è buono. E lei non lo dice mai.",
+     "en": "My aunt would say it’s good. And she never says so."
+    }
+   ],
+   "ok": [
+    {
+     "id": "b-mi-ok1",
+     "it": "Grazie.",
+     "en": "Thanks."
+    },
+    {
+     "id": "b-mi-ok2",
+     "it": "Grazie, Emi-san.",
+     "en": "Thank you, Emi-san."
+    }
+   ],
+   "bad": [
+    {
+     "id": "b-mi-bad1",
+     "it": "Oh. Va bene, va bene così.",
+     "en": "Oh. It's fine, really."
+    }
+   ],
+   "wait": [
+    {
+     "id": "b-mi-wait1",
+     "it": "Nessuna fretta… solo un po'.",
+     "en": "No hurry… well, a little."
+    },
+    {
+     "id": "b-mi-wait2",
+     "it": "Leggo un altro capitolo, intanto.",
+     "en": "I’ll read another chapter meanwhile."
+    }
+   ],
+   "clash": [
+    {
+     "id": "b-mi-clash1",
+     "it": "Scusi, potrebbe… no, niente.",
+     "en": "Excuse me, could you… no, never mind."
+    }
+   ],
+   "temp": [
+    {
+     "id": "b-mi-temp1",
+     "it": "Nurukan. Perfetto.",
+     "en": "Nurukan. Perfect."
+    }
+   ],
+   "tempoff": [
+    {
+     "id": "b-mi-temp2",
+     "it": "È un po' troppo caldo per me, ma va bene.",
+     "en": "It's a little hot for me, but it's fine."
+    }
+   ],
+   "cold": [
+    {
+     "id": "b-mi-bad2",
+     "it": "Si è un po’ raffreddato, mentre leggevo.",
+     "en": "It went a little cold while I was reading."
+    }
+   ],
+   "hello": [
+    {
+     "id": "b-mi-hello1",
+     "it": "Buonasera, Emi-san. Ho portato da leggere. Non leggerò.",
+     "en": "Good evening, Emi-san. I’ve brought something to read. I won’t read it."
+    },
+    {
+     "id": "b-mi-hello2",
+     "it": "Fuori c’è vento. Sono entrata di lato, come un granchio.",
+     "en": "It’s windy out. I came in sideways, like a crab."
+    },
+    {
+     "id": "b-mi-hello3",
+     "it": "Buonasera. Stasera sono di poche parole. Più del solito.",
+     "en": "Good evening. I’m not saying much tonight. Even less than usual."
+    },
+    {
+     "id": "b-mi-hello4",
+     "it": "Il notturno delle undici e mezza, in curva, fa un suono bellissimo. Volevo dirlo a qualcuno.",
+     "en": "The half-eleven night bus makes a lovely sound on the bend. I wanted to tell someone."
+    }
+   ],
+   "soldout": [
+    {
+     "id": "b-mi-sold1",
+     "it": "Finito? Vuol dire che era buono. Mi dia quello che le avanza.",
+     "en": "All gone? That means it was good. Give me whatever’s left."
+    }
+   ]
+  },
+  "recolor": []
+ },
+ "notes": [
+  {
+   "id": "m_kanazawa",
+   "about": "midori",
+   "subject": "home",
+   "it": "Midori viene da Kanazawa e non torna a casa da tre anni.",
+   "en": "Midori is from Kanazawa and hasn't been home in three years."
+  },
+  {
+   "id": "m_melodies",
+   "about": "midori",
+   "subject": "music",
+   "it": "La tesi di Midori: le melodie di partenza delle stazioni giapponesi.",
+   "en": "Midori's thesis: the departure melodies of Japanese stations."
+  },
+  {
+   "id": "m_aunt",
+   "about": "midori",
+   "subject": "fukui",
+   "it": "La zia di Midori vive a Tsuruga, nella prefettura di Fukui.",
+   "en": "Midori's aunt lives in Tsuruga, in Fukui prefecture."
+  },
+  {
+   "id": "m_saba",
+   "about": "midori",
+   "subject": "mackerel",
+   "it": "Le notti fredde, la zia di Midori le grigliava lo sgombro.",
+   "en": "On cold nights, Midori's aunt grilled mackerel for her."
+  },
+  {
+   "id": "m_letters",
+   "about": "midori",
+   "subject": "letters",
+   "it": "Midori scrive alla zia a mano, con la penna stilografica.",
+   "en": "Midori writes to her aunt by hand, with a fountain pen."
+  },
+  {
+   "id": "m_stopped",
+   "about": "midori",
+   "subject": "writing",
+   "it": "Midori non scrive la tesi da settembre. Non l'ha detto a nessuno.",
+   "en": "Midori hasn't written a line of her thesis since September. She's told no one."
+  },
+  {
+   "id": "m_field",
+   "about": "midori",
+   "subject": "recordings",
+   "it": "Midori ha centoquaranta ore di registrazioni di stazioni giapponesi. Non le ascolta da settembre.",
+   "en": "Midori has a hundred and forty hours of recordings of Japanese stations. She hasn’t listened since September."
+  },
+  {
+   "id": "m_chime",
+   "about": "midori",
+   "subject": "music",
+   "it": "Midori ha scoperto le tre note che precedono ogni annuncio nelle stazioni italiane.",
+   "en": "Midori has discovered the three notes before every announcement in Italian stations."
+  },
+  {
+   "id": "m_phone",
+   "about": "midori",
+   "subject": "home",
+   "it": "La zia di Midori usa il telefono una volta all’anno, a Capodanno.",
+   "en": "Midori’s aunt uses the phone once a year, at New Year."
+  },
+  {
+   "id": "m_station",
+   "about": "midori",
+   "subject": "writing",
+   "it": "Midori scrive di nuovo: della stazione di Bologna, di notte.",
+   "en": "Midori is writing again: about Bologna’s station, at night."
+  }
+ ],
+ "joins": [
+  {
+   "id": "mackerel",
+   "notes": [
+    "m_saba",
+    "e_heshiko"
+   ],
+   "kind": "gesture",
+   "who": "midori",
+   "item": "saba",
+   "when": "cold",
+   "scene": "midori-mackerel",
+   "it": "Servi a Midori lo sgombro alla griglia, in una notte fredda.",
+   "en": "Serve Midori salt-grilled mackerel on a cold night.",
+   "short": {
+    "it": "Offrile lo sgombro",
+    "en": "Offer her the mackerel"
+   }
+  }
+ ],
+ "arc": {
+  "days": [
+   "thu",
+   "fri",
+   "sat"
+  ],
+  "from": 1,
+  "at": [
+   15,
+   40
+  ],
+  "beats": [
+   {
+    "n": 1,
+    "id": "midori-1",
+    "title": {
+     "it": "Sette secondi",
+     "en": "Seven seconds"
+    },
+    "weeks": [
+     1,
+     1
+    ],
+    "main": "midori-1-talk",
+    "summary": {
+     "it": "Studia le melodie di partenza delle stazioni giapponesi.",
+     "en": "She studies the departure melodies of Japanese stations."
+    },
+    "visit": {
+     "greet": "midori-1-door",
+     "order": "midori-1-order",
+     "served": "midori-1-talk",
+     "bill": "midori-1-bill"
+    }
+   },
+   {
+    "n": 2,
+    "id": "midori-2",
+    "title": {
+     "it": "L’ultimo piatto",
+     "en": "The last dish"
+    },
+    "weeks": [
+     1,
+     1
+    ],
+    "visit": {
+     "greet": "midori-2-door",
+     "order": "midori-2-order",
+     "shime": "midori-2-shime",
+     "billAt": 175
+    },
+    "main": "midori-2-shime",
+    "summary": {
+     "it": "Non scrive la tesi da settembre. Ora qualcuno lo sa.",
+     "en": "She hasn’t written her thesis since September. Now someone knows."
+    }
+   },
+   {
+    "n": 3,
+    "id": "midori-3",
+    "title": {
+     "it": "Le note alte",
+     "en": "The high notes"
+    },
+    "summary": {
+     "it": "Fa sentire a Bruno le melodie delle stazioni. Lui non sente le ultime note.",
+     "en": "She plays Bruno the station melodies. He can’t hear the last notes."
+    },
+    "weeks": [
+     1,
+     2
+    ],
+    "needs": [],
+    "with": "bruno",
+    "visit": {
+     "conversation": "conv-midori-bruno"
+    },
+    "main": "conv-midori-bruno"
+   },
+   {
+    "n": 4,
+    "id": "midori-4",
+    "title": {
+     "it": "Capodanno",
+     "en": "New Year"
+    },
+    "summary": {
+     "it": "Non torna a casa per le feste. A mezzanotte, la soba, e una telefonata a Tsuruga.",
+     "en": "She isn’t going home for the holidays. At midnight, soba, and a phone call to Tsuruga."
+    },
+    "weeks": [
+     2,
+     2
+    ],
+    "needs": [],
+    "events": [
+     "newyear"
+    ],
+    "visit": {
+     "greet": "midori-4-door",
+     "served": "midori-4-soba",
+     "wants": [
+      "toshikoshi_soba"
+     ]
+    },
+    "main": "midori-4-soba"
+   },
+   {
+    "n": 5,
+    "id": "midori-5",
+    "title": {
+     "it": "Righe",
+     "en": "Lines"
+    },
+    "summary": {
+     "it": "Una pagina stampata, la prima da settembre: la stazione di Bologna, di notte.",
+     "en": "A printed page, the first since September: Bologna’s station, at night."
+    },
+    "weeks": [
+     3,
+     3
+    ],
+    "needs": [],
+    "visit": {
+     "served": "midori-5-lines"
+    },
+    "main": "midori-5-lines"
+   },
+   {
+    "n": 6,
+    "id": "midori-6",
+    "title": {
+     "it": "Partenza",
+     "en": "Departure"
+    },
+    "summary": {
+     "it": "Luglio: sette secondi, e una porta che si chiude o resta aperta.",
+     "en": "July: seven seconds, and a door that closes or stays open."
+    },
+    "weeks": [
+     4,
+     4
+    ],
+    "needs": [],
+    "visit": {
+     "served": "midori-6-departure"
+    },
+    "main": "midori-6-departure"
+   }
+  ],
+  "resolved": [
+   "flag:midori_call",
+   "flag:midori_writing"
+  ]
+ },
+ "postcards": {
+  "resolved": {
+   "it": "Cara Emi-san, da Kanazawa. La zia ha grigliato lo sgombro il primo giorno, con trentadue gradi. Il capitolo è in valigia e non l’ho toccato. Ascolto i suoi sette secondi ogni sera. Midori",
+   "en": "Dear Emi-san, from Kanazawa. My aunt grilled the mackerel on the first day, at thirty-two degrees. The chapter is in my suitcase and I haven’t touched it. I listen to your seven seconds every night. Midori"
+  },
+  "open": {
+   "it": "Cara Emi-san, Bologna ad agosto è una stazione vuota: si sente tutto. Scrivo di mattina e registro di notte. A settembre le porto undici secondi tagliati a sette, e una pagina nuova. M.",
+   "en": "Dear Emi-san, Bologna in August is an empty station: you can hear everything. I write in the mornings and record at night. In September I’ll bring you eleven seconds cut to seven, and a new page. M."
+  },
+  "drifted": {
+   "it": "Cara Emi-san, sono tornata a Kanazawa prima del previsto. La tesi, forse, la finisco qui, piano. In stazione sento una melodia che sale alla fine, come una domanda, e penso alla sua pentola. Midori Asano",
+   "en": "Dear Emi-san, I came home to Kanazawa sooner than planned. Maybe I’ll finish the thesis here, slowly. At the station a melody goes up at the end, like a question, and I think of your pot. Midori Asano"
+  }
+ },
+ "subjects": {
+  "recordings": {
+   "it": "le registrazioni",
+   "en": "the recordings"
+  }
+ },
+ "glossary": {
+  "akemashite": {
+   "kana": "あけましておめでとう",
+   "romaji": "akemashite omedetō",
+   "it": "buon anno",
+   "en": "happy New Year",
+   "note": {
+    "it": "Il saluto del nuovo anno: si dice dal primo gennaio in poi, mai prima della mezzanotte.",
+    "en": "The New Year greeting: said from the first of January on, never before midnight."
+   }
+  },
+  "ozoni": {
+   "kana": "お雑煮",
+   "romaji": "ozōni",
+   "it": "zuppa di Capodanno",
+   "en": "New Year soup",
+   "note": {
+    "it": "La zuppa del primo gennaio, con il mochi. Ogni regione, e quasi ogni famiglia, ha il suo brodo.",
+    "en": "The soup of New Year’s Day, with mochi. Every region, and nearly every family, has its own broth."
+   }
+  }
+ },
+ "conversations": [
+  {
+   "id": "conv-midori-student",
+   "weeks": [
+    1,
+    3
+   ],
+   "needs": []
+  },
+  {
+   "id": "conv-midori-nurse",
+   "weeks": [
+    2,
+    3
+   ],
+   "needs": [
+    "beat:midori-4"
+   ]
+  }
+ ],
+ "bottle": {
+  "item": "sake",
+  "label": {
+   "it": "Midori Asano — [[nurukan]], quaranta gradi esatti",
+   "en": "Midori Asano — [[nurukan]], forty degrees exactly"
+  }
+ }
+}

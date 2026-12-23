@@ -1,0 +1,172 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-midori-bruno.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-midori-bruno",
+ "overheard": true,
+ "pair": [
+  "midori",
+  "bruno"
+ ],
+ "beat": "midori-3",
+ "budget": 20,
+ "cast": [
+  "midori",
+  "bruno"
+ ],
+ "teaser": {
+  "it": "“…non si ferma. Ci sono ancora tre note, in alto…”",
+  "en": "“…it doesn’t stop. There are three more notes, up high…”"
+ },
+ "lines": [
+  {
+   "id": "mbr-01",
+   "who": "narr",
+   "it": "Midori ha il telefono sul banco e fa suonare qualcosa a volume bassissimo. Bruno si sporge con tutto il busto.",
+   "en": "Midori has her phone on the counter, playing something very quietly. Bruno leans over with his whole torso."
+  },
+  {
+   "id": "mbr-02",
+   "who": "bruno",
+   "it": "SCUSA! Cos’è? Sembra un microonde innamorato.",
+   "en": "SORRY! What’s that? Sounds like a microwave in love."
+  },
+  {
+   "id": "mbr-03",
+   "who": "midori",
+   "it": "La melodia di partenza di Ebisu, a Tokyo. Sette secondi, poi chiudono le porte.",
+   "en": "The departure melody at Ebisu, in Tokyo. Seven seconds, then the doors close."
+  },
+  {
+   "id": "mbr-04",
+   "who": "bruno",
+   "it": "Ma è il Terzo uomo! La cetra! Mio padre la fischiava facendosi la barba.",
+   "en": "But that’s The Third Man! The zither! My dad used to whistle it while he shaved."
+  },
+  {
+   "id": "mbr-05",
+   "who": "midori",
+   "it": "Sì! Qui non la riconosce mai nessuno. Ne ho un’altra, di una stazione piccola sul mare. Finisce in salita, come una domanda.",
+   "en": "Yes! Nobody here ever recognises it. I’ve got another, from a little station by the sea. It ends going up, like a question."
+  },
+  {
+   "id": "mbr-06",
+   "who": "narr",
+   "it": "Sette note. Le ultime salgono, sottili come un filo d’acqua.",
+   "en": "Seven notes. The last ones climb, thin as a trickle of water."
+  },
+  {
+   "id": "mbr-07",
+   "who": "bruno",
+   "it": "Bella. Però si ferma a metà. È il telefono, taglia.",
+   "en": "Nice. But it stops halfway. It’s the phone, it cuts off."
+  },
+  {
+   "id": "mbr-08",
+   "who": "midori",
+   "it": "Non si ferma. Ci sono ancora tre note, in alto. L’ultima è un mi.",
+   "en": "It doesn’t stop. There are three more notes, up high. The last one’s an E."
+  },
+  {
+   "id": "mbr-09",
+   "who": "narr",
+   "note": "b_highnotes",
+   "it": "Bruno non guarda il telefono. Guarda le labbra di Midori, mentre lei canticchia le note che mancano.",
+   "en": "Bruno isn’t looking at the phone. He’s watching Midori’s lips as she hums the missing notes."
+  },
+  {
+   "id": "mbr-10",
+   "who": "bruno",
+   "it": "Ah. …Allora sono io.",
+   "en": "Ah. …Then it’s me."
+  },
+  {
+   "id": "mbr-11",
+   "who": "bruno",
+   "it": "Una vita di casse in faccia. Le orecchie si prendono la loro percentuale, come la banca.",
+   "en": "A lifetime of speakers in my face. The ears take their cut, like the bank."
+  },
+  {
+   "id": "mbr-12",
+   "choice": [
+    {
+     "id": "mbr-c1",
+     "it": "Spegni la cappa. Nel locale resta solo la pentola.",
+     "en": "Switch off the extractor hood. Only the pot is left to hear.",
+     "tag": {
+      "it": "il locale tace per loro",
+      "en": "the bar goes quiet for them"
+     },
+     "set": {
+      "mood": 1
+     },
+     "goto": "quiet"
+    },
+    {
+     "id": "mbr-c2",
+     "it": "Continua a cucinare. La conversazione è loro.",
+     "en": "Keep cooking. The conversation is theirs.",
+     "tag": {
+      "it": "trovano il loro volume",
+      "en": "they find their own volume"
+     },
+     "goto": "keep"
+    }
+   ]
+  },
+  {
+   "label": "quiet"
+  },
+  {
+   "id": "mbr-13",
+   "who": "narr",
+   "it": "La cappa si spegne. Il silenzio è così improvviso che Bruno ride, e per una volta ride piano.",
+   "en": "The hood dies. The silence is so sudden that Bruno laughs, and for once he laughs quietly."
+  },
+  {
+   "goto": "rest"
+  },
+  {
+   "label": "keep"
+  },
+  {
+   "id": "mbr-14",
+   "who": "bruno",
+   "it": "Me la rifai? Più forte! …No. Uguale. Guardo te.",
+   "en": "Play it again? Louder! …No. Same as before. I’ll watch you."
+  },
+  {
+   "label": "rest"
+  },
+  {
+   "id": "mbr-15",
+   "who": "midori",
+   "note": "m_field",
+   "it": "Ne ho centoquaranta ore, registrate col telefono. Piene di vento, di annunci, del mio respiro. Non le ascolto da settembre.",
+   "en": "I’ve got a hundred and forty hours of them, recorded on my phone. Full of wind, announcements, my own breathing. I haven’t listened since September."
+  },
+  {
+   "id": "mbr-16",
+   "who": "bruno",
+   "it": "Portamele. Il vento lo tolgo, il fruscio pure. Le note alte non le sento, ma sullo schermo le vedo: sono colori.",
+   "en": "Bring them to me. I’ll take out the wind, the hiss too. I can’t hear the high notes, but I can see them on the screen: they’re colours."
+  },
+  {
+   "id": "mbr-17",
+   "who": "midori",
+   "it": "Il respiro può toglierlo. Il vento no: il vento è di Kanazawa.",
+   "en": "You can take out the breathing. Not the wind: the wind is from Kanazawa."
+  },
+  {
+   "id": "mbr-18",
+   "who": "bruno",
+   "it": "Affare fatto, il vento resta. Bruno, comunque. Fonico. Della Bolognina.",
+   "en": "Deal, the wind stays. Bruno, by the way. Sound engineer. From the Bolognina."
+  },
+  {
+   "id": "mbr-19",
+   "who": "midori",
+   "it": "Midori. Musicologa. …Più o meno.",
+   "en": "Midori. Musicologist. …More or less."
+  }
+ ]
+}

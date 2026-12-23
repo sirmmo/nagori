@@ -1,0 +1,110 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/rosaria-1-door.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "rosaria-1-door",
+ "beat": "rosaria-1",
+ "budget": 11,
+ "cast": [
+  "rosaria"
+ ],
+ "lines": [
+  {
+   "id": "ros1d-01",
+   "who": "narr",
+   "it": "Le due e dieci. La tenda si apre su una signora col cappotto abbottonato fino al mento e la borsetta tenuta come un documento.",
+   "en": "Ten past two. The curtain opens on a lady in a coat buttoned to the chin, holding her handbag like an official document."
+  },
+  {
+   "id": "ros1d-02",
+   "who": "emi",
+   "it": "[[irasshaimase|Irasshaimase]].",
+   "en": "[[irasshaimase|Irasshaimase]]."
+  },
+  {
+   "id": "ros1d-03",
+   "who": "rosaria",
+   "it": "Sì, sì, buonasera anche a lei. La sedia verde, per caso, c’è ancora?",
+   "en": "Yes, yes, good evening to you too. The green chair, by any chance: is it still here?"
+  },
+  {
+   "id": "ros1d-04",
+   "who": "rosaria",
+   "it": "Stava qui, accanto alla porta. Mio fratello ci metteva chi aveva freddo: così si lamentavano della porta, e non di lui.",
+   "en": "It stood here, by the door. My brother sat the cold ones in it: that way they complained about the door, not about him.",
+   "note": "r_chair"
+  },
+  {
+   "id": "ros1d-05",
+   "who": "emi",
+   "style": "thought",
+   "it": "In cantina c’è una sedia verde con una gamba legata col fil di ferro. Non ho avuto cuore di buttarla.",
+   "en": "There’s a green chair in the cellar, one leg tied up with wire. I didn’t have the heart to throw it out."
+  },
+  {
+   "id": "ros1d-06",
+   "choice": [
+    {
+     "id": "ros1d-c1",
+     "it": "Vai a prenderla in cantina.",
+     "en": "Fetch it up from the cellar.",
+     "tag": {
+      "it": "si siede dove si sedeva",
+      "en": "she sits where she used to"
+     },
+     "set": {
+      "flag": {
+       "rosaria_chair": "green"
+      },
+      "mood": 1
+     },
+     "goto": "chair"
+    },
+    {
+     "id": "ros1d-c2",
+     "it": "Lasciala dov’è. “Il posto c’è ancora: è il numero uno.”",
+     "en": "Leave it where it is. “The place is still here: it’s seat one.”",
+     "tag": {
+      "it": "si adatta, a modo suo",
+      "en": "she adapts, in her own way"
+     },
+     "set": {
+      "flag": {
+       "rosaria_chair": "stool"
+      }
+     },
+     "goto": "stool"
+    }
+   ]
+  },
+  {
+   "label": "chair"
+  },
+  {
+   "id": "ros1d-07",
+   "who": "narr",
+   "it": "Emi risale con la sedia, la spolvera col grembiule e la mette al posto uno. La gamba col fil di ferro cigola.",
+   "en": "Emi comes back up with the chair, dusts it with her apron and sets it at seat one. The wired leg creaks."
+  },
+  {
+   "id": "ros1d-08",
+   "who": "rosaria",
+   "it": "Cigola uguale. Bene. Almeno una cosa, in questa strada, non è cambiata.",
+   "en": "Same creak. Good. At least one thing on this street hasn’t changed."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "stool"
+  },
+  {
+   "id": "ros1d-09",
+   "who": "rosaria",
+   "it": "Uno sgabello. Alla mia età. …Va be’, ci salgo. Se cado, la denuncio.",
+   "en": "A stool. At my age. …Fine, up I go. If I fall, I’m suing."
+  },
+  {
+   "label": "end"
+  }
+ ]
+}

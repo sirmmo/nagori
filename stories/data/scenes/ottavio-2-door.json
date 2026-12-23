@@ -1,0 +1,50 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-2-door.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-2-door",
+ "beat": "ottavio-ambient",
+ "budget": 8,
+ "cast": [
+  "ottavio"
+ ],
+ "lines": [
+  {
+   "id": "o2d-01",
+   "who": "narr",
+   "it": "Mezzanotte e quaranta. La tenda si apre esattamente come ieri, alla stessa ora, con lo stesso uomo.",
+   "en": "Twenty to one. The curtain opens exactly as it did last night, at the same time, with the same man."
+  },
+  {
+   "id": "o2d-02",
+   "who": "ottavio",
+   "it": "In orario.",
+   "en": "On time."
+  },
+  {
+   "id": "o2d-03",
+   "who": "emi",
+   "it": "[[irasshaimase|Irasshaimase]], Ottavio. Il suo tre è libero.",
+   "en": "[[irasshaimase|Irasshaimase]], Ottavio. Your three is free."
+  },
+  {
+   "id": "o2d-06",
+   "who": "narr",
+   "it": "Si toglie la giacca, la piega sullo sgabello accanto. Nessuno lo ha mai visto appenderla.",
+   "en": "He takes off his jacket and folds it on the stool beside him. No one has ever seen him hang it up."
+  },
+  {
+   "id": "o2d-04",
+   "who": "ottavio",
+   "if": "flag:ottavio_drink=sake",
+   "it": "Si ricorda il nome. Allora mi ricordo anche io: il sakè, quello caldo.",
+   "en": "You remember my name. Then I’ll remember too: the sake, the hot one."
+  },
+  {
+   "id": "o2d-05",
+   "who": "ottavio",
+   "if": "flag:ottavio_drink=pignoletto",
+   "it": "Il Pignoletto è finito, immagino. Allora mi faccia provare le bottigline.",
+   "en": "The Pignoletto’s gone, I suppose. Then let me try the little bottles."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-walkin-erasmus-student.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-walkin-erasmus-student",
+ "overheard": true,
+ "pair": [
+  "erasmus",
+  "student"
+ ],
+ "budget": 9,
+ "cast": [
+  "erasmus",
+  "student"
+ ],
+ "teaser": {
+  "it": "“…in Osaka apriamo l’ombrello. Qui la città è l’ombrello…”",
+  "en": "“…in Osaka we open umbrellas. Here the city is the umbrella…”"
+ },
+ "lines": [
+  {
+   "id": "cwes-01",
+   "who": "student",
+   "it": "Anche tu fuorisede? Si vede: hai la faccia di uno che cerca la mamma nel piatto.",
+   "en": "Out of town too? I can tell: you’ve got the face of someone looking for his mum in his dinner."
+  },
+  {
+   "id": "cwes-02",
+   "who": "erasmus",
+   "it": "Da Osaka. Erasmus, ingegneria. Sono qui da cinque mesi.",
+   "en": "From Osaka. Erasmus, engineering. I’ve been here five months."
+  },
+  {
+   "id": "cwes-03",
+   "who": "student",
+   "it": "Io da Bari. Mia madre mi manda un pacco al mese: taralli, olio e orecchiette fatte a mano.",
+   "en": "I’m from Bari. My mum sends me a parcel every month: taralli, olive oil and handmade orecchiette."
+  },
+  {
+   "id": "cwes-04",
+   "who": "erasmus",
+   "it": "La mia manda il [[dashi]] in bustine, e calzini. Dice che in Europa i calzini sono sottili.",
+   "en": "Mine sends [[dashi]] in little sachets, and socks. She says in Europe the socks are thin."
+  },
+  {
+   "id": "cwes-05",
+   "who": "student",
+   "it": "E cosa studi, di preciso?",
+   "en": "And what are you studying, exactly?"
+  },
+  {
+   "id": "cwes-06",
+   "who": "erasmus",
+   "it": "I portici. Sessanta chilometri, più o meno. In Osaka piove e apriamo l’ombrello. Qui la città è l’ombrello.",
+   "en": "The porticoes. Sixty kilometres, more or less. In Osaka it rains and we open umbrellas. Here the city is the umbrella.",
+   "note": "w_erasmus_portici"
+  },
+  {
+   "id": "cwes-07",
+   "who": "erasmus",
+   "it": "Ho misurato le colonne di questa strada. Nessuna è uguale. Il professore dice che è un problema. Per me è il bello.",
+   "en": "I measured the columns on this street. No two are the same. My professor says it’s a problem. For me it’s the beautiful part."
+  },
+  {
+   "id": "cwes-08",
+   "who": "student",
+   "it": "A Bari i portici non ci sono. C’è il mare: fa lo stesso lavoro, ma bagnato.",
+   "en": "We don’t have porticoes in Bari. We’ve got the sea: same job, only wetter."
+  },
+  {
+   "id": "cwes-09",
+   "who": "narr",
+   "it": "Ridono. Poi si scambiano il numero, per il prossimo pacco: [[dashi]] contro taralli.",
+   "en": "They laugh. Then they swap numbers, for the next parcel: [[dashi]] for taralli."
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-1-order.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-1-order",
+ "beat": "ottavio-1",
+ "budget": 20,
+ "cast": [
+  "ottavio"
+ ],
+ "lines": [
+  {
+   "id": "o1o-01",
+   "who": "narr",
+   "it": "Emi gli porge l’[[oshibori]] calda e una ciotolina di carote saltate.",
+   "en": "Emi hands him a hot [[oshibori]] and a little bowl of sautéed carrots."
+  },
+  {
+   "id": "o1o-02",
+   "who": "ottavio",
+   "it": "Carote. Non ho ordinato carote.",
+   "en": "Carrots. I didn’t order carrots."
+  },
+  {
+   "id": "o1o-03",
+   "who": "emi",
+   "it": "È l’[[otoshi]]. In Giappone ti portano subito un assaggio, e va in conto. Come il coperto.",
+   "en": "It’s the [[otoshi]]. In Japan you get a little something first, and it goes on the bill. Like the coperto."
+  },
+  {
+   "id": "o1o-04",
+   "who": "ottavio",
+   "it": "Come il coperto. Va bene. Allora un bicchiere di bianco.",
+   "en": "Like the coperto. Fine. A glass of white, then."
+  },
+  {
+   "id": "o1o-05",
+   "choice": [
+    {
+     "id": "o1o-c1",
+     "it": "“Con questa pioggia? Le scaldo un sakè.”",
+     "en": "“On a night like this? Let me warm you some sake.”",
+     "tag": {
+      "it": "scopre il sakè caldo",
+      "en": "he discovers warm sake"
+     },
+     "set": {
+      "flag": {
+       "ottavio_drink": "sake"
+      },
+      "wants": [
+       "sake"
+      ],
+      "temp": "atsukan"
+     },
+     "goto": "lesson"
+    },
+    {
+     "id": "o1o-c2",
+     "it": "“Bianco sia. È rimasto un Pignoletto di Gino.”",
+     "en": "“White it is. There’s a Pignoletto left from Gino’s.”",
+     "tag": {
+      "it": "si sente a casa",
+      "en": "he feels at home"
+     },
+     "set": {
+      "flag": {
+       "ottavio_drink": "pignoletto"
+      },
+      "wants": [
+       "pignoletto"
+      ],
+      "mood": 1
+     },
+     "goto": "wine"
+    }
+   ]
+  },
+  {
+   "label": "lesson"
+  },
+  {
+   "id": "o1o-06",
+   "who": "ottavio",
+   "it": "Sakè. Caldo? Pensavo si bevesse freddo, come la grappa in frigo.",
+   "en": "Sake. Warm? I thought you drank it cold, like grappa from the fridge."
+  },
+  {
+   "id": "o1o-07",
+   "who": "emi",
+   "it": "Dipende. Ogni temperatura ha un nome. [[hiya|Hiya]] è a temperatura ambiente: non vuol dire freddo.",
+   "en": "It depends. Every temperature has a name. [[hiya|Hiya]] is room temperature: it doesn’t mean cold."
+  },
+  {
+   "id": "o1o-08",
+   "who": "emi",
+   "it": "[[nurukan|Nurukan]] è tiepido, quaranta gradi. [[atsukan|Atsukan]] è caldo, cinquanta.",
+   "en": "[[nurukan|Nurukan]] is lukewarm, forty degrees. [[atsukan|Atsukan]] is hot, fifty."
+  },
+  {
+   "id": "o1o-09",
+   "who": "ottavio",
+   "it": "E lei cosa direbbe, per uno che arriva da sotto l’acqua?",
+   "en": "And what would you say, for a man who’s just come in out of the rain?"
+  },
+  {
+   "id": "o1o-10",
+   "who": "emi",
+   "it": "Atsukan. Ma decide lei.",
+   "en": "Atsukan. But it’s your call."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "wine"
+  },
+  {
+   "id": "o1o-11",
+   "who": "ottavio",
+   "it": "Pignoletto. Gino lo teneva sotto il banco, per quelli come me.",
+   "en": "Pignoletto. Gino kept it under the counter, for the likes of me."
+  },
+  {
+   "id": "o1o-12",
+   "who": "ottavio",
+   "it": "E quelle bottigline nell’acqua calda, cosa sono?",
+   "en": "And those little bottles in the hot water, what are they?"
+  },
+  {
+   "id": "o1o-13",
+   "who": "emi",
+   "it": "Sakè che si scalda. Glielo spiego un’altra sera.",
+   "en": "Sake, warming up. I’ll tell you about it another night."
+  },
+  {
+   "label": "end"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-sleep.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-sleep",
+ "beat": "ottavio-ambient",
+ "budget": 9,
+ "cast": [
+  "ottavio"
+ ],
+ "join": "sleep",
+ "lines": [
+  {
+   "id": "os-01",
+   "who": "emi",
+   "it": "Si ricorda l’infermiera dell’altra sera? Ha un metodo per dormire di giorno.",
+   "en": "Remember the nurse the other night? She has a method for sleeping by day."
+  },
+  {
+   "id": "os-02",
+   "who": "emi",
+   "it": "Tapparelle giù, tappi nelle orecchie, e il telefono mai a letto.",
+   "en": "Shutters down, earplugs in, and never the phone in bed."
+  },
+  {
+   "id": "os-03",
+   "who": "ottavio",
+   "it": "Il problema, a giugno, sarà il contrario. Dormire di notte. Non lo so più fare.",
+   "en": "In June the problem will be the other way round. Sleeping at night. I’ve forgotten how."
+  },
+  {
+   "id": "os-04",
+   "who": "ottavio",
+   "it": "Trentun anni che a mezzanotte il mio corpo dice: l’ultimo regionale per Porretta.",
+   "en": "Thirty-one years of my body saying, at midnight: the last regional train to Porretta."
+  },
+  {
+   "id": "os-05",
+   "who": "emi",
+   "it": "Allora venga qui dopo il turno, come adesso. Alle tre si chiude, e lei va a dormire.",
+   "en": "Then come here after your shift, like now. At three we close, and you go to bed."
+  },
+  {
+   "id": "os-06",
+   "who": "ottavio",
+   "it": "…Lei mi sta prescrivendo un’osteria.",
+   "en": "…You’re prescribing me a bar."
+  },
+  {
+   "id": "os-07",
+   "who": "emi",
+   "it": "Un [[izakaya]]. Con il tè d’orzo, dopo l’una.",
+   "en": "An [[izakaya]]. With barley tea, after one."
+  }
+ ]
+}

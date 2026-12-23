@@ -1,0 +1,56 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/bruno-1-bill.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "bruno-1-bill",
+ "beat": "bruno-1",
+ "budget": 7,
+ "cast": [
+  "bruno"
+ ],
+ "lines": [
+  {
+   "id": "bru1b-01",
+   "who": "bruno",
+   "it": "Quanto ti devo?",
+   "en": "What do I owe you?"
+  },
+  {
+   "id": "bru1b-02",
+   "who": "emi",
+   "it": "Ventidue.",
+   "en": "Twenty-two."
+  },
+  {
+   "id": "bru1b-03",
+   "who": "narr",
+   "it": "Bruno conta trentadue euro sul banco, con cura, e si alza per andare.",
+   "en": "Bruno counts thirty-two euros onto the counter, carefully, and gets up to go."
+  },
+  {
+   "id": "bru1b-04",
+   "who": "emi",
+   "it": "Venti-due, Bruno. E qui niente mancia: è la regola della casa.",
+   "en": "Twenty-two, Bruno. And no tips here: house rule."
+  },
+  {
+   "id": "bru1b-05",
+   "who": "bruno",
+   "it": "Ventidue. Ah. Allora mi riprendo i dieci, e torno a spenderli venerdì.",
+   "en": "Twenty-two. Ah. Then I’ll take back the ten and come and spend it on Friday."
+  },
+  {
+   "id": "bru1b-06",
+   "who": "bruno",
+   "it": "Faccio il fonico nei locali da venticinque anni. Il primo che arriva, l’ultimo che va via. Come te.",
+   "en": "Twenty-five years a sound engineer in clubs. First in, last out. Like you.",
+   "note": "b_work"
+  },
+  {
+   "id": "bru1b-07",
+   "who": "emi",
+   "style": "thought",
+   "it": "Venti e trenta. Si somigliano solo se ti manca un pezzo.",
+   "en": "Twenty and thirty. They only sound alike if a piece is missing."
+  }
+ ]
+}

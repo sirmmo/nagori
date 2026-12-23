@@ -1,0 +1,49 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/event-blackout.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "event-blackout",
+ "budget": 6,
+ "cast": [
+  "emi"
+ ],
+ "lines": [
+  {
+   "id": "ev-blk-01",
+   "who": "narr",
+   "it": "Venerdì, mezzanotte meno dieci. Un clic, e il Pratello sparisce: lampioni, insegne, il frigo. Il silenzio del frigo è il più forte.",
+   "en": "Friday, ten to midnight. A click, and the Pratello vanishes: street lamps, signs, the fridge. The fridge’s silence is the loudest."
+  },
+  {
+   "id": "ev-blk-02",
+   "who": "narr",
+   "it": "Resta la fiamma blu sotto la pentola dell’oden. Il gas non sa niente della corrente.",
+   "en": "The blue flame under the oden pot stays lit. Gas knows nothing about electricity."
+  },
+  {
+   "id": "ev-blk-03",
+   "who": "emi",
+   "style": "thought",
+   "it": "Niente friggitrice, niente griglia, niente cassa. Ho la pentola, il banco, e le candele di Gino nel cassetto.",
+   "en": "No fryer, no grill, no till. I have the pot, the counter, and Gino’s candles in the drawer."
+  },
+  {
+   "id": "ev-blk-04",
+   "who": "narr",
+   "it": "Emi ne accende otto, una per posto. La luce trema sul legno come acqua.",
+   "en": "Emi lights eight, one for each seat. The light trembles on the wood like water."
+  },
+  {
+   "id": "ev-blk-05",
+   "who": "emi",
+   "it": "Stanotte si paga in contanti, si mangia oden e si parla piano. Le regole le fanno le candele.",
+   "en": "Tonight it’s cash only, oden, and quiet voices. The candles make the rules."
+  },
+  {
+   "id": "ev-blk-06",
+   "who": "fumiko",
+   "style": "memory",
+   "it": "“Al buio la gente dice le cose che alla luce tiene in tasca.”",
+   "en": "“In the dark, people say the things they keep in their pockets in the light.”"
+  }
+ ]
+}

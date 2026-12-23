@@ -1,0 +1,31 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/midori-2-order.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "midori-2-order",
+ "beat": "midori-2",
+ "budget": 6,
+ "cast": [
+  "midori"
+ ],
+ "lines": [
+  {
+   "id": "m2o-01",
+   "who": "midori",
+   "it": "Stasera niente sakè. Ho la testa piena. Un [[amazake]] caldo, per favore.",
+   "en": "No sake tonight. My head’s too full. A hot [[amazake]], please."
+  },
+  {
+   "id": "m2o-02",
+   "who": "midori",
+   "it": "E da mangiare… non so. Scelga lei.",
+   "en": "And to eat… I don’t know. You choose."
+  },
+  {
+   "id": "m2o-03",
+   "who": "emi",
+   "style": "thought",
+   "it": "Scelga lei. In una notte fredda, a una ragazza di Kanazawa. So già cosa direbbe la nonna.",
+   "en": "You choose. On a cold night, for a girl from Kanazawa. I already know what Grandma would say."
+  }
+ ]
+}

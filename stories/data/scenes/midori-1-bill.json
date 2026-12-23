@@ -1,0 +1,30 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/midori-1-bill.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "midori-1-bill",
+ "beat": "midori-1",
+ "budget": 5,
+ "cast": [
+  "midori"
+ ],
+ "lines": [
+  {
+   "id": "m1b-01",
+   "who": "midori",
+   "it": "[[gochisosama|Gochisōsama deshita]]. Grazie del pasto.",
+   "en": "[[gochisosama|Gochisōsama deshita]]. Thank you for the meal."
+  },
+  {
+   "id": "m1b-02",
+   "who": "midori",
+   "it": "Posso tornare? Qui si legge bene. Cioè, qui non si legge per niente, ma si sta bene.",
+   "en": "May I come back? It’s a good place to read. Well, I didn’t read at all, but it’s a good place."
+  },
+  {
+   "id": "m1b-03",
+   "who": "emi",
+   "it": "La tenda è fuori fino alle tre. Tutte le sere tranne lunedì.",
+   "en": "The curtain is out until three. Every night but Monday."
+  }
+ ]
+}

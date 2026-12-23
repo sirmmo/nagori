@@ -112,12 +112,15 @@ export class Game {
     this.events = r.events;
   }
 
-  apply(command) {
-    const r = this.engine.call({ op: 'apply', command });
+  /** opts.seating: also who holds which seat (the stories ask; without them the request is as it was). */
+  apply(command, opts = null) {
+    const r = this.engine.call(opts?.seating ? { op: 'apply', command, seating: true } : { op: 'apply', command });
     if (r.error) return { error: r.error, events: [] };
     this.view = r.view;
-    return { events: r.events };
+    return opts?.seating ? { events: r.events, seating: r.seating } : { events: r.events };
   }
+
+  seating() { return this.engine.call({ op: 'seating' }).seating; }
 
   forecast(command = null) {
     const r = this.engine.call({ op: 'forecast', command });

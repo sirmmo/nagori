@@ -1,0 +1,68 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/rosaria-1-served.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "rosaria-1-served",
+ "beat": "rosaria-1",
+ "budget": 10,
+ "cast": [
+  "rosaria"
+ ],
+ "lines": [
+  {
+   "id": "ros1s-01",
+   "who": "narr",
+   "it": "Rosaria soffia sul cucchiaio due volte, come si fa coi bambini. Il vapore le appanna gli occhiali.",
+   "en": "Rosaria blows on the spoon twice, the way you do for children. The steam fogs her glasses."
+  },
+  {
+   "id": "ros1s-02",
+   "who": "rosaria",
+   "it": "…Non è brodo.",
+   "en": "…It isn’t broth."
+  },
+  {
+   "id": "ros1s-03",
+   "who": "rosaria",
+   "it": "Però scalda fin giù. È già qualcosa.",
+   "en": "But it warms you all the way down. That’s something."
+  },
+  {
+   "id": "ros1s-04",
+   "who": "rosaria",
+   "it": "Gino, alle due, faceva i tortellini in brodo per quelli dei turni. Infermiere, tassisti, fornai. Tutti al banco col cappotto addosso.",
+   "en": "At two in the morning Gino made tortellini in brodo for the shift crowd. Nurses, taxi drivers, bakers. All at the counter with their coats on.",
+   "note": "r_broth"
+  },
+  {
+   "id": "ros1s-05",
+   "who": "rosaria",
+   "it": "Diceva che a quell’ora la gente non ha fame. Ha freddo dentro.",
+   "en": "He said at that hour people aren’t hungry. They’re cold inside."
+  },
+  {
+   "id": "ros1s-06",
+   "who": "emi",
+   "it": "Lei conosce Gino?",
+   "en": "You know Gino?"
+  },
+  {
+   "id": "ros1s-07",
+   "who": "rosaria",
+   "it": "Sono la sorella. Rosaria. Quella che teneva i conti e gli diceva di no.",
+   "en": "I’m his sister. Rosaria. The one who kept the books and told him no."
+  },
+  {
+   "id": "ros1s-08",
+   "who": "emi",
+   "it": "E come mai sveglia, alle due?",
+   "en": "And what has you up at two?"
+  },
+  {
+   "id": "ros1s-09",
+   "who": "rosaria",
+   "it": "Da quando è morto mio marito il letto è diventato troppo grande, e il soffitto troppo interessante.",
+   "en": "Since my husband died, the bed has got too big and the ceiling too interesting.",
+   "note": "r_sleep"
+  }
+ ]
+}

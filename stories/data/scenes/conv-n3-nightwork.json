@@ -1,0 +1,57 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-n3-nightwork.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-n3-nightwork",
+ "overheard": true,
+ "pair": [
+  "rider",
+  "nurse"
+ ],
+ "budget": 9,
+ "cast": [
+  "rider",
+  "nurse"
+ ],
+ "teaser": {
+  "it": "“…ma tu sei quello del reparto?…”",
+  "en": "“…aren’t you the one from the ward?…”"
+ },
+ "lines": [
+  {
+   "id": "c5-01",
+   "who": "nurse",
+   "it": "Ma tu sei quello che martedì ha portato le pizze in reparto? Alle quattro?",
+   "en": "Aren’t you the one who brought pizzas to the ward on Tuesday? At four in the morning?"
+  },
+  {
+   "id": "c5-02",
+   "who": "rider",
+   "it": "Quarto piano, quindici pizze, un ascensore rotto. Me lo ricordo eccome.",
+   "en": "Fourth floor, fifteen pizzas, a broken lift. I remember all right."
+  },
+  {
+   "id": "c5-03",
+   "who": "nurse",
+   "it": "Era il compleanno della caposala. Ci hai salvato la notte.",
+   "en": "It was the head nurse’s birthday. You saved our night."
+  },
+  {
+   "id": "c5-04",
+   "who": "rider",
+   "it": "Nessuno mi dice mai cosa succede dopo la porta. Consegno e via.",
+   "en": "No one ever tells me what happens past the door. I deliver and go."
+  },
+  {
+   "id": "c5-05",
+   "who": "nurse",
+   "it": "Dopo la porta c’erano dodici persone stanche che hanno riso per dieci minuti.",
+   "en": "Past the door there were twelve tired people who laughed for ten minutes."
+  },
+  {
+   "id": "c5-06",
+   "who": "narr",
+   "it": "Il rider guarda la sua ciotola come se ci fosse dentro una mancia.",
+   "en": "The rider looks into his bowl as if he’d found a tip in it."
+  }
+ ]
+}

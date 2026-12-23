@@ -1,0 +1,1573 @@
+{
+ "_about": "The host, the voices and the walk-ins (Izakaya di mezzanotte's cast.json).",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "topics": [
+  "trains",
+  "japan",
+  "music",
+  "family",
+  "sleep",
+  "money",
+  "city",
+  "food",
+  "nightwork",
+  "home",
+  "retirement",
+  "writing"
+ ],
+ "people": {
+  "emi": {
+   "kind": "host",
+   "sprite": "FemaleBaker",
+   "portrait": {
+    "kind": "image",
+    "name": "portrait/emi",
+    "sprite": "FemaleBaker"
+   },
+   "standin": {
+    "skin": "#e9c29b",
+    "hair": "#2b2230",
+    "coat": "#e8e0d0",
+    "band": "#c4432f"
+   },
+   "name": {
+    "it": "Emi",
+    "en": "Emi"
+   },
+   "role": {
+    "it": "la padrona di Nagori",
+    "en": "who runs Nagori"
+   },
+   "recolor": []
+  },
+  "fumiko": {
+   "kind": "voice",
+   "name": {
+    "it": "Fumiko",
+    "en": "Fumiko"
+   },
+   "role": {
+    "it": "la nonna di Emi, a Wakasa",
+    "en": "Emi's grandmother, in Wakasa"
+   }
+  },
+  "narr": {
+   "kind": "voice",
+   "name": {
+    "it": "",
+    "en": ""
+   }
+  },
+  "nurse": {
+   "kind": "walkin",
+   "sprite": "FemaleYouth",
+   "portrait": {
+    "kind": "image",
+    "name": "portrait/nurse",
+    "sprite": "FemaleYouth"
+   },
+   "standin": {
+    "skin": "#f0c8a4",
+    "hair": "#c0642c",
+    "coat": "#dfe3ea",
+    "band": "#7fae7a"
+   },
+   "name": {
+    "it": "Infermiera",
+    "en": "Nurse"
+   },
+   "role": {
+    "it": "esce dal turno di notte",
+    "en": "just off a night shift"
+   },
+   "topics": [
+    "nightwork",
+    "sleep",
+    "family",
+    "city"
+   ],
+   "traits": [],
+   "patience": 3,
+   "orders": [
+    [
+     "oolong",
+     "agedashi"
+    ],
+    [
+     "mugicha",
+     "oden"
+    ],
+    [
+     "oolong",
+     "ochazuke"
+    ]
+   ],
+   "likes": {
+    "items": [
+     "ochazuke",
+     "agedashi"
+    ],
+    "tags": [
+     "comfort"
+    ]
+   },
+   "dislikes": {
+    "tags": []
+   },
+   "barks": {
+    "arrive": [
+     {
+      "id": "b-nu-arr1",
+      "it": "È aperto? Dio, grazie.",
+      "en": "Are you open? Oh, thank God."
+     },
+     {
+      "id": "b-nu-arr2",
+      "it": "Ancora aperta? Sono passata ieri e c'era la tenda.",
+      "en": "Still open? I came by yesterday and saw the curtain."
+     },
+     {
+      "id": "b-nu-arr3",
+      "it": "Fa freddo, ma la mia testa ha ancora il caldo del reparto.",
+      "en": "It’s cold, but my head’s still in the ward’s heat."
+     }
+    ],
+    "order": [
+     {
+      "id": "b-nu-ord1",
+      "it": "Niente alcol, domani rientro. Una cosa calda e un tè.",
+      "en": "No alcohol, I'm back on tomorrow. Something warm and a tea."
+     }
+    ],
+    "good": [
+     {
+      "id": "b-nu-good1",
+      "it": "Questa è la prima cosa buona di oggi.",
+      "en": "That's the first good thing all day."
+     },
+     {
+      "id": "b-nu-good2",
+      "it": "Lo dico alle colleghe del reparto. Anzi no, poi vengono tutte.",
+      "en": "I’ll tell the girls on the ward. Actually, no, they’ll all come."
+     }
+    ],
+    "ok": [
+     {
+      "id": "b-nu-ok1",
+      "it": "Grazie, ci voleva.",
+      "en": "Thanks, I needed that."
+     },
+     {
+      "id": "b-nu-ok2",
+      "it": "Caldo. Bene.",
+      "en": "Warm. Good."
+     }
+    ],
+    "wait": [
+     {
+      "id": "b-nu-wait1",
+      "it": "Se mi addormento qui, mi svegli.",
+      "en": "If I fall asleep here, wake me."
+     },
+     {
+      "id": "b-nu-wait2",
+      "it": "Dodici ore in piedi, posso aspettare ancora un po’.",
+      "en": "Twelve hours on my feet, I can wait a little longer."
+     }
+    ],
+    "bill": [
+     {
+      "id": "b-nu-bill1",
+      "it": "Il conto, per favore. Le tapparelle mi aspettano.",
+      "en": "The bill, please. My shutters are waiting."
+     }
+    ],
+    "leave": [
+     {
+      "id": "b-nu-bye1",
+      "it": "Buonanotte. O buongiorno, per me.",
+      "en": "Good night. Or good morning, for me."
+     }
+    ],
+    "cold": [
+     {
+      "id": "b-nu-bad1",
+      "it": "Si è un po' freddato. Non fa niente.",
+      "en": "It's gone a bit cold. Never mind."
+     }
+    ],
+    "soldout": [
+     {
+      "id": "b-nu-sold1",
+      "it": "Finito? Va bene qualsiasi cosa calda. Davvero qualsiasi.",
+      "en": "All gone? Anything warm will do. Honestly, anything."
+     }
+    ]
+   },
+   "ref": {
+    "it": "l’infermiera",
+    "en": "the nurse"
+   },
+   "refTo": {
+    "it": "all’infermiera",
+    "en": "the nurse"
+   },
+   "refFrom": {
+    "it": "dall’infermiera",
+    "en": "the nurse"
+   },
+   "recolor": [],
+   "prefers": {
+    "drinks": [
+     "oolong",
+     "mugicha",
+     "hojicha"
+    ],
+    "tags": [
+     "comfort",
+     "warming"
+    ]
+   }
+  },
+  "student": {
+   "kind": "walkin",
+   "sprite": "MaleCasual",
+   "portrait": {
+    "kind": "image",
+    "name": "portrait/student",
+    "sprite": "MaleCasual"
+   },
+   "standin": {
+    "skin": "#e9c09a",
+    "hair": "#a8283a",
+    "coat": "#c9c3d6",
+    "band": "#5a5f9a"
+   },
+   "name": {
+    "it": "Studente",
+    "en": "Student"
+   },
+   "role": {
+    "it": "fuorisede, da Bari, ha appena finito un esame",
+    "en": "from out of town, just sat an exam"
+   },
+   "topics": [
+    "money",
+    "music",
+    "city",
+    "food"
+   ],
+   "traits": [
+    "loud"
+   ],
+   "patience": 3,
+   "smokes": true,
+   "orders": [
+    [
+     "beer",
+     "edamame"
+    ],
+    [
+     "beer",
+     "yakitori"
+    ],
+    [
+     "beer",
+     "karaage"
+    ]
+   ],
+   "likes": {
+    "items": [
+     "karaage",
+     "yakitori"
+    ],
+    "tags": [
+     "rich"
+    ]
+   },
+   "dislikes": {
+    "tags": []
+   },
+   "barks": {
+    "arrive": [
+     {
+      "id": "b-st-arr1",
+      "it": "Buonasera! Cioè, buonanotte. Si mangia ancora?",
+      "en": "Evening! Well, night. Still serving food?"
+     }
+    ],
+    "order": [
+     {
+      "id": "b-st-ord1",
+      "it": "Una birra e qualcosa da sgranocchiare. Ho passato Storia del teatro!",
+      "en": "A beer and something to nibble. I passed Theatre History!"
+     },
+     {
+      "id": "b-st-ord2",
+      "it": "Un'altra birra, e quegli spiedini lì.",
+      "en": "Another beer, and those skewers there."
+     }
+    ],
+    "good": [
+     {
+      "id": "b-st-good1",
+      "it": "Madonna, che buono. Lo dico a tutto il corso.",
+      "en": "Wow, that's good. I'm telling my whole course."
+     },
+     {
+      "id": "b-st-good2",
+      "it": "Questa è la cosa più buona che ho mangiato da quando sono a Bologna. Dopo i tortellini.",
+      "en": "Best thing I’ve eaten since I came to Bologna. After the tortellini."
+     }
+    ],
+    "ok": [
+     {
+      "id": "b-st-ok1",
+      "it": "Grande.",
+      "en": "Great."
+     },
+     {
+      "id": "b-st-ok2",
+      "it": "Buono, buono.",
+      "en": "Good, good."
+     }
+    ],
+    "wait": [
+     {
+      "id": "b-st-wait1",
+      "it": "Scusi, la mia birra è partita da Bari?",
+      "en": "Sorry, is my beer coming from Bari?"
+     },
+     {
+      "id": "b-st-wait2",
+      "it": "No, tranquilla, ho tempo. Ho solo fame.",
+      "en": "No, it’s fine, I’ve got time. I’m just hungry."
+     }
+    ],
+    "clash": [
+     {
+      "id": "b-st-clash1",
+      "it": "…e allora il prof mi fa, TRENTA! Capito? TRENTA!",
+      "en": "…and then the prof goes, THIRTY! Get it? FULL MARKS!"
+     }
+    ],
+    "smoke": [
+     {
+      "id": "b-st-smoke1",
+      "it": "Esco a fumare sotto il portico, torno subito.",
+      "en": "Stepping out under the portico for a smoke, back in a sec."
+     }
+    ],
+    "bill": [
+     {
+      "id": "b-st-bill1",
+      "it": "Il conto! Pago io. Cioè, pago io per me.",
+      "en": "The bill! My treat. Well, my treat for me."
+     }
+    ],
+    "leave": [
+     {
+      "id": "b-st-bye1",
+      "it": "Torno coi miei coinquilini, giuro.",
+      "en": "I'll come back with my flatmates, I swear."
+     }
+    ],
+    "cold": [
+     {
+      "id": "b-st-bad1",
+      "it": "Era meglio caldo, eh.",
+      "en": "It'd be better hot, you know."
+     }
+    ],
+    "soldout": [
+     {
+      "id": "b-st-sold1",
+      "it": "Finito?! Allora quello che costa meno. Sono studente, mica conte.",
+      "en": "All gone?! Then whatever’s cheapest. I’m a student, not a count."
+     }
+    ]
+   },
+   "ref": {
+    "it": "lo studente",
+    "en": "the student"
+   },
+   "refTo": {
+    "it": "allo studente",
+    "en": "the student"
+   },
+   "refFrom": {
+    "it": "dallo studente",
+    "en": "the student"
+   },
+   "recolor": [],
+   "prefers": {
+    "drinks": [
+     "beer",
+     "beer",
+     "mugicha"
+    ],
+    "tags": [
+     "fried",
+     "rich"
+    ]
+   }
+  },
+  "rider": {
+   "kind": "walkin",
+   "sprite": "MaleYouth",
+   "portrait": {
+    "kind": "image",
+    "name": "portrait/rider",
+    "sprite": "MaleYouth"
+   },
+   "standin": {
+    "skin": "#b98a64",
+    "hair": "#3f9a4a",
+    "coat": "#22303c",
+    "band": "#e9b45a"
+   },
+   "name": {
+    "it": "Rider",
+    "en": "Rider"
+   },
+   "role": {
+    "it": "consegna in bici, fa una pausa",
+    "en": "delivers by bike, on a break"
+   },
+   "topics": [
+    "city",
+    "money",
+    "nightwork",
+    "food"
+   ],
+   "traits": [
+    "hurry"
+   ],
+   "patience": 2,
+   "orders": [
+    [
+     "mugicha",
+     "karaage"
+    ],
+    [
+     "oolong",
+     "yakitori"
+    ],
+    [
+     "mugicha",
+     "oden"
+    ]
+   ],
+   "likes": {
+    "items": [
+     "karaage",
+     "oden"
+    ],
+    "tags": [
+     "warming"
+    ]
+   },
+   "dislikes": {
+    "tags": []
+   },
+   "barks": {
+    "arrive": [
+     {
+      "id": "b-ri-arr1",
+      "it": "Venti minuti di pausa. Cosa fa presto?",
+      "en": "Twenty minutes' break. What's quick?"
+     },
+     {
+      "id": "b-ri-arr2",
+      "it": "Fuori è un lago. Posso stare un attimo?",
+      "en": "It's a lake out there. Can I stay a minute?"
+     }
+    ],
+    "order": [
+     {
+      "id": "b-ri-ord1",
+      "it": "Niente alcol, sono in bici. Una cosa calda, svelta.",
+      "en": "No alcohol, I'm on the bike. Something hot, quick."
+     }
+    ],
+    "good": [
+     {
+      "id": "b-ri-good1",
+      "it": "Questo me lo ricordo, quando consegno sushi freddo.",
+      "en": "I'll think of this next time I deliver cold sushi."
+     },
+     {
+      "id": "b-ri-good2",
+      "it": "Dieci minuti di casa. Grazie.",
+      "en": "Ten minutes of home. Thanks."
+     }
+    ],
+    "ok": [
+     {
+      "id": "b-ri-ok1",
+      "it": "Grazie, capo.",
+      "en": "Thanks, boss."
+     },
+     {
+      "id": "b-ri-ok2",
+      "it": "Perfetto, ci voleva.",
+      "en": "Perfect, I needed that."
+     }
+    ],
+    "wait": [
+     {
+      "id": "b-ri-wait1",
+      "it": "L'app mi chiama. Ci vuole tanto?",
+      "en": "The app's calling me. Will it be long?"
+     },
+     {
+      "id": "b-ri-wait2",
+      "it": "Ho ancora otto minuti di pausa. Sette.",
+      "en": "I’ve still got eight minutes of break. Seven."
+     }
+    ],
+    "bill": [
+     {
+      "id": "b-ri-bill1",
+      "it": "Devo andare. Quanto le devo?",
+      "en": "Got to go. What do I owe you?"
+     }
+    ],
+    "leave": [
+     {
+      "id": "b-ri-bye1",
+      "it": "Se piove ancora, ripasso.",
+      "en": "If it's still raining, I'll be back."
+     }
+    ],
+    "left": [
+     {
+      "id": "b-ri-left1",
+      "it": "Scusi, non posso aspettare. L'app.",
+      "en": "Sorry, I can't wait. The app."
+     }
+    ],
+    "cold": [
+     {
+      "id": "b-ri-bad1",
+      "it": "Tiepido. Come le mie consegne.",
+      "en": "Lukewarm. Like my deliveries."
+     }
+    ],
+    "soldout": [
+     {
+      "id": "b-ri-sold1",
+      "it": "Finito? Allora la cosa più veloce che ha. L’app conta i minuti.",
+      "en": "All gone? Then the quickest thing you’ve got. The app’s counting the minutes."
+     }
+    ]
+   },
+   "ref": {
+    "it": "il rider",
+    "en": "the rider"
+   },
+   "refTo": {
+    "it": "al rider",
+    "en": "the rider"
+   },
+   "refFrom": {
+    "it": "dal rider",
+    "en": "the rider"
+   },
+   "recolor": [],
+   "prefers": {
+    "drinks": [
+     "mugicha",
+     "oolong"
+    ],
+    "tags": [
+     "fried",
+     "grilled"
+    ]
+   }
+  },
+  "taxi": {
+   "kind": "walkin",
+   "sprite": "FemaleOfficeWorker",
+   "portrait": {
+    "kind": "bust",
+    "sprite": "FemaleOfficeWorker"
+   },
+   "standin": {
+    "skin": "#e6bc96",
+    "hair": "#3a2a24",
+    "coat": "#2f3b4c",
+    "band": "#e0b040"
+   },
+   "name": {
+    "it": "Tassista",
+    "en": "Taxi driver"
+   },
+   "role": {
+    "it": "tassista di notte, 38 anni",
+    "en": "night taxi driver, 38"
+   },
+   "topics": [
+    "nightwork",
+    "city",
+    "family",
+    "money"
+   ],
+   "traits": [],
+   "patience": 2,
+   "prefers": {
+    "drinks": [
+     "hojicha",
+     "mugicha"
+    ],
+    "tags": [
+     "warming",
+     "comfort"
+    ]
+   },
+   "barks": {
+    "arrive": [
+     {
+      "id": "b-tx-arr1",
+      "it": "Ho lasciato la macchina in doppia fila. Scherzo. Più o meno.",
+      "en": "I’ve left the car double-parked. Joking. Sort of."
+     },
+     {
+      "id": "b-tx-arr2",
+      "it": "Venti minuti senza nessuno sul sedile dietro. Che lusso.",
+      "en": "Twenty minutes with nobody in the back seat. What luxury."
+     }
+    ],
+    "order": [
+     {
+      "id": "b-tx-ord1",
+      "it": "Guido fino alle sei: niente alcol. Un tè caldo e una cosa da mangiare con calma.",
+      "en": "I’m driving till six: no alcohol. A hot tea and something I can eat slowly."
+     },
+     {
+      "id": "b-tx-ord2",
+      "it": "Mi fa quello che farebbe a sua madre, quando è stanca?",
+      "en": "Will you make me what you’d make your mum when she’s tired?"
+     }
+    ],
+    "good": [
+     {
+      "id": "b-tx-good1",
+      "it": "Questo lo racconto al prossimo cliente. Di solito parlano solo loro.",
+      "en": "I’m telling my next fare about this. Usually they do all the talking."
+     },
+     {
+      "id": "b-tx-good2",
+      "it": "Buono. Mia figlia direbbe “troppo verde”, ma mia figlia ha nove anni.",
+      "en": "Good. My daughter would say “too green”, but my daughter’s nine."
+     }
+    ],
+    "ok": [
+     {
+      "id": "b-tx-ok1",
+      "it": "Grazie. Scalda.",
+      "en": "Thanks. It warms you up."
+     }
+    ],
+    "bad": [
+     {
+      "id": "b-tx-bad1",
+      "it": "Mah. Ho mangiato peggio all’autogrill. Non molto peggio.",
+      "en": "Hm. I’ve eaten worse at motorway services. Not much worse."
+     }
+    ],
+    "wait": [
+     {
+      "id": "b-tx-wait1",
+      "it": "Tra poco mi chiama la radio. Poco poco.",
+      "en": "The radio’s going to call me soon. Very soon."
+     },
+     {
+      "id": "b-tx-wait2",
+      "it": "In macchina aspetto per mestiere. Qui, se posso, no.",
+      "en": "In the car I wait for a living. In here I’d rather not."
+     }
+    ],
+    "bill": [
+     {
+      "id": "b-tx-bill1",
+      "it": "Il conto, che ho una corsa per l’aeroporto.",
+      "en": "The bill, I’ve got a fare to the airport."
+     }
+    ],
+    "leave": [
+     {
+      "id": "b-tx-bye1",
+      "it": "Se a fine serata le serve un taxi, chieda della sessantadue.",
+      "en": "If you need a taxi at closing, ask for car sixty-two."
+     },
+     {
+      "id": "b-tx-bye2",
+      "it": "Buonanotte. Io la notte la passo a girare in tondo; lei almeno sta ferma.",
+      "en": "Good night. I spend the night going round in circles; at least you stay put."
+     }
+    ],
+    "cold": [
+     {
+      "id": "b-tx-cold1",
+      "it": "Freddo. Come il caffè che dimentico sul cruscotto.",
+      "en": "Cold. Like the coffee I forget on the dashboard."
+     }
+    ],
+    "soldout": [
+     {
+      "id": "b-tx-sold1",
+      "it": "Finito? Allora mi sorprenda. In macchina non mi sorprende mai nessuno.",
+      "en": "All gone? Then surprise me. Nobody ever surprises me in the car."
+     }
+    ]
+   },
+   "ref": {
+    "it": "la tassista",
+    "en": "the taxi driver"
+   },
+   "refTo": {
+    "it": "alla tassista",
+    "en": "the taxi driver"
+   },
+   "refFrom": {
+    "it": "dalla tassista",
+    "en": "the taxi driver"
+   },
+   "recolor": [
+    [
+     "#2e5cb6",
+     "#6a3a1c"
+    ],
+    [
+     "#1a2b74",
+     "#3b1e0c"
+    ],
+    [
+     "#6cb7ff",
+     "#a06a3a"
+    ],
+    [
+     "#438df8",
+     "#8a4a22"
+    ]
+   ]
+  },
+  "warden": {
+   "kind": "walkin",
+   "sprite": "MaleTrafficCop",
+   "portrait": {
+    "kind": "bust",
+    "sprite": "MaleTrafficCop"
+   },
+   "standin": {
+    "skin": "#e2b48c",
+    "hair": "#8a8a8a",
+    "coat": "#e8e8ee",
+    "band": "#2c4f8a"
+   },
+   "name": {
+    "it": "Vigile",
+    "en": "Traffic warden"
+   },
+   "role": {
+    "it": "vigile urbano, di pattuglia la notte",
+    "en": "traffic warden on night patrol"
+   },
+   "topics": [
+    "city",
+    "nightwork",
+    "retirement",
+    "family"
+   ],
+   "traits": [],
+   "patience": 3,
+   "smokes": true,
+   "prefers": {
+    "drinks": [
+     "oolong",
+     "hojicha"
+    ],
+    "tags": [
+     "grilled",
+     "warming"
+    ]
+   },
+   "barks": {
+    "arrive": [
+     {
+      "id": "b-tw-arr1",
+      "it": "Buonasera. Non sono qui per una multa. Sono qui per la fame.",
+      "en": "Evening. I’m not here to give a ticket. I’m here because I’m hungry."
+     },
+     {
+      "id": "b-tw-arr2",
+      "it": "C’è una macchina sul marciapiede, qui davanti. Facciamo che non l’ho vista finché non ho mangiato.",
+      "en": "There’s a car on the pavement out front. Let’s say I haven’t seen it until I’ve eaten."
+     }
+    ],
+    "order": [
+     {
+      "id": "b-tw-ord1",
+      "it": "Sono in servizio: un tè. E qualcosa dalla griglia, che si sente fino in strada.",
+      "en": "I’m on duty: a tea. And something off the grill, I could smell it from the street."
+     },
+     {
+      "id": "b-tw-ord2",
+      "it": "Quello che prende il signore là. Ha l’aria di uno che sa.",
+      "en": "Whatever that gentleman’s having. He looks like he knows."
+     }
+    ],
+    "good": [
+     {
+      "id": "b-tw-good1",
+      "it": "Trentatré anni di pattuglia, e non sapevo che a quest’ora si mangiasse così.",
+      "en": "Thirty-three years on patrol, and I never knew you could eat like this at this hour."
+     },
+     {
+      "id": "b-tw-good2",
+      "it": "Buono. Questo non lo metto a verbale: me lo tengo.",
+      "en": "Good. I won’t put this in the report: I’m keeping it for myself."
+     }
+    ],
+    "ok": [
+     {
+      "id": "b-tw-ok1",
+      "it": "Va bene. Tutto in regola.",
+      "en": "Fine. All in order."
+     }
+    ],
+    "bad": [
+     {
+      "id": "b-tw-bad1",
+      "it": "Mah. Lo segnalerei, ma senza sanzione.",
+      "en": "Hm. I’d make a note of it, but no fine."
+     }
+    ],
+    "wait": [
+     {
+      "id": "b-tw-wait1",
+      "it": "Il collega mi aspetta in macchina. Il collega è paziente, la radio no.",
+      "en": "My partner’s waiting in the car. My partner’s patient; the radio isn’t."
+     },
+     {
+      "id": "b-tw-wait2",
+      "it": "Ho visto carri attrezzi più rapidi.",
+      "en": "I’ve seen tow trucks work faster."
+     }
+    ],
+    "bill": [
+     {
+      "id": "b-tw-bill1",
+      "it": "Il conto, per favore. E lo scontrino: io le cose le faccio in regola.",
+      "en": "The bill, please. And the receipt: I do things by the book."
+     }
+    ],
+    "leave": [
+     {
+      "id": "b-tw-bye1",
+      "it": "Buonanotte. Torno a contare i motorini.",
+      "en": "Good night. Back to counting scooters."
+     },
+     {
+      "id": "b-tw-bye2",
+      "it": "Grazie. L’anno prossimo vado in pensione: allora vengo da cliente vero.",
+      "en": "Thanks. I retire next year: then I’ll come as a proper customer."
+     }
+    ],
+    "cold": [
+     {
+      "id": "b-tw-cold1",
+      "it": "Si è freddato. Come i miei piedi dopo quattro ore in piazza.",
+      "en": "It’s gone cold. Like my feet after four hours in the square."
+     }
+    ],
+    "soldout": [
+     {
+      "id": "b-tw-sold1",
+      "it": "Finito? Ci sta. Anche i parcheggi, a quest’ora, sono finiti da un pezzo.",
+      "en": "All gone? Fair enough. The parking spaces ran out hours ago too."
+     }
+    ],
+    "smoke": [
+     {
+      "id": "b-tw-smoke1",
+      "it": "Esco un attimo sotto il portico a fumare. In divisa, sì: non lo dica a nessuno.",
+      "en": "Just stepping out under the portico for a smoke. In uniform, yes: don’t tell anyone."
+     }
+    ]
+   },
+   "ref": {
+    "it": "il vigile",
+    "en": "the traffic warden"
+   },
+   "refTo": {
+    "it": "al vigile",
+    "en": "the traffic warden"
+   },
+   "refFrom": {
+    "it": "dal vigile",
+    "en": "the traffic warden"
+   },
+   "recolor": []
+  },
+  "porter": {
+   "kind": "walkin",
+   "sprite": "MaleBusinessMan",
+   "portrait": {
+    "kind": "bust",
+    "sprite": "MaleBusinessMan"
+   },
+   "standin": {
+    "skin": "#ecc4a0",
+    "hair": "#4a3a30",
+    "coat": "#2b2b36",
+    "band": "#8a6a3a"
+   },
+   "name": {
+    "it": "Portiere di notte",
+    "en": "Night porter"
+   },
+   "role": {
+    "it": "portiere d’albergo, di riposo stanotte",
+    "en": "hotel night porter, on his night off"
+   },
+   "topics": [
+    "nightwork",
+    "writing",
+    "sleep",
+    "city"
+   ],
+   "traits": [
+    "quiet"
+   ],
+   "patience": 3,
+   "prefers": {
+    "drinks": [
+     "sake",
+     "ginjo"
+    ],
+    "tags": [
+     "light",
+     "fish"
+    ]
+   },
+   "barks": {
+    "arrive": [
+     {
+      "id": "b-po-arr1",
+      "it": "È la mia notte libera. Di notte non so dormire, quindi esco.",
+      "en": "It’s my night off. I can’t sleep at night, so I go out."
+     },
+     {
+      "id": "b-po-arr2",
+      "it": "Buonasera. Un posto tranquillo, se c’è. Possibilmente in fondo.",
+      "en": "Good evening. A quiet seat, if there is one. At the end, ideally."
+     }
+    ],
+    "order": [
+     {
+      "id": "b-po-ord1",
+      "it": "Un sakè a temperatura ambiente, e qualcosa di leggero. Pesce, se c’è.",
+      "en": "A sake at room temperature, and something light. Fish, if there is any."
+     },
+     {
+      "id": "b-po-ord2",
+      "it": "Decida lei. Al banco dell’albergo decido io per tutti, tutta la notte.",
+      "en": "You decide. At the hotel desk I decide for everyone, all night."
+     }
+    ],
+    "good": [
+     {
+      "id": "b-po-good1",
+      "it": "Questo lo scrivo. Ho un quaderno per le cose che ne valgono la pena.",
+      "en": "I’m writing this down. I keep a notebook for things worth it."
+     },
+     {
+      "id": "b-po-good2",
+      "it": "Buonissimo. Mi scusi se non lo dico più forte: di notte sussurro per mestiere.",
+      "en": "Lovely. Forgive me for not saying it louder: at night I whisper for a living."
+     }
+    ],
+    "ok": [
+     {
+      "id": "b-po-ok1",
+      "it": "Bene, grazie.",
+      "en": "Fine, thank you."
+     }
+    ],
+    "bad": [
+     {
+      "id": "b-po-bad1",
+      "it": "Hm. Questo non lo scrivo.",
+      "en": "Hm. I won’t write this one down."
+     }
+    ],
+    "wait": [
+     {
+      "id": "b-po-wait1",
+      "it": "Non c’è fretta. Passo la vita ad aspettare che suoni il campanello.",
+      "en": "No hurry. I spend my life waiting for the bell to ring."
+     },
+     {
+      "id": "b-po-wait2",
+      "it": "Sono ancora qui. Lo dico perché a volte la gente se ne dimentica.",
+      "en": "I’m still here. I mention it because people sometimes forget."
+     }
+    ],
+    "bill": [
+     {
+      "id": "b-po-bill1",
+      "it": "Posso avere il conto? Con calma: tanto non dormo.",
+      "en": "May I have the bill? No rush: I won’t be sleeping anyway."
+     }
+    ],
+    "leave": [
+     {
+      "id": "b-po-bye1",
+      "it": "Buonanotte. Che detto da me non vuol dire niente.",
+      "en": "Good night. Which, coming from me, means nothing."
+     },
+     {
+      "id": "b-po-bye2",
+      "it": "Grazie. Domani torno anch’io dietro un banco. Di un altro tipo.",
+      "en": "Thank you. Tomorrow I’m back behind a desk too. A different kind."
+     }
+    ],
+    "cold": [
+     {
+      "id": "b-po-cold1",
+      "it": "Si è raffreddato mentre scrivevo. Colpa mia.",
+      "en": "It went cold while I was writing. My fault."
+     }
+    ],
+    "soldout": [
+     {
+      "id": "b-po-sold1",
+      "it": "Finito. È giusto: le cose buone finiscono prima.",
+      "en": "All gone. Fair enough: the good things go first."
+     }
+    ]
+   },
+   "ref": {
+    "it": "il portiere di notte",
+    "en": "the night porter"
+   },
+   "refTo": {
+    "it": "al portiere di notte",
+    "en": "the night porter"
+   },
+   "refFrom": {
+    "it": "dal portiere di notte",
+    "en": "the night porter"
+   },
+   "recolor": []
+  },
+  "baker": {
+   "kind": "walkin",
+   "sprite": "MaleBusinessManOld",
+   "portrait": {
+    "kind": "bust",
+    "sprite": "MaleBusinessManOld"
+   },
+   "standin": {
+    "skin": "#efc9a6",
+    "hair": "#d9d4cc",
+    "coat": "#f2ede2",
+    "band": "#b07a3a"
+   },
+   "name": {
+    "it": "Iacopo",
+    "en": "Iacopo"
+   },
+   "role": {
+    "it": "fornaio della strada accanto, 58 anni; impasta alle due e mezza",
+    "en": "baker from the next street, 58; starts work at 2:30"
+   },
+   "topics": [
+    "nightwork",
+    "food",
+    "money",
+    "city"
+   ],
+   "traits": [
+    "hurry"
+   ],
+   "patience": 2,
+   "prefers": {
+    "drinks": [
+     "amazake",
+     "hojicha"
+    ],
+    "tags": [
+     "comfort",
+     "warming"
+    ]
+   },
+   "barks": {
+    "arrive": [
+     {
+      "id": "b-ba-arr1",
+      "it": "Buonasera, vicina. Ho mezz’ora, poi il lievito mi chiama.",
+      "en": "Evening, neighbour. I’ve got half an hour, then the yeast calls me."
+     },
+     {
+      "id": "b-ba-arr2",
+      "it": "Sono sveglio dalle undici. Per me questa è la colazione.",
+      "en": "I’ve been up since eleven. For me this is breakfast."
+     }
+    ],
+    "order": [
+     {
+      "id": "b-ba-ord1",
+      "it": "Niente vino, alle due e mezza impasto. Quella cosa dolce di riso, e qualcosa di caldo.",
+      "en": "No wine, I start kneading at half two. That sweet rice drink, and something hot."
+     },
+     {
+      "id": "b-ba-ord2",
+      "it": "Una cosa che si fa presto. Il forno non aspetta: è peggio di un cliente.",
+      "en": "Something quick. The oven won’t wait: it’s worse than a customer."
+     }
+    ],
+    "good": [
+     {
+      "id": "b-ba-good1",
+      "it": "Buono. Si sente che ci ha messo le mani qualcuno, non una macchina.",
+      "en": "Good. You can tell somebody’s hands made this, not a machine."
+     },
+     {
+      "id": "b-ba-good2",
+      "it": "Questo mi tiene fino alle sei. Poi lo racconto alle signore della prima infornata.",
+      "en": "That’ll keep me going till six. Then I’ll tell the ladies who come for the first batch."
+     }
+    ],
+    "ok": [
+     {
+      "id": "b-ba-ok1",
+      "it": "Bene. Mi basta.",
+      "en": "Good. That’ll do me."
+     }
+    ],
+    "bad": [
+     {
+      "id": "b-ba-bad1",
+      "it": "Mah. Il mio pane di ieri era più morbido. E il mio pane di ieri è duro.",
+      "en": "Hm. My bread from yesterday was softer. And my bread from yesterday is stale."
+     }
+    ],
+    "wait": [
+     {
+      "id": "b-ba-wait1",
+      "it": "Il lievito non aspetta nessuno, sa.",
+      "en": "Yeast waits for no one, you know."
+     },
+     {
+      "id": "b-ba-wait2",
+      "it": "Guardo l’orologio, non lei. Non si offenda.",
+      "en": "I’m watching the clock, not you. No offence."
+     }
+    ],
+    "bill": [
+     {
+      "id": "b-ba-bill1",
+      "it": "Il conto, che alle due e mezza il forno vuole me.",
+      "en": "The bill, the oven wants me at half two."
+     }
+    ],
+    "leave": [
+     {
+      "id": "b-ba-bye1",
+      "it": "Domattina le appendo un montasù alla maniglia. È buono anche il giorno dopo.",
+      "en": "Tomorrow morning I’ll hang a montasù loaf on your door handle. It keeps a day."
+     },
+     {
+      "id": "b-ba-bye2",
+      "it": "Io vado a fare il pane, lei va a dormire. Ci diamo il cambio, come le sentinelle.",
+      "en": "I’m off to make bread, you’re off to bed. We take turns, like sentries."
+     }
+    ],
+    "cold": [
+     {
+      "id": "b-ba-cold1",
+      "it": "Freddo. Il mio forno, almeno, è sempre caldo.",
+      "en": "Cold. My oven, at least, is always hot."
+     }
+    ],
+    "soldout": [
+     {
+      "id": "b-ba-sold1",
+      "it": "Finito? La capisco: alle otto anche il mio pane è finito. Mi dia quello che resta.",
+      "en": "All gone? I get it: my bread’s gone by eight too. Give me what’s left."
+     }
+    ]
+   },
+   "ref": {
+    "it": "Iacopo",
+    "en": "Iacopo"
+   },
+   "refTo": {
+    "it": "a Iacopo",
+    "en": "Iacopo"
+   },
+   "refFrom": {
+    "it": "da Iacopo",
+    "en": "Iacopo"
+   },
+   "recolor": [
+    [
+     "#2d3b4b",
+     "#d8d0c0"
+    ],
+    [
+     "#5f6b75",
+     "#f1ebe0"
+    ],
+    [
+     "#4b6396",
+     "#b8b0a0"
+    ]
+   ],
+   "atRange": [
+    55,
+    120
+   ]
+  },
+  "fans": {
+   "kind": "walkin",
+   "sprite": "MaleCasual",
+   "portrait": {
+    "kind": "bust",
+    "sprite": "MaleCasual"
+   },
+   "standin": {
+    "skin": "#e4b893",
+    "hair": "#2a2a2a",
+    "coat": "#4a4a52",
+    "band": "#d8d8d8"
+   },
+   "name": {
+    "it": "Tifosi",
+    "en": "Football fans"
+   },
+   "role": {
+    "it": "tre amici con la sciarpa, la sera del derby",
+    "en": "three friends in scarves, on derby night"
+   },
+   "topics": [
+    "city",
+    "money",
+    "music",
+    "food"
+   ],
+   "traits": [
+    "loud"
+   ],
+   "patience": 2,
+   "smokes": true,
+   "prefers": {
+    "drinks": [
+     "beer",
+     "sake"
+    ],
+    "tags": [
+     "fried",
+     "rich"
+    ]
+   },
+   "barks": {
+    "arrive": [
+     {
+      "id": "b-fa-arr1",
+      "it": "Tre posti, per favore! E non ci chieda com’è finita.",
+      "en": "Three seats, please! And don’t ask how it ended."
+     },
+     {
+      "id": "b-fa-arr2",
+      "it": "C’è posto per tre sciarpe e un mal di gola?",
+      "en": "Is there room for three scarves and a sore throat?"
+     }
+    ],
+    "order": [
+     {
+      "id": "b-fa-ord1",
+      "it": "Tre birre e quel pollo fritto giapponese. Tanto.",
+      "en": "Three beers and that Japanese fried chicken. Lots of it."
+     },
+     {
+      "id": "b-fa-ord2",
+      "it": "Una cosa calda per lui: ha gridato novanta minuti e adesso non ha più voce.",
+      "en": "Something hot for him: he’s been shouting for ninety minutes and now he’s got no voice."
+     }
+    ],
+    "good": [
+     {
+      "id": "b-fa-good1",
+      "it": "Questo è un gol. Al novantesimo.",
+      "en": "That’s a goal. In the ninetieth minute."
+     },
+     {
+      "id": "b-fa-good2",
+      "it": "Buonissimo! Facciamo un coro. No? Va bene, niente coro.",
+      "en": "Brilliant! Let’s do a chant. No? Fine, no chant."
+     }
+    ],
+    "ok": [
+     {
+      "id": "b-fa-ok1",
+      "it": "Bene, bene. Pareggio.",
+      "en": "Fine, fine. A draw."
+     }
+    ],
+    "bad": [
+     {
+      "id": "b-fa-bad1",
+      "it": "Mah. Come il secondo tempo.",
+      "en": "Hm. Like the second half."
+     }
+    ],
+    "wait": [
+     {
+      "id": "b-fa-wait1",
+      "it": "Capo, siamo in zona Cesarini!",
+      "en": "Boss, we’re into injury time here!"
+     },
+     {
+      "id": "b-fa-wait2",
+      "it": "Abbiamo aspettato novanta minuti per un gol. Per la birra un po’ meno, dai.",
+      "en": "We waited ninety minutes for a goal. A bit less for the beer, come on."
+     }
+    ],
+    "bill": [
+     {
+      "id": "b-fa-bill1",
+      "it": "Il conto! Paga lui, che ha perso la scommessa.",
+      "en": "The bill! He’s paying, he lost the bet."
+     }
+    ],
+    "leave": [
+     {
+      "id": "b-fa-bye1",
+      "it": "Grazie, signora! Torniamo per la partita di ritorno.",
+      "en": "Thanks, love! We’ll be back for the return leg."
+     },
+     {
+      "id": "b-fa-bye2",
+      "it": "Buonanotte! Scusi la voce. Scusi tutto.",
+      "en": "Good night! Sorry about the noise. Sorry about everything."
+     }
+    ],
+    "cold": [
+     {
+      "id": "b-fa-cold1",
+      "it": "Si è freddato mentre riguardavamo il rigore sul telefono.",
+      "en": "It went cold while we were watching the penalty again on the phone."
+     }
+    ],
+    "soldout": [
+     {
+      "id": "b-fa-sold1",
+      "it": "Finito? Come la nostra difesa.",
+      "en": "All gone? Like our defence."
+     }
+    ],
+    "smoke": [
+     {
+      "id": "b-fa-smoke1",
+      "it": "Usciamo a fumare sotto il portico. E a cantare piano, promesso.",
+      "en": "We’re stepping out under the portico for a smoke. And to sing quietly, promise."
+     }
+    ]
+   },
+   "ref": {
+    "it": "i tifosi",
+    "en": "the football fans"
+   },
+   "refTo": {
+    "it": "ai tifosi",
+    "en": "the football fans"
+   },
+   "refFrom": {
+    "it": "dai tifosi",
+    "en": "the football fans"
+   },
+   "recolor": [
+    [
+     "#5a1531",
+     "#7a5a1c"
+    ],
+    [
+     "#942741",
+     "#b08a3a"
+    ],
+    [
+     "#c0344b",
+     "#d8b85a"
+    ]
+   ],
+   "only": [
+    "derby"
+   ]
+  },
+  "erasmus": {
+   "kind": "walkin",
+   "sprite": "MaleStudent1",
+   "portrait": {
+    "kind": "bust",
+    "sprite": "MaleStudent1"
+   },
+   "standin": {
+    "skin": "#ecc8a2",
+    "hair": "#1e1c22",
+    "coat": "#5a7a9a",
+    "band": "#e8e0d0"
+   },
+   "name": {
+    "it": "Studente Erasmus",
+    "en": "Erasmus student"
+   },
+   "role": {
+    "it": "da Osaka, ingegneria, un semestre a Bologna",
+    "en": "from Osaka, engineering, a semester in Bologna"
+   },
+   "topics": [
+    "japan",
+    "home",
+    "city",
+    "food"
+   ],
+   "traits": [],
+   "patience": 3,
+   "prefers": {
+    "drinks": [
+     "beer",
+     "mugicha"
+    ],
+    "tags": [
+     "comfort",
+     "fried"
+    ]
+   },
+   "barks": {
+    "arrive": [
+     {
+      "id": "b-er-arr1",
+      "it": "[[sumimasen|Sumimasen]]… ah, scusi. Parla giapponese? Ho visto il [[noren]].",
+      "en": "[[sumimasen|Sumimasen]]… ah, sorry. Do you speak Japanese? I saw the [[noren]]."
+     },
+     {
+      "id": "b-er-arr2",
+      "it": "Buonasera! Ho trovato questo posto per caso. Cioè, l’ho cercato per due settimane.",
+      "en": "Good evening! I found this place by chance. I mean, I was looking for it for two weeks."
+     }
+    ],
+    "order": [
+     {
+      "id": "b-er-ord1",
+      "it": "Una birra, per favore, e… una cosa che fa una mamma. Va bene qualsiasi.",
+      "en": "A beer, please, and… something a mum makes. Anything is fine."
+     },
+     {
+      "id": "b-er-ord2",
+      "it": "Un [[mugicha]], grazie. Domani ho esame di Scienza delle costruzioni.",
+      "en": "A [[mugicha]], thanks. Tomorrow I have exam of Structural Mechanics."
+     }
+    ],
+    "good": [
+     {
+      "id": "b-er-good1",
+      "it": "Questo sa di casa. Ma di una casa con i portici.",
+      "en": "This tastes of home. But a home with porticoes."
+     },
+     {
+      "id": "b-er-good2",
+      "it": "Buonissimo. Mia madre mette più zenzero. Non glielo dica.",
+      "en": "Delicious. My mother puts more ginger. Don’t tell her."
+     }
+    ],
+    "ok": [
+     {
+      "id": "b-er-ok1",
+      "it": "Buono! O buona? Il piatto è maschio o femmina?",
+      "en": "Good! Or is it ‘buona’? Is the dish a boy or a girl?"
+     }
+    ],
+    "bad": [
+     {
+      "id": "b-er-bad1",
+      "it": "Mm. Mia nonna direbbe che manca il sale. Io non dico niente.",
+      "en": "Mm. My grandmother would say it needs salt. I say nothing."
+     }
+    ],
+    "wait": [
+     {
+      "id": "b-er-wait1",
+      "it": "Nessun problema. In Italia ho imparato ad aspettare. Il treno per Ferrara mi ha insegnato.",
+      "en": "No problem. In Italy I have learned to wait. The train to Ferrara taught me."
+     },
+     {
+      "id": "b-er-wait2",
+      "it": "Scusi… il mio ordine è partito?",
+      "en": "Excuse me… has my order left yet?"
+     }
+    ],
+    "bill": [
+     {
+      "id": "b-er-bill1",
+      "it": "Il conto, per favore. [[okaikei|O-kaikei]]… lo dico in tutte e due le lingue, per sicurezza.",
+      "en": "The bill, please. [[okaikei|O-kaikei]]… I say it in both languages, to be safe."
+     }
+    ],
+    "leave": [
+     {
+      "id": "b-er-bye1",
+      "it": "[[gochisosama|Gochisōsama deshita]]. Grazie. Torno quando ho nostalgia, cioè domani.",
+      "en": "[[gochisosama|Gochisōsama deshita]]. Thank you. I come back when I’m homesick, so tomorrow."
+     },
+     {
+      "id": "b-er-bye2",
+      "it": "Buonanotte! Domani lo racconto a mia madre in videochiamata. Non ci crederà.",
+      "en": "Good night! Tomorrow I tell my mother on a video call. She won’t believe it."
+     }
+    ],
+    "cold": [
+     {
+      "id": "b-er-cold1",
+      "it": "Si è raffreddato mentre scrivevo a mia madre. Colpa del fuso orario.",
+      "en": "It went cold while I was messaging my mother. Blame the time difference."
+     }
+    ],
+    "soldout": [
+     {
+      "id": "b-er-sold1",
+      "it": "Finito? Allora mi consiglia lei. Mi fido.",
+      "en": "All gone? Then you recommend something. I trust you."
+     }
+    ]
+   },
+   "ref": {
+    "it": "lo studente di Osaka",
+    "en": "the student from Osaka"
+   },
+   "refTo": {
+    "it": "allo studente di Osaka",
+    "en": "the student from Osaka"
+   },
+   "refFrom": {
+    "it": "dallo studente di Osaka",
+    "en": "the student from Osaka"
+   },
+   "recolor": [],
+   "from": 6
+  }
+ },
+ "clashes": [
+  {
+   "a": "loud",
+   "b": "quiet",
+   "why": {
+    "it": "uno parla forte, l'altra vuole quiete",
+    "en": "one is loud, the other wants quiet"
+   }
+  }
+ ]
+}

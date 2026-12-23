@@ -1,0 +1,31 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-2-bill.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-2-bill",
+ "beat": "ottavio-ambient",
+ "budget": 6,
+ "cast": [
+  "ottavio"
+ ],
+ "lines": [
+  {
+   "id": "o2b-01",
+   "who": "ottavio",
+   "it": "Domani sera stessa ora. Il treno delle zero e quaranta, da qui, sono io.",
+   "en": "Tomorrow night, same time. The twenty-to-one train, round here, is me."
+  },
+  {
+   "id": "o2b-02",
+   "who": "ottavio",
+   "if": "heard:conv-n2-ottavio-midori",
+   "it": "E se c’è la signorina delle melodie, mi tenga il posto accanto.",
+   "en": "And if the melody lady’s here, keep me the seat beside her."
+  },
+  {
+   "id": "o2b-03",
+   "who": "emi",
+   "it": "Le tengo il tre. Il resto si vedrà.",
+   "en": "I’ll keep three for you. We’ll see about the rest."
+  }
+ ]
+}

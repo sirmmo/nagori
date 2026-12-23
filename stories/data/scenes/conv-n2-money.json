@@ -1,0 +1,71 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-n2-money.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-n2-money",
+ "overheard": true,
+ "pair": [
+  "student",
+  "rider"
+ ],
+ "budget": 12,
+ "cast": [
+  "student",
+  "rider"
+ ],
+ "teaser": {
+  "it": "“…quanto paghi d’affitto, tu?…”",
+  "en": "“…how much rent do you pay?…”"
+ },
+ "lines": [
+  {
+   "id": "c3-01",
+   "who": "student",
+   "it": "Ehi, tu porti il cibo a casa della gente, no? Quanto ci fai, a sera?",
+   "en": "Hey, you bring food to people’s houses, right? How much do you make a night?"
+  },
+  {
+   "id": "c3-02",
+   "who": "rider",
+   "it": "Dipende dal cielo. Quando piove guadagno di più: nessuno vuole uscire. La pioggia è il mio bonus.",
+   "en": "Depends on the sky. When it rains I make more: nobody wants to go out. Rain is my bonus.",
+   "note": "w_rider_rain"
+  },
+  {
+   "id": "c3-03",
+   "who": "student",
+   "it": "Io pago quattrocentocinquanta euro per una doppia in via Mascarella. Doppia! Con uno che suona il basso.",
+   "en": "I pay four hundred and fifty euro for a shared room on Via Mascarella. Shared! With a guy who plays bass.",
+   "note": "w_student_rent"
+  },
+  {
+   "id": "c3-04",
+   "who": "rider",
+   "it": "Quattrocentocinquanta. Sono novanta consegne.",
+   "en": "Four hundred and fifty. That’s ninety deliveries."
+  },
+  {
+   "id": "c3-05",
+   "who": "student",
+   "it": "Tu conti in consegne?",
+   "en": "You count in deliveries?"
+  },
+  {
+   "id": "c3-06",
+   "who": "rider",
+   "it": "Conto tutto in consegne. Questa cena sono quattro consegne. Ne vale la pena.",
+   "en": "I count everything in deliveries. This dinner is four deliveries. Worth it."
+  },
+  {
+   "id": "c3-07",
+   "who": "student",
+   "it": "Questa città è bellissima e non ce la possiamo permettere.",
+   "en": "This city is beautiful and none of us can afford it."
+  },
+  {
+   "id": "c3-08",
+   "who": "rider",
+   "it": "La città no. Questa ciotola sì.",
+   "en": "The city, no. This bowl, yes."
+  }
+ ]
+}

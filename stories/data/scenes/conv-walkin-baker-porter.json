@@ -1,0 +1,70 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-walkin-baker-porter.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-walkin-baker-porter",
+ "overheard": true,
+ "pair": [
+  "baker",
+  "porter"
+ ],
+ "budget": 9,
+ "cast": [
+  "baker",
+  "porter"
+ ],
+ "teaser": {
+  "it": "“…a settembre il forno chiude: il padrone ci fa un monolocale…”",
+  "en": "“…the bakery closes in September: the landlord’s making it a studio flat…”"
+ },
+ "lines": [
+  {
+   "id": "cwbp-01",
+   "who": "porter",
+   "it": "Lei è il fornaio dietro l’angolo. Alle quattro, dal banco del mio albergo, si sente l’odore.",
+   "en": "You’re the baker round the corner. At four in the morning I can smell it from my hotel desk."
+  },
+  {
+   "id": "cwbp-02",
+   "who": "baker",
+   "it": "Alle quattro esce la prima infornata. Quella è per i portieri, i vigili e gli insonni. La seconda è per la gente normale.",
+   "en": "The first batch comes out at four. That one’s for porters, wardens and insomniacs. The second’s for normal people."
+  },
+  {
+   "id": "cwbp-03",
+   "who": "porter",
+   "it": "Io ho dodici anni di prime infornate. Temo di non essere normale.",
+   "en": "I’ve had twelve years of first batches. I fear I’m not normal."
+  },
+  {
+   "id": "cwbp-04",
+   "who": "baker",
+   "it": "Se lo goda finché c’è, l’odore. A settembre il forno chiude: il padrone ci fa un monolocale per turisti.",
+   "en": "Enjoy the smell while it lasts. The bakery closes in September: the landlord’s turning it into a studio flat for tourists.",
+   "note": "w_baker_lease"
+  },
+  {
+   "id": "cwbp-05",
+   "who": "baker",
+   "it": "Trentun anni in quel buco, e mio padre prima di me. Il muro dietro il forno ha la forma della mia schiena.",
+   "en": "Thirty-one years in that hole, and my father before me. The wall behind the oven has the shape of my back."
+  },
+  {
+   "id": "cwbp-06",
+   "who": "porter",
+   "it": "Lo scriva. Io di notte, al banco, scrivo tutto. Le cose scritte durano più dei muri.",
+   "en": "Write it down. At night, at the desk, I write everything. Written things outlast walls."
+  },
+  {
+   "id": "cwbp-07",
+   "who": "baker",
+   "it": "Io scrivo solo le ricette. E solo le dosi: il resto ce l’hai nelle mani, o non ce l’hai.",
+   "en": "I only write recipes. And only the quantities: the rest is in your hands, or it isn’t."
+  },
+  {
+   "id": "cwbp-08",
+   "who": "narr",
+   "it": "Emi, che sta asciugando un bicchiere, si ferma un momento. Poi riprende ad asciugarlo.",
+   "en": "Emi, drying a glass, stops for a moment. Then goes on drying it."
+  }
+ ]
+}

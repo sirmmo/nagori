@@ -1,0 +1,198 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-3-postcard.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-3-postcard",
+ "beat": "ottavio-3",
+ "budget": 28,
+ "cast": [
+  "ottavio"
+ ],
+ "join": "fukui",
+ "lines": [
+  {
+   "id": "o3p-01",
+   "who": "emi",
+   "it": "Quel dirigente di Fukui. Com’era?",
+   "en": "That dispatcher in Fukui. What was he like?"
+  },
+  {
+   "id": "o3p-02",
+   "who": "ottavio",
+   "it": "Hamada. Hamada-san. Più basso di me, più giovane di me, e mille volte più preciso.",
+   "en": "Hamada. Hamada-san. Shorter than me, younger than me, and a thousand times more precise."
+  },
+  {
+   "id": "o3p-03",
+   "who": "ottavio",
+   "it": "Non parlavamo una lingua in comune. Parlavamo di orari. Gli orari sono una lingua.",
+   "en": "We had no language in common. We talked timetables. Timetables are a language."
+  },
+  {
+   "id": "o3p-04",
+   "who": "narr",
+   "it": "Ottavio tira fuori dal portafoglio una cartolina consumata agli angoli: un binario sotto la neve, l’orologio di una stazione.",
+   "en": "Ottavio takes a postcard from his wallet, worn at the corners: a platform under snow, a station clock."
+  },
+  {
+   "id": "o3p-05",
+   "who": "narr",
+   "it": "Sul retro, una calligrafia giapponese ordinata come un orario.",
+   "en": "On the back, Japanese handwriting as neat as a timetable."
+  },
+  {
+   "id": "o3p-06",
+   "who": "ottavio",
+   "it": "Me la scrisse la settimana dopo che ero partito. La prima parte l’ho imparata a leggere col dizionario. Ci ho messo un inverno.",
+   "en": "He wrote it the week after I left. I learned to read the first part with a dictionary. It took me a winter."
+  },
+  {
+   "id": "o3p-07",
+   "who": "ottavio",
+   "it": "La fine, mai. Le ultime due righe non le ho mai capite.",
+   "en": "The end, never. I never understood the last two lines."
+  },
+  {
+   "id": "o3p-08",
+   "who": "emi",
+   "it": "Posso?",
+   "en": "May I?"
+  },
+  {
+   "id": "o3p-09",
+   "who": "emi",
+   "it": "Parla della neve. Dei treni che arrivano in orario anche con la neve. E poi: “Se un giorno—”",
+   "en": "It’s about the snow. About trains that arrive on time even in snow. And then: “If you ever—”"
+  },
+  {
+   "id": "o3p-10",
+   "who": "narr",
+   "it": "Emi si ferma. Ottavio la guarda come si guarda un segnale che sta per cambiare.",
+   "en": "Emi stops. Ottavio watches her the way you watch a signal about to change."
+  },
+  {
+   "id": "o3p-11",
+   "choice": [
+    {
+     "id": "o3p-c1",
+     "it": "Leggigli le ultime righe.",
+     "en": "Read him the last lines.",
+     "tag": {
+      "it": "lo saprà stanotte",
+      "en": "he’ll know tonight"
+     },
+     "set": {
+      "flag": {
+       "postcard": "read_by_emi"
+      }
+     },
+     "goto": "read"
+    },
+    {
+     "id": "o3p-c2",
+     "if": "present:midori",
+     "it": "“Midori la legge meglio di me. È la sua lingua.”",
+     "en": "“Midori reads it better than I do. It’s her language.”",
+     "tag": {
+      "it": "una storia per due",
+      "en": "a story for two"
+     },
+     "set": {
+      "flag": {
+       "postcard": "read_by_midori"
+      }
+     },
+     "goto": "midori"
+    },
+    {
+     "id": "o3p-c3",
+     "it": "Restituiscigliela. “Certe righe è meglio tenerle.”",
+     "en": "Hand it back. “Some lines are better kept.”",
+     "tag": {
+      "it": "la leggerà da solo",
+      "en": "he’ll read it himself"
+     },
+     "set": {
+      "flag": {
+       "postcard": "kept"
+      }
+     },
+     "goto": "kept"
+    }
+   ]
+  },
+  {
+   "label": "read"
+  },
+  {
+   "id": "o3p-12",
+   "who": "emi",
+   "it": "“Se un giorno tornerai, il quadro sarà ancora qui. E anche io.”",
+   "en": "“If you ever come back, the board will still be here, and so will I.”"
+  },
+  {
+   "id": "o3p-13",
+   "who": "narr",
+   "it": "Ottavio resta zitto a lungo. Fuori passa un autobus notturno, vuoto, illuminato come un acquario.",
+   "en": "Ottavio is silent for a long time. Outside a night bus goes by, empty, lit like an aquarium."
+  },
+  {
+   "id": "o3p-14",
+   "who": "ottavio",
+   "note": "o_nowrite",
+   "it": "Quasi quarant’anni. E io non gli ho mai risposto.",
+   "en": "Nearly forty years. And I never wrote back."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "midori"
+  },
+  {
+   "id": "o3p-15",
+   "who": "midori",
+   "it": "Posso? …È una bella calligrafia. Antica. Vorrei tradurla bene, non di fretta, con il dizionario giusto.",
+   "en": "May I? …It’s beautiful handwriting. Old-fashioned. I’d like to translate it properly, not in a hurry, with the right dictionary."
+  },
+  {
+   "id": "o3p-16",
+   "who": "midori",
+   "it": "Me la lascia copiare? Gliela porto tradotta. Parola per parola.",
+   "en": "Will you let me copy it out? I’ll bring it back translated. Word for word."
+  },
+  {
+   "id": "o3p-17",
+   "who": "ottavio",
+   "it": "Faccia con calma, signorina. Ha aspettato quasi quarant’anni.",
+   "en": "Take your time, signorina. It’s waited nearly forty years."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "kept"
+  },
+  {
+   "id": "o3p-18",
+   "who": "narr",
+   "it": "Emi gli rende la cartolina. Lui la guarda, poi la rimette nel portafoglio, dietro alla tessera di servizio.",
+   "en": "Emi hands back the postcard. He looks at it, then slides it into his wallet, behind his staff card."
+  },
+  {
+   "id": "o3p-19",
+   "who": "ottavio",
+   "it": "Ha ragione. Prima o poi la leggo da solo. Ho tempo: da giugno, avrò solo quello.",
+   "en": "You’re right. Sooner or later I’ll read it myself. I’ve got time: from June, that’s all I’ll have."
+  },
+  {
+   "label": "end"
+  },
+  {
+   "id": "o3p-20",
+   "who": "emi",
+   "style": "thought",
+   "it": "La nonna Fumiko aveva un cassetto pieno di cartoline così.",
+   "en": "Grandma Fumiko had a drawer full of postcards like that."
+  }
+ ]
+}

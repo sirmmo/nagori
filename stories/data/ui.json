@@ -1,0 +1,84 @@
+{
+ "_about": "The stages' and outcomes' names (Izakaya di mezzanotte's ui.json); the page has its own words (js/stories-i18n.js).",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "stage.stranger": {
+  "it": "uno sconosciuto",
+  "en": "a stranger"
+ },
+ "stage.kaomishiri": {
+  "it": "顔見知り kaomishiri, una faccia nota",
+  "en": "顔見知り kaomishiri, a familiar face"
+ },
+ "stage.joren": {
+  "it": "常連 jōren, un cliente fisso",
+  "en": "常連 jōren, a regular"
+ },
+ "topic.trains": {
+  "it": "treni",
+  "en": "trains"
+ },
+ "topic.japan": {
+  "it": "Giappone",
+  "en": "Japan"
+ },
+ "topic.music": {
+  "it": "musica",
+  "en": "music"
+ },
+ "topic.family": {
+  "it": "famiglia",
+  "en": "family"
+ },
+ "topic.sleep": {
+  "it": "sonno",
+  "en": "sleep"
+ },
+ "topic.money": {
+  "it": "soldi",
+  "en": "money"
+ },
+ "topic.city": {
+  "it": "la città",
+  "en": "the city"
+ },
+ "topic.food": {
+  "it": "cibo",
+  "en": "food"
+ },
+ "topic.nightwork": {
+  "it": "lavoro di notte",
+  "en": "night work"
+ },
+ "topic.home": {
+  "it": "casa",
+  "en": "home"
+ },
+ "topic.retirement": {
+  "it": "pensione",
+  "en": "retirement"
+ },
+ "topic.writing": {
+  "it": "scrivere",
+  "en": "writing"
+ },
+ "end.outcome.resolved": {
+  "it": "una storia chiusa bene",
+  "en": "a story resolved"
+ },
+ "end.outcome.open": {
+  "it": "una storia ancora aperta",
+  "en": "a story still open"
+ },
+ "end.outcome.drifted": {
+  "it": "si è persa per strada",
+  "en": "drifted away"
+ },
+ "stage.bottle": {
+  "it": "una bottiglia in serbo, col suo nome",
+  "en": "a kept bottle, with their name"
+ },
+ "stage.friend": {
+  "it": "un’amica, un amico",
+  "en": "a friend"
+ }
+}

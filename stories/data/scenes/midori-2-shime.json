@@ -1,0 +1,178 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/midori-2-shime.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "midori-2-shime",
+ "beat": "midori-2",
+ "budget": 24,
+ "cast": [
+  "midori"
+ ],
+ "lines": [
+  {
+   "id": "m2s-01",
+   "who": "narr",
+   "it": "Emi versa il tè caldo sul riso. Il vapore sale tra lei e Midori come una tenda leggera.",
+   "en": "Emi pours hot tea over the rice. The steam rises between her and Midori like a thin curtain."
+  },
+  {
+   "id": "m2s-02",
+   "who": "emi",
+   "it": "L’[[ochazuke]]. Lo [[shime]]: l’ultimo piatto della sera.",
+   "en": "[[ochazuke|Ochazuke]]. The [[shime]]: the last dish of the night."
+  },
+  {
+   "id": "m2s-03",
+   "who": "midori",
+   "it": "Da noi vuol dire: è ora di andare. Ma con gentilezza.",
+   "en": "Back home it means: it’s time to go. But kindly."
+  },
+  {
+   "id": "m2s-04",
+   "who": "midori",
+   "it": "Posso dirle una cosa che non ho detto a nessuno? Tanto è l’ultimo piatto.",
+   "en": "Can I tell you something I haven’t told anyone? It’s the last dish anyway."
+  },
+  {
+   "id": "m2s-05",
+   "who": "midori",
+   "it": "Non scrivo la tesi da settembre. Neanche una riga. Apro il file, guardo il cursore, lo chiudo.",
+   "en": "I haven’t written my thesis since September. Not one line. I open the file, look at the cursor, close it.",
+   "note": "m_stopped"
+  },
+  {
+   "id": "m2s-06",
+   "who": "midori",
+   "it": "Ascoltavo quelle melodie e sentivo casa. Adesso le ascolto e sento solo che sono lontana.",
+   "en": "I used to listen to those melodies and hear home. Now I listen and all I hear is how far away I am."
+  },
+  {
+   "id": "m2s-07",
+   "who": "midori",
+   "it": "La mia relatrice crede che vada tutto bene. Mia zia crede che vada tutto bene. Io sono brava a far credere.",
+   "en": "My supervisor thinks it’s all fine. My aunt thinks it’s all fine. I’m good at making people believe."
+  },
+  {
+   "id": "m2s-08",
+   "choice": [
+    {
+     "id": "m2s-c1",
+     "it": "Non dire niente. Lascia che il vapore faccia il resto.",
+     "en": "Say nothing. Let the steam do the rest.",
+     "tag": {
+      "it": "lei parla, se c’è silenzio",
+      "en": "she talks into silence"
+     },
+     "set": {
+      "flag": {
+       "midori_shime": "silence"
+      }
+     },
+     "goto": "silence"
+    },
+    {
+     "id": "m2s-c2",
+     "it": "Racconta del tuo anno a Milano, quando non riuscivi più a cucinare.",
+     "en": "Tell her about your year in Milan, when you couldn’t cook any more.",
+     "tag": {
+      "it": "non è sola",
+      "en": "she isn’t alone"
+     },
+     "set": {
+      "flag": {
+       "midori_shime": "milan"
+      }
+     },
+     "goto": "milan"
+    },
+    {
+     "id": "m2s-c3",
+     "it": "“Scriva qui la prossima riga. Sul retro del menù.”",
+     "en": "“Write the next line here. On the back of the menu.”",
+     "tag": {
+      "it": "ci prova",
+      "en": "she tries"
+     },
+     "set": {
+      "flag": {
+       "midori_shime": "line"
+      }
+     },
+     "goto": "line"
+    }
+   ]
+  },
+  {
+   "label": "silence"
+  },
+  {
+   "id": "m2s-09",
+   "who": "narr",
+   "it": "Emi asciuga una ciotola già asciutta. Midori mangia piano, fino all’ultimo chicco.",
+   "en": "Emi dries a bowl that is already dry. Midori eats slowly, down to the last grain."
+  },
+  {
+   "id": "m2s-10",
+   "who": "midori",
+   "it": "Forse ho solo bisogno di sentire una stazione vera. Quella di qui, alle tre, che suono fa?",
+   "en": "Maybe I just need to hear a real station. This one, at three, what does it sound like?"
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "milan"
+  },
+  {
+   "id": "m2s-11",
+   "who": "emi",
+   "it": "A Milano, al secondo anno di cucina, una mattina non riuscivo più ad accendere il fuoco. Letteralmente. Stavo lì col fiammifero in mano.",
+   "en": "In Milan, my second year in a kitchen, one morning I couldn’t light the stove. Literally. I stood there holding the match."
+  },
+  {
+   "id": "m2s-12",
+   "who": "midori",
+   "it": "E poi?",
+   "en": "And then?"
+  },
+  {
+   "id": "m2s-13",
+   "who": "emi",
+   "it": "Poi ho cucinato una cosa sola, per me. Un ochazuke. Il giorno dopo, due cose.",
+   "en": "Then I cooked one thing, just for me. An ochazuke. The next day, two things."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "line"
+  },
+  {
+   "id": "m2s-14",
+   "who": "narr",
+   "it": "Midori gira il menù e resta con la penna sospesa. Poi scrive una riga, in giapponese, e la copre con la mano.",
+   "en": "Midori turns the menu over and holds the pen still. Then she writes one line, in Japanese, and covers it with her hand."
+  },
+  {
+   "id": "m2s-15",
+   "who": "midori",
+   "it": "Non è della tesi. È per mia zia. Però è una riga.",
+   "en": "It isn’t for the thesis. It’s for my aunt. But it’s a line."
+  },
+  {
+   "label": "end"
+  },
+  {
+   "id": "m2s-16",
+   "who": "midori",
+   "if": "flag:postcard=read_by_midori",
+   "it": "E poi ho una cartolina da tradurre. Quella, almeno, la so scrivere.",
+   "en": "And I’ve got a postcard to translate. That, at least, I know how to write."
+  },
+  {
+   "id": "m2s-17",
+   "who": "midori",
+   "it": "[[gochisosama|Gochisōsama]]. Grazie, Emi-san.",
+   "en": "[[gochisosama|Gochisōsama]]. Thank you, Emi-san."
+  }
+ ]
+}

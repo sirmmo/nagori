@@ -1,0 +1,168 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/midori-6-departure.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "midori-6-departure",
+ "beat": "midori-6",
+ "budget": 22,
+ "cast": [
+  "midori"
+ ],
+ "lines": [
+  {
+   "id": "m6d-01",
+   "who": "narr",
+   "it": "Luglio. Anche a mezzanotte il Pratello sa di asfalto caldo. Midori ha il suo sakè tiepido e un quaderno pieno fino all’ultima pagina.",
+   "en": "July. Even at midnight the Pratello smells of warm tarmac. Midori has her lukewarm sake and a notebook full to the last page."
+  },
+  {
+   "id": "m6d-02",
+   "who": "midori",
+   "if": "flag:midori_writing=aloud",
+   "it": "Ho letto un capitolo intero ad alta voce alla relatrice. Come qui. Dice che si sentiva la pentola.",
+   "en": "I read a whole chapter aloud to my supervisor. Like here. She says she could hear the pot."
+  },
+  {
+   "id": "m6d-03",
+   "who": "midori",
+   "if": "flag:midori_writing=next",
+   "it": "Ogni sera, prima di dormire, mi chiedo: “E la pagina dopo?”. Con la sua voce. È fastidioso. Funziona.",
+   "en": "Every night before I sleep I ask myself: ‘And the next page?’ In your voice. It’s annoying. It works."
+  },
+  {
+   "id": "m6d-04",
+   "who": "midori",
+   "if": "flag:midori_writing=sent",
+   "it": "Da quella notte le mando una pagina ogni venerdì, alle due. La relatrice ormai le aspetta col caffè.",
+   "en": "Since that night I’ve sent her a page every Friday at two. My supervisor waits for them with her coffee now."
+  },
+  {
+   "id": "m6d-05",
+   "who": "narr",
+   "if": "outcome:midori=resolved",
+   "it": "Sul banco, un biglietto stampato: il volo per Tokyo, poi il treno per Kanazawa. Andata il due agosto.",
+   "en": "On the counter, a printed ticket: the flight to Tokyo, then the train to Kanazawa. Leaving on the second of August."
+  },
+  {
+   "id": "m6d-06",
+   "who": "midori",
+   "if": "outcome:midori=resolved",
+   "it": "Il secondo capitolo è finito. La relatrice dice che posso portarmelo in vacanza, purché non lo tocchi.",
+   "en": "Chapter two is finished. My supervisor says I can take it on holiday, as long as I don’t touch it."
+  },
+  {
+   "id": "m6d-07",
+   "who": "midori",
+   "if": "outcome:midori=resolved",
+   "it": "Tre anni. Mia zia ha già comprato lo sgombro. Lo grillerà il primo giorno, anche con trenta gradi.",
+   "en": "Three years. My aunt has already bought the mackerel. She’ll grill it the first day, even at thirty degrees."
+  },
+  {
+   "id": "m6d-08",
+   "who": "narr",
+   "if": "outcome:midori=resolved",
+   "it": "Accanto al biglietto, Midori posa una chiavetta con un’etichetta scritta a mano: “Nagori, 03:00”.",
+   "en": "Beside the ticket, Midori lays a memory stick with a handwritten label: ‘Nagori, 03:00’."
+  },
+  {
+   "id": "m6d-09",
+   "who": "midori",
+   "if": "outcome:midori=resolved",
+   "it": "È il suono di qui alle tre. La pentola, la tenda che rientra, lei che dice buonanotte. Sette secondi.",
+   "en": "It’s the sound of this place at three. The pot, the curtain coming in, you saying good night. Seven seconds."
+  },
+  {
+   "id": "m6d-10",
+   "who": "midori",
+   "if": "outcome:midori=resolved",
+   "it": "Ogni stazione ha la sua melodia di partenza. Adesso ce l’ha anche la sua.",
+   "en": "Every station has its departure melody. Now yours does too."
+  },
+  {
+   "id": "m6d-11",
+   "who": "midori",
+   "if": [
+    "outcome:midori=resolved",
+    "beat:bruno-5"
+   ],
+   "it": "Li ho presi dai tre minuti di Bruno. Dice che in cima c’è una nota che lui non sente. Vuole sapere se è bella.",
+   "en": "I took them from Bruno’s three minutes. He says there’s a note at the top he can’t hear. He wants to know if it’s beautiful."
+  },
+  {
+   "id": "m6d-12",
+   "who": "emi",
+   "style": "thought",
+   "if": "outcome:midori=resolved",
+   "it": "Sette secondi. Poi le porte si chiudono, il treno parte, e un giorno torna.",
+   "en": "Seven seconds. Then the doors close, the train leaves, and one day it comes back."
+  },
+  {
+   "id": "m6d-13",
+   "who": "midori",
+   "if": "outcome:midori=open",
+   "it": "A Kanazawa, quest’estate, non vado. Non è paura, stavolta. Il capitolo è a metà, e a metà non lo voglio portare.",
+   "en": "I’m not going to Kanazawa this summer. It isn’t fear, this time. The chapter is half done, and I don’t want to take it half done."
+  },
+  {
+   "id": "m6d-14",
+   "who": "midori",
+   "if": "outcome:midori=open",
+   "it": "Ad agosto Bologna si svuota. Registrerò la stazione senza nessuno: solo i piccioni e le tre note.",
+   "en": "In August Bologna empties. I’ll record the station with nobody in it: just the pigeons and the three notes."
+  },
+  {
+   "id": "m6d-15",
+   "who": "midori",
+   "if": [
+    "outcome:midori=open",
+    "flag:midori_call"
+   ],
+   "it": "Mia zia ha detto di non tornare finché non ne ho voglia. Poi ha detto di tornare presto. Le zie dicono tutte e due le cose.",
+   "en": "My aunt said not to come home until I want to. Then she said to come soon. Aunts say both things."
+  },
+  {
+   "id": "m6d-15b",
+   "who": "midori",
+   "if": [
+    "outcome:midori=open",
+    "!flag:midori_call"
+   ],
+   "it": "Mia zia non sa ancora niente. Glielo scrivo a settembre, con la stilografica, quando avrò qualcosa da farle vedere.",
+   "en": "My aunt still doesn’t know. I’ll write to her in September, in fountain pen, when I’ve got something to show her."
+  },
+  {
+   "id": "m6d-16",
+   "who": "midori",
+   "if": "outcome:midori=open",
+   "it": "Ho cominciato a registrare anche qui: la pentola, la tenda, lei che dice buonanotte. Per ora sono undici secondi. Troppi.",
+   "en": "I’ve started recording here too: the pot, the curtain, you saying good night. It’s eleven seconds for now. Too long."
+  },
+  {
+   "id": "m6d-17",
+   "who": "midori",
+   "if": "outcome:midori=open",
+   "it": "Una melodia di partenza dura sette secondi. Ma chi resta ha diritto a qualche secondo in più.",
+   "en": "A departure melody lasts seven seconds. But whoever stays is allowed a few seconds more."
+  },
+  {
+   "id": "m6d-18",
+   "who": "emi",
+   "style": "thought",
+   "if": "outcome:midori=open",
+   "it": "Undici secondi. Il treno non parte ancora. Ma le porte, almeno, sono aperte.",
+   "en": "Eleven seconds. The train isn’t leaving yet. But the doors, at least, are open."
+  },
+  {
+   "id": "m6d-19",
+   "who": "midori",
+   "if": "outcome:ottavio=resolved",
+   "it": "Ottavio mi ha chiesto di scrivergli “Fukui” in giapponese su un cartoncino, per la biglietteria. Non vuole sbagliare treno.",
+   "en": "Ottavio asked me to write ‘Fukui’ in Japanese on a card, for the ticket office. He doesn’t want to get the wrong train."
+  },
+  {
+   "id": "m6d-20",
+   "who": "midori",
+   "it": "[[gochisosama|Gochisōsama deshita]], Emi-san. Per tutto l’anno, non solo per stanotte.",
+   "en": "[[gochisosama|Gochisōsama deshita]], Emi-san. For the whole year, not just tonight."
+  }
+ ]
+}

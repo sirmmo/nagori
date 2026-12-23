@@ -1,0 +1,70 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-n2-ottavio-midori.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-n2-ottavio-midori",
+ "overheard": true,
+ "pair": [
+  "ottavio",
+  "midori"
+ ],
+ "budget": 12,
+ "cast": [
+  "ottavio",
+  "midori"
+ ],
+ "teaser": {
+  "it": "“…lei legge l’orario in giapponese?…”",
+  "en": "“…you read timetables in Japanese?…”"
+ },
+ "lines": [
+  {
+   "id": "c2-01",
+   "who": "ottavio",
+   "it": "Scusi, signorina. Quel libro ha un treno in copertina.",
+   "en": "Excuse me, signorina. That book has a train on the cover."
+  },
+  {
+   "id": "c2-02",
+   "who": "midori",
+   "it": "Studio i suoni delle stazioni. Le melodie prima della partenza.",
+   "en": "I study the sounds of stations. The melodies before departure."
+  },
+  {
+   "id": "c2-03",
+   "who": "ottavio",
+   "it": "Da noi c’è un fischio e un uomo con la paletta. L’uomo con la paletta, per tanti anni, ero io.",
+   "en": "Here we have a whistle and a man with a signal paddle. For many years, the man with the paddle was me."
+  },
+  {
+   "id": "c2-04",
+   "who": "midori",
+   "it": "Allora lei è una melodia.",
+   "en": "Then you are a melody."
+  },
+  {
+   "id": "c2-05",
+   "who": "ottavio",
+   "it": "…Nessuno me l’aveva mai detta, questa.",
+   "en": "…No one’s ever said that one to me."
+  },
+  {
+   "id": "c2-06",
+   "who": "ottavio",
+   "it": "Qui, da Gino, ci venivo ogni sera dopo il turno. Per vent’anni. Lui non parlava di musica.",
+   "en": "I used to come here, to Gino’s, every night after my shift. For twenty years. He never talked about music.",
+   "note": "o_gino"
+  },
+  {
+   "id": "c2-07",
+   "who": "midori",
+   "it": "E di cosa parlava?",
+   "en": "What did he talk about?"
+  },
+  {
+   "id": "c2-08",
+   "who": "ottavio",
+   "it": "Del Bologna. Sempre del Bologna. Era peggio di un fischio.",
+   "en": "Bologna FC. Always Bologna FC. Worse than a whistle."
+  }
+ ]
+}

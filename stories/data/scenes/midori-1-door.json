@@ -1,0 +1,43 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/midori-1-door.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "midori-1-door",
+ "beat": "midori-1",
+ "budget": 7,
+ "cast": [
+  "midori"
+ ],
+ "lines": [
+  {
+   "id": "m1d-01",
+   "who": "narr",
+   "it": "Una giovane donna con una borsa piena di libri entra e si scuote l’ombrello sulla soglia, con cura, come per non disturbare la pioggia.",
+   "en": "A young woman with a bag full of books comes in and shakes her umbrella in the doorway, carefully, as if not to disturb the rain."
+  },
+  {
+   "id": "m1d-02",
+   "who": "emi",
+   "it": "[[irasshaimase|Irasshaimase]].",
+   "en": "[[irasshaimase|Irasshaimase]]."
+  },
+  {
+   "id": "m1d-03",
+   "who": "narr",
+   "it": "Lei si ferma. Sembra sorpresa di sentirlo qui.",
+   "en": "She stops. She seems surprised to hear it here."
+  },
+  {
+   "id": "m1d-04",
+   "who": "midori",
+   "it": "Buonasera. Un posto tranquillo, se c’è. Devo… leggere.",
+   "en": "Good evening. A quiet seat, if there is one. I have to… read."
+  },
+  {
+   "id": "m1d-05",
+   "who": "emi",
+   "style": "thought",
+   "it": "In fondo, al posto otto, c’è l’angolo più tranquillo del Pratello.",
+   "en": "At the far end, seat eight is the quietest corner on the Pratello."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-midori-student.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-midori-student",
+ "overheard": true,
+ "pair": [
+  "midori",
+  "student"
+ ],
+ "budget": 10,
+ "cast": [
+  "midori",
+  "student"
+ ],
+ "teaser": {
+  "it": "“…quale din-don? Me lo canti?…”",
+  "en": "“…which ding-dong? Can you sing it?…”"
+ },
+ "lines": [
+  {
+   "id": "mst-01",
+   "who": "student",
+   "it": "Scusa, cosa ascolti? Ti ho vista ridere da sola con le cuffie.",
+   "en": "Sorry, what are you listening to? I saw you laughing to yourself in your headphones."
+  },
+  {
+   "id": "mst-02",
+   "who": "midori",
+   "it": "Melodie di stazioni giapponesi. Le studio. È… un lavoro.",
+   "en": "Japanese station melodies. I study them. It’s… a job."
+  },
+  {
+   "id": "mst-03",
+   "who": "student",
+   "it": "Da noi in stazione c’è solo quel din-don prima degli annunci. E poi la signora che dice “ritardo”.",
+   "en": "Here at the station there’s just that ding-dong before the announcements. Then the lady who says ‘delayed’."
+  },
+  {
+   "id": "mst-04",
+   "who": "midori",
+   "it": "Quale din-don? Me lo canti?",
+   "en": "Which ding-dong? Can you sing it?"
+  },
+  {
+   "id": "mst-05",
+   "who": "narr",
+   "it": "Lo studente, senza la minima vergogna, canta tre note a voce piena. Due clienti si girano.",
+   "en": "The student, without the slightest embarrassment, sings three notes at full voice. Two customers turn round."
+  },
+  {
+   "id": "mst-06",
+   "who": "midori",
+   "note": "m_chime",
+   "it": "Tre note. Sempre le stesse? In tutte le stazioni d’Italia?",
+   "en": "Three notes. Always the same ones? In every station in Italy?"
+  },
+  {
+   "id": "mst-07",
+   "who": "student",
+   "it": "Da Bari a Bologna. Sette ore di treno, mille din-don.",
+   "en": "From Bari to Bologna. Seven hours on the train, a thousand ding-dongs."
+  },
+  {
+   "id": "mst-08",
+   "who": "midori",
+   "it": "È bellissimo. Un paese intero con una melodia sola. Nessuno me l’aveva detto.",
+   "en": "That’s beautiful. A whole country with a single melody. Nobody ever told me."
+  },
+  {
+   "id": "mst-09",
+   "who": "student",
+   "it": "Bellissimo, dice. Sei strana, tu. Mi piace.",
+   "en": "Beautiful, she says. You’re strange. I like it."
+  },
+  {
+   "id": "mst-10",
+   "who": "narr",
+   "it": "Midori scrive tre note su un tovagliolo, con le stanghette. È la prima cosa che scrive da settimane, e non se ne accorge.",
+   "en": "Midori writes three notes on a napkin, stems and all. It’s the first thing she has written in weeks, and she doesn’t notice."
+  }
+ ]
+}

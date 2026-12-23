@@ -1,0 +1,144 @@
+{
+ "_about": "The night events kept for Nagori (New Year's Eve, the blackout) and the walk-ins' talk, weeks on Nagori's calendar.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "glossary": {
+  "setsubun": {
+   "kana": "節分",
+   "romaji": "setsubun",
+   "it": "la vigilia della primavera",
+   "en": "the eve of spring",
+   "note": {
+    "it": "Il 3 febbraio, il giorno prima dell’inizio della primavera nel vecchio calendario. Si scacciano i demoni con i fagioli.",
+    "en": "3 February, the day before spring begins in the old calendar. Demons are driven out with beans."
+   }
+  },
+  "mamemaki": {
+   "kana": "豆まき",
+   "romaji": "mamemaki",
+   "it": "il lancio dei fagioli",
+   "en": "bean-throwing",
+   "note": {
+    "it": "A setsubun si tira la soia tostata fuori dalla porta gridando “fuori i demoni, dentro la fortuna”, poi se ne mangia un fagiolo per ogni anno d’età, più uno.",
+    "en": "At setsubun you throw roasted soybeans out of the door shouting “demons out, luck in”, then eat one bean for each year of your age, plus one."
+   }
+  },
+  "oni": {
+   "kana": "鬼",
+   "romaji": "oni",
+   "it": "demone",
+   "en": "ogre",
+   "note": {
+    "it": "L’orco delle fiabe giapponesi, con le corna e la clava. A setsubun qualcuno di famiglia si mette la maschera e si fa cacciare a fagiolate.",
+    "en": "The horned, club-wielding ogre of Japanese folk tales. At setsubun someone in the family puts on the mask and gets chased out with beans."
+   }
+  },
+  "tanabata": {
+   "kana": "七夕",
+   "romaji": "Tanabata",
+   "it": "la festa delle stelle",
+   "en": "the star festival",
+   "note": {
+    "it": "Il 7 luglio: due stelle innamorate, la tessitrice e il mandriano, divise dalla Via Lattea, si incontrano una notte all’anno.",
+    "en": "7 July: two stars in love, the weaver and the cowherd, parted by the Milky Way, meet one night a year."
+   }
+  },
+  "tanzaku": {
+   "kana": "短冊",
+   "romaji": "tanzaku",
+   "it": "striscia dei desideri",
+   "en": "wish strip",
+   "note": {
+    "it": "Una striscia di carta colorata su cui a Tanabata si scrive un desiderio, da appendere a un ramo di bambù.",
+    "en": "A strip of coloured paper on which you write a wish at Tanabata and hang it on a bamboo branch."
+   }
+  },
+  "shogatsu": {
+   "kana": "正月",
+   "romaji": "shōgatsu",
+   "it": "il Capodanno",
+   "en": "New Year",
+   "note": {
+    "it": "I primi giorni di gennaio, la festa più importante dell’anno: si torna a casa, si va al tempio, si mangia l’osechi.",
+    "en": "The first days of January, the biggest holiday of the year: people go home, visit a shrine, eat osechi."
+   }
+  },
+  "osechi": {
+   "kana": "おせち",
+   "romaji": "osechi",
+   "it": "il pranzo di Capodanno",
+   "en": "New Year food",
+   "note": {
+    "it": "Piatti di Capodanno preparati prima, in scatole laccate a più piani. Ogni cibo è un augurio: fagioli neri per la salute e il lavoro, gamberi per una vita lunga.",
+    "en": "New Year dishes made ahead, in stacked lacquer boxes. Each food is a wish: black beans for health and hard work, prawns for a long life."
+   }
+  },
+  "obon": {
+   "kana": "お盆",
+   "romaji": "Obon",
+   "it": "la festa dei morti d’estate",
+   "en": "the summer festival of the dead",
+   "note": {
+    "it": "A metà agosto si accolgono a casa gli spiriti degli antenati, con lanterne e danze, e poi li si riaccompagna. Molti tornano al paese.",
+    "en": "In mid-August families welcome home the spirits of their ancestors with lanterns and dances, then see them off again. Many people go back to their home towns."
+   }
+  }
+ },
+ "events": {
+  "newyear": {
+   "title": {
+    "it": "San Silvestro",
+    "en": "New Year’s Eve"
+   },
+   "summary": {
+    "it": "La mezzanotte cade in orario d’apertura: [[toshikoshisoba|toshikoshi soba]] per tutti.",
+    "en": "Midnight falls in opening hours: [[toshikoshisoba|toshikoshi soba]] for everyone."
+   },
+   "intro": "event-newyear"
+  },
+  "blackout": {
+   "title": {
+    "it": "Al buio",
+    "en": "Blackout"
+   },
+   "summary": {
+    "it": "Salta la corrente: candele, la pentola a gas e il banco. Il resto aspetta.",
+    "en": "A power cut: candles, the gas pot and the counter. Everything else waits."
+   },
+   "intro": "event-blackout"
+  }
+ },
+ "conversations": [
+  {
+   "id": "conv-walkin-nurse-warden",
+   "weeks": [
+    1,
+    4
+   ],
+   "needs": []
+  },
+  {
+   "id": "conv-walkin-taxi-rider",
+   "weeks": [
+    1,
+    4
+   ],
+   "needs": []
+  },
+  {
+   "id": "conv-walkin-baker-porter",
+   "weeks": [
+    1,
+    4
+   ],
+   "needs": []
+  },
+  {
+   "id": "conv-walkin-erasmus-student",
+   "weeks": [
+    2,
+    4
+   ],
+   "needs": []
+  }
+ ]
+}

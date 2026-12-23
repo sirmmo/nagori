@@ -1,0 +1,44 @@
+{
+ "season-1": {
+  "fingerprint": "b1d59f56d143a6b4",
+  "commands": 168,
+  "money": 1218.36,
+  "served": 933,
+  "day": 7
+ },
+ "season-2": {
+  "fingerprint": "d8fb46047fe88e00",
+  "commands": 166,
+  "money": 1018.02,
+  "served": 786,
+  "day": 7
+ },
+ "season-pratello": {
+  "fingerprint": "a36f9ac9259b508a",
+  "commands": 167,
+  "money": 1156.08,
+  "served": 913,
+  "day": 7
+ },
+ "relaxed": {
+  "fingerprint": "80cb03d0fd50540c",
+  "commands": 169,
+  "money": 1257.14,
+  "served": 893,
+  "day": 7
+ },
+ "endless-14": {
+  "fingerprint": "faec24cde2be8be9",
+  "commands": 320,
+  "money": 1205.28,
+  "served": 2238,
+  "day": 15
+ },
+ "endless-28": {
+  "fingerprint": "b926cb3427870a3c",
+  "commands": 639,
+  "money": 1430.62,
+  "served": 5769,
+  "day": 29
+ }
+}

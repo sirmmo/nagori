@@ -7,6 +7,6 @@ set -e
 cd "$(dirname "$0")/.."
 out=${1:?usage: sh tools/assemble.sh <folder>}
 mkdir -p "$out"
-cp -r index.html style.css help-it.html help-en.html js game data models vendor "$out/"
+cp -r index.html style.css help-it.html help-en.html js game data stories models vendor "$out/"
 sed -i 's#<meta name="nagori-pak-base" content="dist/">#<meta name="nagori-pak-base" content="https://packs.fantasymaps.org/nagori/">#' "$out/index.html"
 rm -f "$out/game/bot.plan"

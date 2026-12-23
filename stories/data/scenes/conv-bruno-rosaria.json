@@ -1,0 +1,82 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-bruno-rosaria.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-bruno-rosaria",
+ "overheard": true,
+ "pair": [
+  "bruno",
+  "rosaria"
+ ],
+ "budget": 10,
+ "cast": [
+  "bruno",
+  "rosaria"
+ ],
+ "teaser": {
+  "it": "“…Galletti! Il ragazzo che suonava la batteria sui banchi…”",
+  "en": "“…Galletti! The boy who drummed on the desks…”"
+ },
+ "lines": [
+  {
+   "id": "brro-01",
+   "who": "rosaria",
+   "it": "Lei… Galletti. Bruno Galletti. Scuola media, in Bolognina. Quello che suonava la batteria sui banchi con le matite.",
+   "en": "You… Galletti. Bruno Galletti. Middle school, in the Bolognina. The one who drummed on the desks with pencils."
+  },
+  {
+   "id": "brro-02",
+   "who": "bruno",
+   "it": "Signora Bertelli! La segreteria! Mi mandavano da lei tre volte a settimana.",
+   "en": "Mrs Bertelli! The school office! They sent me to you three times a week."
+  },
+  {
+   "id": "brro-03",
+   "who": "rosaria",
+   "it": "E io la mettevo a riparare il giradischi della scuola, così almeno stava zitto.",
+   "en": "And I set you to mending the school record player, so at least you’d keep quiet."
+  },
+  {
+   "id": "brro-04",
+   "who": "bruno",
+   "it": "Il mio primo lavoro da fonico. Non pagato. Mi deve ancora i contributi.",
+   "en": "My first job in sound. Unpaid. You still owe me the pension contributions."
+  },
+  {
+   "id": "brro-05",
+   "who": "rosaria",
+   "it": "E adesso? Sempre musica?",
+   "en": "And now? Still music?"
+  },
+  {
+   "id": "brro-06",
+   "who": "bruno",
+   "it": "Sempre. Tutta la notte. Poi a casa non dormo: nel silenzio mi fischiano le orecchie. Accendo la radio.",
+   "en": "Always. All night. Then at home I can’t sleep: in the quiet my ears ring. I put the radio on.",
+   "note": "b_radio"
+  },
+  {
+   "id": "brro-07",
+   "who": "rosaria",
+   "it": "Anch’io. Alle quattro c’è il prete, alle cinque quello dei materassi.",
+   "en": "So do I. At four there’s the priest, at five the mattress man."
+  },
+  {
+   "id": "brro-08",
+   "who": "bruno",
+   "it": "Quello dei materassi! Ha la voce tutta sui bassi: è l’unico che sento bene.",
+   "en": "The mattress man! His voice is all bass: he’s the only one I hear properly."
+  },
+  {
+   "id": "brro-09",
+   "who": "rosaria",
+   "it": "Allora siamo in due, svegli, ad ascoltare lo stesso uomo che vende materassi. Che città.",
+   "en": "So there are two of us, awake, listening to the same man selling mattresses. What a city."
+  },
+  {
+   "id": "brro-10",
+   "who": "narr",
+   "it": "Ridono. Lui forte, lei piano. La pentola borbotta in mezzo, come una terza voce.",
+   "en": "They laugh. Him loud, her quietly. The pot mutters between them, like a third voice."
+  }
+ ]
+}

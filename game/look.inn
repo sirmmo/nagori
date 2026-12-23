@@ -34,6 +34,9 @@ look nagori
     seats-ashtray -0.11:-0.25:0:0.19 0:-0.25:0:0.19 0.11:-0.25:0:0.19
     seats-toilet -0.15:-0.17:0:0.175
     seats-standtable 0:-0.3::0:stand 0:0.3::0:stand
+    # Who sits beside whom, for the stories (OpenIzakaya's OpenInn host): seats closer than 0.6 cells
+    # (the next stool along the counter, in this cell or the next), and everyone at one table.
+    story-neighbours within:0.6 same:table2,table4,zataku,private_table,standtable,window_seat
     # The portico (outdoor covered): Bologna's brick arcade along the street, a roof overhead.
     column arcade-pier 1
     arch arcade-arch 1

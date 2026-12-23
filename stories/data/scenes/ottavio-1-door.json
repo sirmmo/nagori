@@ -1,0 +1,42 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-1-door.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-1-door",
+ "beat": "ottavio-1",
+ "budget": 8,
+ "cast": [
+  "ottavio"
+ ],
+ "lines": [
+  {
+   "id": "o1d-01",
+   "who": "narr",
+   "it": "La tenda ondeggia. Un uomo con la giacca da lavoro delle ferrovie si ferma sulla soglia e legge le strisce del menù come fossero un orario.",
+   "en": "The curtain sways. A man in a railway work jacket stops in the doorway and reads the menu strips as if they were a timetable."
+  },
+  {
+   "id": "o1d-02",
+   "who": "emi",
+   "it": "[[irasshaimase|Irasshaimase]]!",
+   "en": "[[irasshaimase|Irasshaimase]]!"
+  },
+  {
+   "id": "o1d-03",
+   "who": "ottavio",
+   "it": "Da Gino? …Non è più da Gino.",
+   "en": "Gino’s? …It isn’t Gino’s any more."
+  },
+  {
+   "id": "o1d-04",
+   "who": "emi",
+   "it": "Gino è andato in pensione. Adesso è mio. Si sieda dove vuole: il posto tre è al caldo.",
+   "en": "Gino retired. It’s mine now. Sit anywhere you like: seat three is warm."
+  },
+  {
+   "id": "o1d-05",
+   "who": "ottavio",
+   "it": "Il tre. Era il mio, anche prima.",
+   "en": "Three. It was mine before, too."
+  }
+ ]
+}

@@ -1,0 +1,489 @@
+{
+ "_about": "Bruno: a regular of Nagori's (Izakaya di mezzanotte's bruno.json, the week windows on Nagori's calendar).",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "bruno",
+ "person": {
+  "kind": "regular",
+  "sprite": "MalePunk",
+  "recolor": [],
+  "portrait": {
+   "kind": "image",
+   "name": "portrait/bruno",
+   "sprite": "MalePunk"
+  },
+  "standin": {
+   "skin": "#e3b48f",
+   "hair": "#2b2230",
+   "coat": "#3a3346",
+   "band": "#c4432f"
+  },
+  "name": {
+   "it": "Bruno",
+   "en": "Bruno"
+  },
+  "full": {
+   "it": "Bruno Galletti",
+   "en": "Bruno Galletti"
+  },
+  "role": {
+   "it": "fonico nei locali, 45 anni",
+   "en": "club sound engineer, 45"
+  },
+  "topics": [
+   "music",
+   "nightwork",
+   "city",
+   "money"
+  ],
+  "traits": [
+   "loud"
+  ],
+  "seat": 2,
+  "patience": 3,
+  "drink": "beer",
+  "likes": {
+   "items": [
+    "karaage",
+    "yakitori",
+    "tsukune"
+   ],
+   "tags": [
+    "rich",
+    "fried"
+   ],
+   "temp": "tobikirikan"
+  },
+  "dislikes": {
+   "items": [
+    "hiyayakko"
+   ],
+   "tags": []
+  },
+  "likesText": {
+   "it": "la birra, il sakè bollente, il fritto, tutto ciò che è ricco",
+   "en": "beer, scalding sake, fried food, anything rich"
+  },
+  "dislikesText": {
+   "it": "il tofu freddo, il silenzio vero",
+   "en": "cold tofu, real silence"
+  },
+  "barks": {
+   "hello": [
+    {
+     "id": "b-br-hello1",
+     "it": "BUONASERA! …Scusa. Ho ancora il palco nelle orecchie.",
+     "en": "EVENING! …Sorry. I’ve still got the stage in my ears."
+    },
+    {
+     "id": "b-br-hello2",
+     "it": "Sei ore di soundcheck per un gruppo con tre accordi. Dammi da mangiare.",
+     "en": "Six hours of soundcheck for a band with three chords. Feed me."
+    },
+    {
+     "id": "b-br-hello3",
+     "it": "Il due è libero? Il due è mio. Il due è sempre stato mio.",
+     "en": "Is two free? Two’s mine. Two’s always been mine."
+    },
+    {
+     "id": "b-br-hello4",
+     "it": "Stasera c’era un gruppo metal. Mi vibrano ancora le ossa.",
+     "en": "Metal band tonight. My bones are still humming."
+    }
+   ],
+   "good": [
+    {
+     "id": "b-br-good1",
+     "it": "Roba da palco grande! Dieci su dieci, e il dieci lo urlo.",
+     "en": "Main-stage stuff! Ten out of ten, and I’m shouting the ten."
+    },
+    {
+     "id": "b-br-good2",
+     "it": "Croccante. Lo sento. Questo, almeno, lo sento benissimo.",
+     "en": "Crunchy. I can hear it. That much I hear just fine."
+    },
+    {
+     "id": "b-br-good3",
+     "it": "Bona lé. Non c’è altro da dire.",
+     "en": "Bona lé, as we say here. Nothing more to add."
+    }
+   ],
+   "ok": [
+    {
+     "id": "b-br-ok1",
+     "it": "Buono. Non da bis, ma buono.",
+     "en": "Good. Not encore good, but good."
+    },
+    {
+     "id": "b-br-ok2",
+     "it": "Si lascia mangiare. Come un gruppo spalla.",
+     "en": "Easy enough to eat. Like a support act."
+    }
+   ],
+   "bad": [
+    {
+     "id": "b-br-bad1",
+     "it": "Mah. Questo io l’avrei mixato diverso.",
+     "en": "Hm. I’d have mixed this one differently."
+    }
+   ],
+   "wait": [
+    {
+     "id": "b-br-wait1",
+     "it": "Emi! …EMI! Ah, mi avevi sentito già alla prima.",
+     "en": "Emi! …EMI! Oh, you heard me the first time."
+    },
+    {
+     "id": "b-br-wait2",
+     "it": "Ho la fame del dopo-festival. Tre giorni di festival.",
+     "en": "I’ve got post-festival hunger. A three-day festival."
+    }
+   ],
+   "temp": [
+    {
+     "id": "b-br-temp1",
+     "it": "Bollente, come l’altra volta. Così si beve.",
+     "en": "Scalding, like last time. That’s how you drink it."
+    }
+   ],
+   "tempoff": [
+    {
+     "id": "b-br-temp2",
+     "it": "Tiepido? Il sakè tiepido è un concerto acustico: rispettabile, ma non per me.",
+     "en": "Lukewarm? Lukewarm sake is an unplugged set: respectable, but not for me."
+    }
+   ],
+   "dislike": [
+    {
+     "id": "b-br-dis1",
+     "it": "Tofu freddo. È come un concerto senza basso.",
+     "en": "Cold tofu. It’s like a gig with no bass."
+    }
+   ],
+   "cold": [
+    {
+     "id": "b-br-cold1",
+     "it": "Si è freddato mentre parlavo. Parlo forte, ma parlo anche tanto.",
+     "en": "It went cold while I talked. I talk loud, but I also talk a lot."
+    }
+   ],
+   "clash": [
+    {
+     "id": "b-br-clash1",
+     "it": "Parlo forte? Me lo dicono tutti. Abbasso. …Sto abbassando?",
+     "en": "Am I loud? Everyone says so. I’ll turn it down. …Am I turning it down?"
+    }
+   ],
+   "soldout": [
+    {
+     "id": "b-br-sold1",
+     "it": "Finito? Va bene, cambio scaletta. Dammi quello che c’è, ma tanto.",
+     "en": "Sold out? Fine, I’ll change the setlist. Give me what there is, and plenty."
+    }
+   ]
+  }
+ },
+ "subjects": {
+  "hearing": {
+   "it": "l’udito",
+   "en": "hearing"
+  }
+ },
+ "notes": [
+  {
+   "id": "b_repeat",
+   "about": "bruno",
+   "subject": "hearing",
+   "it": "Bruno fa ripetere l’ordine due volte, e guarda le labbra, non il menù.",
+   "en": "Bruno has the order repeated twice, and watches your lips, not the menu."
+  },
+  {
+   "id": "b_highnotes",
+   "about": "bruno",
+   "subject": "hearing",
+   "it": "Bruno non sente le note alte delle melodie di Midori. Le guarda le labbra.",
+   "en": "Bruno can’t hear the top notes of Midori’s melodies. He watches her lips."
+  },
+  {
+   "id": "b_work",
+   "about": "bruno",
+   "subject": "work",
+   "it": "Bruno fa il fonico nei locali da venticinque anni: il primo che arriva, l’ultimo che va via.",
+   "en": "Bruno has been a club sound engineer for twenty-five years: first in, last out."
+  },
+  {
+   "id": "b_tinnitus",
+   "about": "bruno",
+   "subject": "hearing",
+   "it": "Bruno ha un fischio fisso nelle orecchie da tre anni. Nel silenzio è più forte.",
+   "en": "Bruno has had a constant ringing in his ears for three years. It’s louder in silence."
+  },
+  {
+   "id": "b_smallroom",
+   "about": "bruno",
+   "subject": "work",
+   "it": "Bruno è passato alla sala piccola. La grande la fa Ilaria, che ha formato lui.",
+   "en": "Bruno has been moved to the small room. The big one goes to Ilaria, whom he trained."
+  },
+  {
+   "id": "b_skislope",
+   "about": "bruno",
+   "subject": "hearing",
+   "it": "L’audiogramma di Bruno scende a destra come una pista da sci: calo da rumore, sugli acuti.",
+   "en": "Bruno’s audiogram slopes down to the right like a ski run: noise damage, in the high frequencies."
+  },
+  {
+   "id": "b_list",
+   "about": "bruno",
+   "subject": "music",
+   "it": "Per Midori, Bruno ha scritto su un foglietto i suoni di Nagori che lui non sente.",
+   "en": "For Midori, Bruno wrote on a slip of paper the sounds of Nagori he can’t hear."
+  },
+  {
+   "id": "b_earplugs",
+   "about": "bruno",
+   "subject": "work",
+   "it": "Bruno raccomanda i tappi a tutti. Lui, in trent’anni, non li ha mai messi.",
+   "en": "Bruno tells everyone to wear earplugs. In thirty years he never wore them himself."
+  },
+  {
+   "id": "b_oncall",
+   "about": "bruno",
+   "subject": "money",
+   "it": "Bruno è pagato a serata, senza contratto: se smette di sentire, smette di lavorare.",
+   "en": "Bruno is paid by the night, with no contract: if he stops hearing, he stops working."
+  },
+  {
+   "id": "b_radio",
+   "about": "bruno",
+   "subject": "sleep",
+   "it": "Bruno dorme con la radio accesa: senza, il fischio non lo lascia dormire.",
+   "en": "Bruno sleeps with the radio on: without it, the ringing keeps him awake."
+  }
+ ],
+ "joins": [
+  {
+   "id": "hearing",
+   "notes": [
+    "b_repeat",
+    "b_highnotes"
+   ],
+   "kind": "question",
+   "who": "bruno",
+   "stage": "kaomishiri",
+   "scene": "bruno-3-ringing",
+   "it": "Chiedi a Bruno dell’udito.",
+   "en": "Ask Bruno about his hearing.",
+   "short": {
+    "it": "Chiedigli dell’udito",
+    "en": "Ask about his hearing"
+   }
+  }
+ ],
+ "glossary": {},
+ "arc": {
+  "days": [
+   "fri",
+   "sat"
+  ],
+  "from": 1,
+  "at": [
+   100,
+   130
+  ],
+  "beats": [
+   {
+    "n": 1,
+    "id": "bruno-1",
+    "title": {
+     "it": "Volume",
+     "en": "Volume"
+    },
+    "summary": {
+     "it": "Ordina urlando sopra una musica che non c’è, e ti guarda le labbra.",
+     "en": "He shouts his order over music that isn’t playing, and watches your lips."
+    },
+    "weeks": [
+     1,
+     1
+    ],
+    "needs": [
+     "night:>=4"
+    ],
+    "visit": {
+     "order": "bruno-1-order",
+     "bill": "bruno-1-bill",
+     "wants": [
+      "beer",
+      "karaage"
+     ]
+    },
+    "main": "bruno-1-order"
+   },
+   {
+    "n": 2,
+    "id": "bruno-2",
+    "title": {
+     "it": "Le note alte",
+     "en": "The high notes"
+    },
+    "summary": {
+     "it": "Midori gli fa sentire le melodie delle stazioni. Le note alte, lui non le sente.",
+     "en": "Midori plays him station melodies. He can’t hear the top notes."
+    },
+    "weeks": [
+     1,
+     2
+    ],
+    "needs": [],
+    "with": "midori",
+    "visit": {
+     "conversation": "conv-midori-bruno"
+    },
+    "main": "conv-midori-bruno"
+   },
+   {
+    "n": 3,
+    "id": "bruno-3",
+    "title": {
+     "it": "Il fischio",
+     "en": "The ringing"
+    },
+    "summary": {
+     "it": "Il fischio nelle orecchie, l’audiometria rimandata, la paura per il lavoro.",
+     "en": "The ringing in his ears, the hearing test put off, the fear for his job."
+    },
+    "weeks": [
+     1,
+     2
+    ],
+    "needs": [
+     "join:hearing"
+    ],
+    "visit": {
+     "question": "hearing"
+    },
+    "main": "bruno-3-ringing"
+   },
+   {
+    "n": 4,
+    "id": "bruno-4",
+    "title": {
+     "it": "La sala piccola",
+     "en": "The small room"
+    },
+    "summary": {
+     "it": "Lo spostano nella sala piccola. La grande va alla ragazza che ha formato lui.",
+     "en": "They move him to the small room. The big one goes to the young woman he trained."
+    },
+    "weeks": [
+     2,
+     3
+    ],
+    "needs": [],
+    "visit": {
+     "served": "bruno-4-room",
+     "wants": [
+      "beer",
+      "karaage"
+     ]
+    },
+    "main": "bruno-4-room"
+   },
+   {
+    "n": 5,
+    "id": "bruno-5",
+    "title": {
+     "it": "Il Pratello di notte",
+     "en": "The Pratello at night"
+    },
+    "summary": {
+     "it": "Registra Nagori e la strada per la tesi di Midori. Il bar fa silenzio per lui.",
+     "en": "He records Nagori and the street for Midori’s thesis. The bar goes quiet for him."
+    },
+    "weeks": [
+     3,
+     4
+    ],
+    "needs": [
+     "beat:midori-3"
+    ],
+    "visit": {
+     "served": "bruno-5-record"
+    },
+    "main": "bruno-5-record"
+   },
+   {
+    "n": 6,
+    "id": "bruno-6",
+    "title": {
+     "it": "Luci in sala",
+     "en": "House lights"
+    },
+    "summary": {
+     "it": "Luglio: si accendono le luci in sala, alla fine dello spettacolo.",
+     "en": "July: the house lights come up at the end of the show."
+    },
+    "weeks": [
+     4,
+     4
+    ],
+    "needs": [],
+    "visit": {
+     "order": "bruno-6-lights"
+    },
+    "main": "bruno-6-lights"
+   }
+  ],
+  "resolved": [
+   "flag:bruno_test=booked",
+   "flag:bruno_record=done"
+  ]
+ },
+ "conversations": [
+  {
+   "id": "conv-bruno-student",
+   "weeks": [
+    1,
+    4
+   ],
+   "needs": []
+  },
+  {
+   "id": "conv-bruno-rider",
+   "weeks": [
+    1,
+    4
+   ],
+   "needs": []
+  },
+  {
+   "id": "conv-bruno-rosaria",
+   "weeks": [
+    2,
+    4
+   ],
+   "needs": []
+  }
+ ],
+ "postcards": {
+  "resolved": {
+   "it": "Emi, ti scrivo dal Delta: registro le rane alle tre di notte, per un archivio dei suoni. Con gli apparecchi rossi le sento fino in cima. A settembre insegno ai cinni: tappi, prima lezione. Tienimi il due. Bruno",
+   "en": "Emi, writing from the Po Delta: I’m recording frogs at three in the morning, for a sound archive. With the red hearing aids I hear them right to the top. In September I teach the kids: earplugs, lesson one. Keep me seat two. Bruno"
+  },
+  "open": {
+   "it": "Emi, agosto: sagre, palchi, piazze. Alzo un po’, poi un altro po’. Ilaria mi dice quando taglia, all’orecchio buono. Gli apparecchi… a settembre, giuro su questa cartolina. Tienimi la bottiglia calda. Bruno",
+   "en": "Emi, August: village fêtes, stages, squares. I turn it up a bit, then a bit more. Ilaria tells me when it cuts, in my good ear. The hearing aids… September, I swear on this postcard. Keep my bottle warm. Bruno"
+  },
+  "drifted": {
+   "it": "Ciao, signora di Nagori! Sono in tour con un gruppo: quaranta date, un furgone, zero silenzio. Qui nessuno mi chiede di ripetere: urlano tutti. Mangio male. Il tuo pollo fritto non lo batte nessuno. Bruno G.",
+   "en": "Hello, lady from Nagori! On tour with a band: forty dates, one van, zero silence. Nobody here asks me to repeat myself: everyone shouts. I eat badly. Nobody beats your fried chicken. Bruno G."
+  }
+ },
+ "bottle": {
+  "item": "shochu",
+  "label": {
+   "it": "Bruno Galletti — shōchū con l’acqua calda. Parlargli guardandolo.",
+   "en": "Bruno Galletti — shōchū with hot water. Face him when you speak."
+  }
+ }
+}

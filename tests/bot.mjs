@@ -12,7 +12,8 @@ export function plan() {
 
 const RESERVE = 400;
 
-export function afternoon(g, steps, done) {
+/** One afternoon; `open` opens the doors (the stories' bot sends it through the story layer). */
+export function afternoon(g, steps, done, open = () => g.apply({ do: 'next' })) {
   const events = [];
   for (const c of suggestedShopping(g.view, Math.max(0, g.money - RESERVE / 2))) events.push(...g.apply(c).events);
   for (const l of g.view.shop.lots) if (l.spoiled) g.apply({ do: 'discard', lot: l.id });
@@ -34,7 +35,7 @@ export function afternoon(g, steps, done) {
     const off = m.tired > 70 && crew.filter((o) => o.id !== m.id && o.on).length >= 2;
     if (off === m.on) g.apply({ do: 'shift', member: m.id, on: !off });
   }
-  events.push(...g.apply({ do: 'next' }).events);
+  events.push(...open().events);
   return events;
 }
 

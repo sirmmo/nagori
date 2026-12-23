@@ -1,0 +1,82 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-ottavio-rider.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-ottavio-rider",
+ "overheard": true,
+ "pair": [
+  "ottavio",
+  "rider"
+ ],
+ "budget": 10,
+ "cast": [
+  "ottavio",
+  "rider"
+ ],
+ "teaser": {
+  "it": "“…si piega, non si appende. Appesa vuol dire che hai finito…”",
+  "en": "“…you fold it, you don’t hang it. Hung up means you’re done…”"
+ },
+ "lines": [
+  {
+   "id": "ovr-01",
+   "who": "rider",
+   "it": "Lei non se la toglie mai, la giacca? Io la mia la odio, ma almeno è impermeabile.",
+   "en": "Don’t you ever take that jacket off? I hate mine, but at least it’s waterproof."
+  },
+  {
+   "id": "ovr-02",
+   "who": "ottavio",
+   "it": "Questa si piega. Non si appende.",
+   "en": "This one gets folded. Not hung up."
+  },
+  {
+   "id": "ovr-03",
+   "who": "rider",
+   "it": "E che differenza c’è?",
+   "en": "What’s the difference?"
+  },
+  {
+   "id": "ovr-04",
+   "who": "ottavio",
+   "note": "o_jacket",
+   "it": "Appesa vuol dire che hai finito. La appendo quando non ci saranno più treni da far partire. A giugno.",
+   "en": "Hung up means you’re done. I’ll hang it when there are no more trains to send off. In June."
+  },
+  {
+   "id": "ovr-05",
+   "who": "rider",
+   "it": "Io a giugno spero di avere un lavoro con una sedia.",
+   "en": "Come June I’m hoping for a job with a chair."
+  },
+  {
+   "id": "ovr-06",
+   "who": "rider",
+   "it": "Il mio capo è un’app. Mi manda dall’altra parte dei viali e poi mi scrive che sono in ritardo.",
+   "en": "My boss is an app. It sends me across the ring road and then tells me I’m late."
+  },
+  {
+   "id": "ovr-07",
+   "who": "ottavio",
+   "it": "Il mio, adesso, è uno schermo. Almeno lei, quando è in ritardo, pedala. Io clicco.",
+   "en": "Mine’s a screen now. At least when you’re late, you pedal. I click."
+  },
+  {
+   "id": "ovr-08",
+   "who": "rider",
+   "it": "Facciamo cambio? Ce le ha le gambe?",
+   "en": "Want to swap? Got the legs for it?"
+  },
+  {
+   "id": "ovr-09",
+   "who": "ottavio",
+   "it": "Ho trentun anni di notti, nelle gambe. Bastano per arrivare fin qui.",
+   "en": "I’ve got thirty-one years of nights in my legs. Enough to get me this far."
+  },
+  {
+   "id": "ovr-10",
+   "who": "narr",
+   "it": "Il telefono del rider vibra sul banco. Lui lo guarda come si guarda un cane che abbaia, e si alza.",
+   "en": "The rider’s phone buzzes on the counter. He looks at it the way you look at a barking dog, and gets up."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-bruno-rider.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-bruno-rider",
+ "overheard": true,
+ "pair": [
+  "bruno",
+  "rider"
+ ],
+ "budget": 9,
+ "cast": [
+  "bruno",
+  "rider"
+ ],
+ "teaser": {
+  "it": "“…le orecchie si rompono? — Piano piano, e senza far rumore…”",
+  "en": "“…do ears break? — Slowly, and without a sound…”"
+ },
+ "lines": [
+  {
+   "id": "brri-01",
+   "who": "rider",
+   "it": "Ancora in giro a quest’ora? Non hai l’aria di uno che consegna.",
+   "en": "Still out at this hour? You don’t look like you do deliveries."
+  },
+  {
+   "id": "brri-02",
+   "who": "bruno",
+   "it": "Consegno decibel. Monto e smonto palchi. Tu?",
+   "en": "I deliver decibels. I put up stages and take them down. You?"
+  },
+  {
+   "id": "brri-03",
+   "who": "rider",
+   "it": "Pizze, sushi, una volta un acquario. Pagato a consegna. Se piove guadagno di più, se si rompe la bici non mangio.",
+   "en": "Pizzas, sushi, once an aquarium. Paid per drop. When it rains I earn more; if the bike breaks, I don’t eat."
+  },
+  {
+   "id": "brri-04",
+   "who": "bruno",
+   "it": "Uguale. Io a serata, senza contratto. Se si rompono le orecchie, non mangio neanch’io.",
+   "en": "Same here. Paid by the night, no contract. If my ears break, I don’t eat either.",
+   "note": "b_oncall"
+  },
+  {
+   "id": "brri-05",
+   "who": "rider",
+   "it": "Le orecchie si rompono?",
+   "en": "Do ears break?"
+  },
+  {
+   "id": "brri-06",
+   "who": "bruno",
+   "it": "Piano piano. E quando si rompono non fanno rumore. Bella ironia, eh?",
+   "en": "Slowly. And when they go, they don’t make a sound. Nice irony, eh?"
+  },
+  {
+   "id": "brri-07",
+   "who": "rider",
+   "it": "Io ho le cuffiette tutta la notte. Il navigatore, la musica, il cliente che chiama.",
+   "en": "I’ve got earbuds in all night. Satnav, music, customers ringing."
+  },
+  {
+   "id": "brri-08",
+   "who": "bruno",
+   "it": "Volume a metà. E una, almeno una, tienila fuori: per le macchine, e per te.",
+   "en": "Half volume. And keep one out, at least one: for the cars, and for yourself."
+  },
+  {
+   "id": "brri-09",
+   "who": "narr",
+   "it": "Il rider si toglie una cuffietta, la guarda come se fosse nuova, e se la mette in tasca.",
+   "en": "The rider takes out one earbud, looks at it as if it were new, and puts it in a pocket."
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-5-reply.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-5-reply",
+ "beat": "ottavio-5",
+ "budget": 34,
+ "cast": [
+  "ottavio",
+  "midori"
+ ],
+ "join": "reply",
+ "lines": [
+  {
+   "id": "o5r-01",
+   "who": "emi",
+   "it": "Ottavio, a Hamada ci ha mai pensato, a rispondere?",
+   "en": "Ottavio, have you ever thought of writing back to Hamada?"
+  },
+  {
+   "id": "o5r-02",
+   "who": "ottavio",
+   "it": "Ogni dicembre, quando cambia l’orario. Poi l’orario cambia e io no.",
+   "en": "Every December, when the timetable changes. Then the timetable changes and I don’t."
+  },
+  {
+   "id": "o5r-03",
+   "who": "ottavio",
+   "it": "Cosa si scrive dopo quarant’anni? “Scusi, ho avuto da fare”?",
+   "en": "What do you write after forty years? ‘Sorry, I’ve been busy’?"
+  },
+  {
+   "id": "o5r-04",
+   "who": "midori",
+   "it": "Mia zia dice che una lettera non è mai in ritardo. Arriva quando chi la legge è pronto.",
+   "en": "My aunt says a letter is never late. It arrives when the reader is ready."
+  },
+  {
+   "id": "o5r-05",
+   "who": "ottavio",
+   "it": "Sua zia non ha mai lavorato in ferrovia.",
+   "en": "Your aunt never worked on the railways."
+  },
+  {
+   "id": "o5r-06",
+   "who": "midori",
+   "if": "flag:postcard=read_by_midori",
+   "it": "E la traduzione è finita. Parola per parola, come avevo promesso. Anche le ultime due righe.",
+   "en": "And the translation’s done. Word for word, as I promised. The last two lines too."
+  },
+  {
+   "id": "o5r-07",
+   "who": "ottavio",
+   "if": "flag:postcard=read_by_midori",
+   "it": "Le so a memoria. “Il quadro sarà ancora qui, e anche io.” Ma quell’“io”, dopo quarant’anni, chi lo sa.",
+   "en": "I know them by heart. ‘The board will still be here, and so will I.’ But that ‘I’, after forty years, who knows."
+  },
+  {
+   "id": "o5r-08",
+   "who": "ottavio",
+   "if": "flag:postcard=read_by_emi",
+   "it": "Lei me l’ha letto: “e anche io”. Ma quell’“io”, dopo quarant’anni, chi lo sa se c’è ancora.",
+   "en": "You read it to me: ‘and so will I’. But that ‘I’, forty years on, who knows if he’s still there."
+  },
+  {
+   "id": "o5r-09",
+   "who": "ottavio",
+   "if": "flag:postcard=kept",
+   "it": "La fine non l’ho ancora letta. Risponderò alla parte che so.",
+   "en": "I still haven’t read the end. I’ll answer the part I know."
+  },
+  {
+   "id": "o5r-10",
+   "who": "narr",
+   "it": "Emi posa sulla griglia uno sgombro aperto a libro. La pelle comincia a cantare.",
+   "en": "Emi lays a butterflied mackerel on the grill. The skin starts to sing."
+  },
+  {
+   "id": "o5r-11",
+   "who": "emi",
+   "it": "Lo sa come arrivava lo sgombro a Kyoto? A piedi. Lo salavano a Obama, sulla costa di mia nonna, e partivano di notte.",
+   "en": "Do you know how mackerel got to Kyoto? On foot. They salted it in Obama, on my grandmother’s coast, and set off at night."
+  },
+  {
+   "id": "o5r-12",
+   "who": "emi",
+   "it": "La chiamano [[sabakaido|Saba Kaidō]], la strada dello sgombro. Diciotto [[ri]]: un giorno e una notte di cammino.",
+   "en": "They call it the [[sabakaido|Saba Kaidō]], the mackerel road. Eighteen [[ri]]: a day and a night on foot."
+  },
+  {
+   "id": "o5r-13",
+   "who": "emi",
+   "it": "Quando arrivava, il sale aveva fatto il suo lavoro. Era più buono di quando era partito.",
+   "en": "By the time it arrived, the salt had done its work. It was better than when it set off."
+  },
+  {
+   "id": "o5r-14",
+   "who": "ottavio",
+   "it": "Quindi il ritardo lo migliorava.",
+   "en": "So the delay improved it."
+  },
+  {
+   "id": "o5r-15",
+   "who": "emi",
+   "it": "Diciamo che il viaggio faceva parte della ricetta.",
+   "en": "Let’s say the journey was part of the recipe."
+  },
+  {
+   "id": "o5r-16",
+   "who": "midori",
+   "it": "A Obama dicono: Kyoto è lontana, ma sono solo diciotto [[ri]].",
+   "en": "In Obama they say: Kyoto is far, but it’s only eighteen [[ri]]."
+  },
+  {
+   "id": "o5r-17",
+   "who": "ottavio",
+   "it": "Fukui è un po’ più lontana di diciotto [[ri]].",
+   "en": "Fukui is a bit further than eighteen [[ri]]."
+  },
+  {
+   "id": "o5r-18",
+   "who": "midori",
+   "it": "Una lettera ci mette tre settimane. Le mie, almeno.",
+   "en": "A letter takes three weeks. Mine do, anyway."
+  },
+  {
+   "id": "o5r-19",
+   "choice": [
+    {
+     "id": "o5r-c1",
+     "it": "“La scriva in italiano. Midori la traduce.”",
+     "en": "“Write it in Italian. Midori will translate.”",
+     "tag": {
+      "it": "le parole sono sue",
+      "en": "the words are his own"
+     },
+     "set": {
+      "flag": {
+       "hamada_letter": "translated"
+      }
+     },
+     "goto": "translated"
+    },
+    {
+     "id": "o5r-c2",
+     "it": "“La scriva lei, in giapponese. Midori, gli insegna i segni?”",
+     "en": "“Write it yourself, in Japanese. Midori, will you teach him the characters?”",
+     "tag": {
+      "it": "la mano è sua",
+      "en": "the handwriting is his own"
+     },
+     "set": {
+      "flag": {
+       "hamada_letter": "own_hand"
+      }
+     },
+     "goto": "own_hand"
+    },
+    {
+     "id": "o5r-c3",
+     "it": "“Gli scriva un orario. È la vostra lingua.”",
+     "en": "“Write him a timetable. It’s your language.”",
+     "tag": {
+      "it": "si capiranno al secondo",
+      "en": "they’ll understand each other to the second"
+     },
+     "set": {
+      "flag": {
+       "hamada_letter": "timetable"
+      }
+     },
+     "goto": "timetable"
+    }
+   ]
+  },
+  {
+   "label": "translated"
+  },
+  {
+   "id": "o5r-20",
+   "who": "narr",
+   "it": "Ottavio scrive sul retro del menù, in stampatello, come si compila un registro. Midori traduce sotto, riga per riga, con la stilografica.",
+   "en": "Ottavio writes on the back of the menu in block capitals, the way you fill in a logbook. Midori translates underneath, line by line, in fountain pen."
+  },
+  {
+   "id": "o5r-21",
+   "who": "midori",
+   "it": "Qui ha scritto “caro collega”. In giapponese suona più affettuoso. Lo lascio così.",
+   "en": "Here you wrote ‘dear colleague’. In Japanese it sounds fonder than that. I’ll leave it."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "own_hand"
+  },
+  {
+   "id": "o5r-22",
+   "who": "narr",
+   "it": "Midori disegna i segni su un tovagliolo. Ottavio li copia piano, la lingua tra i denti, come a scuola.",
+   "en": "Midori draws the characters on a napkin. Ottavio copies them slowly, tongue between his teeth, like at school."
+  },
+  {
+   "id": "o5r-23",
+   "who": "ottavio",
+   "it": "Hamada: tre segni. Ferri: qualcuno in più. Il resto, signorina, me lo detta piano.",
+   "en": "Hamada: three characters. Ferri: a few more. The rest, signorina, dictate it slowly."
+  },
+  {
+   "id": "o5r-24",
+   "who": "midori",
+   "it": "Lei scrive come un bambino di prima elementare. È un complimento: i bambini scrivono con attenzione.",
+   "en": "You write like a boy in his first year at school. It’s a compliment: children write carefully."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "timetable"
+  },
+  {
+   "id": "o5r-25",
+   "who": "narr",
+   "it": "Ottavio prende la penna e scrive in colonna, senza esitare: ore, minuti, nomi.",
+   "en": "Ottavio takes the pen and writes in a column, without hesitating: hours, minutes, names."
+  },
+  {
+   "id": "o5r-26",
+   "who": "ottavio",
+   "it": "Zero e dodici, l’ultimo per Porretta. Zero e quaranta, Nagori. In fondo: giugno, ultimo turno.",
+   "en": "Twelve past midnight, the last for Porretta. Twenty to one, Nagori. At the bottom: June, last shift."
+  },
+  {
+   "id": "o5r-27",
+   "who": "midori",
+   "it": "Sotto ci scrivo una riga sola, in giapponese: “Sono ancora qui.” Il resto lo capirà da solo.",
+   "en": "Underneath I’ll write a single line in Japanese: ‘I’m still here.’ He’ll understand the rest."
+  },
+  {
+   "label": "end"
+  },
+  {
+   "id": "o5r-28",
+   "who": "midori",
+   "it": "Domattina la imbuco io, prima di andare a dormire.",
+   "en": "I’ll post it in the morning, before I go to bed."
+  },
+  {
+   "id": "o5r-29",
+   "who": "ottavio",
+   "it": "Tre settimane. Come il viaggio dell’ottantasette.",
+   "en": "Three weeks. Like the trip in eighty-seven."
+  },
+  {
+   "id": "o5r-30",
+   "who": "narr",
+   "it": "Emi posa lo sgombro tra loro, uno per due. Ottavio prende le bacchette e, per una volta, il boccone non gli scappa.",
+   "en": "Emi sets the mackerel between them, one for two. Ottavio picks up the chopsticks and, for once, the morsel doesn’t get away."
+  },
+  {
+   "id": "o5r-31",
+   "who": "emi",
+   "style": "thought",
+   "it": "Diciotto [[ri]], quarant’anni. Il sale fa il suo lavoro.",
+   "en": "Eighteen [[ri]], forty years. The salt does its work."
+  }
+ ]
+}

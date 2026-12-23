@@ -1,0 +1,30 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/midori-2-door.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "midori-2-door",
+ "beat": "midori-2",
+ "budget": 5,
+ "cast": [
+  "midori"
+ ],
+ "lines": [
+  {
+   "id": "m2d-01",
+   "who": "narr",
+   "it": "Midori entra fradicia, l’ombrello rotto in mano come un uccello stanco.",
+   "en": "Midori comes in soaked, her broken umbrella in her hand like a tired bird."
+  },
+  {
+   "id": "m2d-02",
+   "who": "midori",
+   "it": "Konbanwa. Buonasera. Il vento me l’ha girato al contrario in piazza San Francesco.",
+   "en": "Konbanwa. Good evening. The wind turned it inside out in Piazza San Francesco."
+  },
+  {
+   "id": "m2d-03",
+   "who": "emi",
+   "it": "Si sieda. L’[[oshibori]] stasera è bollente.",
+   "en": "Sit down. The [[oshibori]] is piping hot tonight."
+  }
+ ]
+}

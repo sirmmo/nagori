@@ -1,0 +1,43 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/rosaria-1-order.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "rosaria-1-order",
+ "beat": "rosaria-1",
+ "budget": 6,
+ "cast": [
+  "rosaria"
+ ],
+ "lines": [
+  {
+   "id": "ros1o-01",
+   "who": "rosaria",
+   "it": "Mi fa un brodo?",
+   "en": "Would you make me a broth?"
+  },
+  {
+   "id": "ros1o-02",
+   "who": "emi",
+   "it": "Brodo di carne non ne ho. Ho il [[dashi]]: alga e tonnetto essiccato. Qui è il brodo da cui parte tutto.",
+   "en": "I’ve no meat broth. I have [[dashi]]: seaweed and dried bonito. Here, it’s the broth everything starts from."
+  },
+  {
+   "id": "ros1o-03",
+   "who": "rosaria",
+   "it": "Alga e tonno. Mia madre si rivolta nella tomba.",
+   "en": "Seaweed and tuna. My mother’s turning in her grave."
+  },
+  {
+   "id": "ros1o-04",
+   "who": "rosaria",
+   "it": "…Me lo dia, va’. Alle due di notte non sono schizzinosa. Sono solo sveglia.",
+   "en": "…Go on, then. At two in the morning I’m not fussy. Just awake."
+  },
+  {
+   "id": "ros1o-05",
+   "who": "emi",
+   "style": "thought",
+   "it": "Un mestolo dalla pentola dell’[[oden]], e un pezzo di [[daikon]] che ci ha passato dentro la sera. Non è un brodo. È quasi un brodo.",
+   "en": "A ladle from the [[oden]] pot, and a piece of [[daikon]] that has spent the evening in it. Not a broth. Nearly a broth."
+  }
+ ]
+}

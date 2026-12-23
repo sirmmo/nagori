@@ -1,0 +1,57 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-1-bill.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-1-bill",
+ "beat": "ottavio-1",
+ "budget": 9,
+ "cast": [
+  "ottavio"
+ ],
+ "lines": [
+  {
+   "id": "o1b-01",
+   "who": "ottavio",
+   "it": "Quanto le devo? E non mi dica che la mancia non si usa: lo so, me l’ha detto lei.",
+   "en": "What do I owe you? And don’t tell me there’s no tipping: I know, you told me."
+  },
+  {
+   "id": "o1b-02",
+   "who": "emi",
+   "it": "L’[[okaikei|o-kaikei]], il conto. Niente mancia. Torni, piuttosto.",
+   "en": "The [[okaikei|o-kaikei]], the bill. No tip. Come back instead."
+  },
+  {
+   "id": "o1b-03",
+   "who": "ottavio",
+   "it": "Trentun anni di notti in stazione. Ne mancano otto mesi. A giugno vado in pensione.",
+   "en": "Thirty-one years of nights at the station. Eight months to go. I retire in June."
+  },
+  {
+   "id": "o1b-04",
+   "who": "ottavio",
+   "it": "Poi dovrò imparare a dormire.",
+   "en": "Then I’ll have to learn to sleep.",
+   "note": "o_retire"
+  },
+  {
+   "id": "o1b-05",
+   "who": "ottavio",
+   "if": "flag:ottavio_drink=sake",
+   "it": "Il sakè caldo. Me lo segno.",
+   "en": "Hot sake. I’ll remember that."
+  },
+  {
+   "id": "o1b-06",
+   "who": "ottavio",
+   "if": "flag:ottavio_drink=pignoletto",
+   "it": "La prossima volta mi fa provare quelle bottigline.",
+   "en": "Next time you let me try those little bottles."
+  },
+  {
+   "id": "o1b-07",
+   "who": "narr",
+   "it": "Si tira su il bavero ed esce sotto il portico. La tenda si richiude dietro di lui.",
+   "en": "He turns his collar up and steps out under the portico. The curtain falls shut behind him."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-ottavio-midori-ink.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-ottavio-midori-ink",
+ "overheard": true,
+ "pair": [
+  "ottavio",
+  "midori"
+ ],
+ "budget": 10,
+ "cast": [
+  "ottavio",
+  "midori"
+ ],
+ "teaser": {
+  "it": "“…con la penna? Pensavo che non si facesse più…”",
+  "en": "“…with a pen? I thought nobody did that any more…”"
+ },
+ "lines": [
+  {
+   "id": "omi-01",
+   "who": "narr",
+   "it": "Midori scrive su un foglio azzurro, con la stilografica. Accanto a lei, Ottavio finge di leggere il menù.",
+   "en": "Midori is writing on pale blue paper with a fountain pen. Beside her, Ottavio pretends to read the menu."
+  },
+  {
+   "id": "omi-02",
+   "who": "ottavio",
+   "it": "Scusi la curiosità. Una lettera? Con la penna? Pensavo che non si facesse più.",
+   "en": "Forgive my curiosity. A letter? With a pen? I thought nobody did that any more."
+  },
+  {
+   "id": "omi-03",
+   "who": "midori",
+   "note": "m_letters",
+   "it": "A mia zia, a Tsuruga. Le scrivo a mano ogni mese: lei il telefono non lo usa, e l’inchiostro non si cancella.",
+   "en": "To my aunt, in Tsuruga. I write to her by hand every month: she doesn’t use the phone, and ink can’t be deleted."
+  },
+  {
+   "id": "omi-04",
+   "who": "ottavio",
+   "it": "Bella calligrafia. Ordinata come un orario.",
+   "en": "Beautiful handwriting. As neat as a timetable."
+  },
+  {
+   "id": "omi-05",
+   "who": "midori",
+   "it": "E lei? A chi scrive?",
+   "en": "And you? Who do you write to?"
+  },
+  {
+   "id": "omi-06",
+   "who": "ottavio",
+   "it": "Io compilo registri. Le lettere le scrivono gli altri. Io rispondo.",
+   "en": "I fill in logbooks. Other people write letters. I answer them."
+  },
+  {
+   "id": "omi-07",
+   "who": "ottavio",
+   "note": "o_nowrite",
+   "it": "…Di solito rispondo. Ce n’è una, in Giappone, che aspetta da quasi quarant’anni.",
+   "en": "…Usually I answer. There’s one in Japan that’s been waiting nearly forty years."
+  },
+  {
+   "id": "omi-08",
+   "who": "midori",
+   "it": "Mia zia direbbe che allora non c’è più nessuna fretta. E che quindi si può cominciare.",
+   "en": "My aunt would say there’s no hurry now, then. So you might as well start."
+  },
+  {
+   "id": "omi-09",
+   "who": "ottavio",
+   "it": "Sua zia mi piace. Non la conosco, e mi piace.",
+   "en": "I like your aunt. I’ve never met her, and I like her."
+  },
+  {
+   "id": "omi-10",
+   "who": "narr",
+   "it": "Midori soffia sull’inchiostro per asciugarlo. Ottavio guarda il foglio come si guarda un treno che parte senza di te.",
+   "en": "Midori blows on the ink to dry it. Ottavio watches the page the way you watch a train leave without you."
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/midori-mackerel.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "midori-mackerel",
+ "beat": "midori-2",
+ "budget": 16,
+ "cast": [
+  "midori"
+ ],
+ "join": "mackerel",
+ "lines": [
+  {
+   "id": "mk-01",
+   "who": "narr",
+   "it": "Emi posa davanti a Midori uno sgombro al sale, la pelle che crepita ancora, con il daikon grattugiato a parte.",
+   "en": "Emi sets a salt-grilled mackerel in front of Midori, the skin still crackling, grated daikon on the side."
+  },
+  {
+   "id": "mk-02",
+   "who": "emi",
+   "it": "Una notte fredda. Mi ha detto che sua zia faceva così.",
+   "en": "A cold night. You told me your aunt did this."
+  },
+  {
+   "id": "mk-03",
+   "who": "midori",
+   "it": "…Se lo ricorda.",
+   "en": "…You remembered."
+  },
+  {
+   "id": "mk-04",
+   "who": "narr",
+   "it": "Midori resta ferma un momento, le bacchette sospese. Poi dice [[itadakimasu]], piano, come una preghiera.",
+   "en": "Midori sits still a moment, chopsticks raised. Then she says [[itadakimasu]], softly, like a prayer."
+  },
+  {
+   "id": "mk-05",
+   "who": "midori",
+   "it": "Sa di Tsuruga. Del porto, della cucina di mia zia con i vetri appannati.",
+   "en": "It tastes of Tsuruga. Of the harbour, of my aunt’s kitchen with the fogged-up windows."
+  },
+  {
+   "id": "mk-06",
+   "who": "midori",
+   "it": "Le scrivo ogni mese. A mano, con la stilografica: lei non usa il telefono. Le lettere ci mettono tre settimane.",
+   "en": "I write to her every month. By hand, with a fountain pen: she doesn’t use a phone. Letters take three weeks.",
+   "note": "m_letters"
+  },
+  {
+   "id": "mk-07",
+   "who": "midori",
+   "it": "Nell’ultima le ho scritto che la tesi va bene.",
+   "en": "In the last one I told her the thesis is going well."
+  },
+  {
+   "id": "mk-08",
+   "who": "emi",
+   "style": "thought",
+   "it": "L’ha detto guardando lo sgombro, non me.",
+   "en": "She said it to the mackerel, not to me."
+  },
+  {
+   "id": "mk-09",
+   "who": "emi",
+   "it": "Mia nonna metteva lo sgombro sotto crusca per un anno. La [[heshiko]]. A Wakasa la fanno ancora.",
+   "en": "My grandmother kept mackerel under rice bran for a year. [[heshiko|Heshiko]]. They still make it in Wakasa."
+  },
+  {
+   "id": "mk-10",
+   "who": "midori",
+   "it": "Un anno sotto la crusca. A volte mi sento così.",
+   "en": "A year under the bran. Sometimes that’s how I feel."
+  },
+  {
+   "id": "mk-11",
+   "who": "emi",
+   "it": "E poi diventa la cosa più buona della dispensa.",
+   "en": "And then it becomes the best thing in the pantry."
+  },
+  {
+   "id": "mk-12",
+   "who": "narr",
+   "it": "Midori ride, e per la prima volta da quando è entrata si toglie la sciarpa.",
+   "en": "Midori laughs, and for the first time since she came in she takes off her scarf."
+  }
+ ]
+}

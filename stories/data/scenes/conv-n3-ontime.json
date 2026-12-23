@@ -1,0 +1,158 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-n3-ontime.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-n3-ontime",
+ "overheard": true,
+ "pair": [
+  "ottavio",
+  "midori"
+ ],
+ "beat": "ottavio-2",
+ "budget": 22,
+ "cast": [
+  "ottavio",
+  "midori"
+ ],
+ "teaser": {
+  "it": "“…primavera dell’87. Tre settimane. I loro treni partivano al secondo…”",
+  "en": "“…spring of ’87. Three weeks. Their trains left on the second…”"
+ },
+ "lines": [
+  {
+   "id": "c4-01",
+   "who": "midori",
+   "it": "Lei è stato in Giappone? Ha detto Shinkansen come lo dice mia madre.",
+   "en": "You’ve been to Japan? You said Shinkansen the way my mother says it."
+  },
+  {
+   "id": "c4-02",
+   "who": "ottavio",
+   "it": "Una volta. Primavera dell’ottantasette. Un viaggio del dopolavoro ferroviario: tre settimane.",
+   "en": "Once. Spring of eighty-seven. A trip with the railway workers’ club: three weeks."
+  },
+  {
+   "id": "c4-03",
+   "who": "ottavio",
+   "it": "Era la primavera in cui divisero le loro ferrovie nazionali. Tutti nervosi, tutti in orario lo stesso.",
+   "en": "It was the spring they split up their national railway. Everyone nervous, everyone on time all the same."
+  },
+  {
+   "id": "c4-04",
+   "who": "midori",
+   "it": "Dove è stato?",
+   "en": "Where did you go?"
+  },
+  {
+   "id": "c4-05",
+   "who": "ottavio",
+   "it": "Tokyo, Kyoto. E Fukui, perché il treno per Kanazawa si era rotto. Il solo treno rotto in tre settimane.",
+   "en": "Tokyo, Kyoto. And Fukui, because the train to Kanazawa broke down. The only broken train in three weeks."
+  },
+  {
+   "id": "c4-06",
+   "who": "midori",
+   "it": "Fukui? È vicino a mia zia. Le è piaciuta?",
+   "en": "Fukui? That’s near my aunt’s. Did you like it?"
+  },
+  {
+   "id": "c4-07",
+   "who": "ottavio",
+   "it": "Un dirigente di Fukui mi fece entrare nella sua cabina e mi mostrò il suo quadro. Tutto in orario, al secondo.",
+   "en": "A dispatcher in Fukui let me into his box and showed me his board. Everything on time, to the second.",
+   "note": "o_fukui"
+  },
+  {
+   "id": "c4-08",
+   "who": "ottavio",
+   "it": "Avevo ventiquattro anni. Per poco non piangevo. Davanti a un quadro di comando.",
+   "en": "I was twenty-four. I nearly cried. In front of a signal board."
+  },
+  {
+   "id": "c4-09",
+   "who": "midori",
+   "it": "Non è strano. Io ho pianto per una melodia di sette secondi a Ebisu.",
+   "en": "That isn’t strange. I once cried over a seven-second melody at Ebisu."
+  },
+  {
+   "id": "c4-10",
+   "choice": [
+    {
+     "id": "c4-c1",
+     "it": "Riempigli la [[tokkuri]] e taci.",
+     "en": "Top up his [[tokkuri]] and say nothing.",
+     "tag": {
+      "it": "lui ama il silenzio",
+      "en": "he likes silence"
+     },
+     "set": {
+      "mood": 1
+     },
+     "goto": "quiet"
+    },
+    {
+     "id": "c4-c2",
+     "it": "Racconta che l’izakaya di tua nonna è sulla stessa costa, a Wakasa.",
+     "en": "Tell them your grandmother’s izakaya is on that same coast, in Wakasa.",
+     "tag": {
+      "it": "scoprono qualcosa di te",
+      "en": "they learn about you"
+     },
+     "set": {
+      "flag": {
+       "emi_told_wakasa": true
+      }
+     },
+     "goto": "wakasa"
+    }
+   ]
+  },
+  {
+   "label": "quiet"
+  },
+  {
+   "id": "c4-11",
+   "who": "narr",
+   "it": "Emi versa in silenzio. Ottavio fa un cenno, appena, e continua.",
+   "en": "Emi pours in silence. Ottavio nods, barely, and goes on."
+  },
+  {
+   "id": "c4-12",
+   "who": "ottavio",
+   "it": "Mi diede il suo indirizzo. Io gli diedi il mio. Poi, sa come vanno queste cose.",
+   "en": "He gave me his address. I gave him mine. Then, you know how these things go."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "wakasa"
+  },
+  {
+   "id": "c4-13",
+   "who": "emi",
+   "it": "Mia nonna ha un izakaya a Wakasa, sulla stessa costa. Sei posti. Quei treni li sentivo passare dalla cucina.",
+   "en": "My grandmother has an izakaya in Wakasa, on that same coast. Six seats. I used to hear those trains from the kitchen."
+  },
+  {
+   "id": "c4-14",
+   "who": "ottavio",
+   "it": "Allora forse ci siamo incrociati. Io avevo ventiquattro anni, lei…",
+   "en": "Then maybe we crossed paths. I was twenty-four, you were…"
+  },
+  {
+   "id": "c4-15",
+   "who": "emi",
+   "it": "Non ero ancora nata, Ottavio.",
+   "en": "Not born yet, Ottavio."
+  },
+  {
+   "id": "c4-16",
+   "who": "ottavio",
+   "it": "Appunto. Ci siamo incrociati.",
+   "en": "Exactly. We crossed paths."
+  },
+  {
+   "label": "end"
+  }
+ ]
+}

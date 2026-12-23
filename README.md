@@ -30,6 +30,7 @@ python3 -m http.server 8797 --bind 127.0.0.1
 | `js/main.js` | The page: the afternoon (place, move, turn, sell with a preview; menu and prices; suppliers and stock; crew), the night, the report, the guide, options, saves |
 | `js/i18n.js`, `data/glossary.json` | Every word in Italian and English; the Japanese words, glossed |
 | `js/art.js`, `js/pak.js` | Portraits and icons from the packed bought art, or drawn stand-ins |
+| `stories/`, `js/stories*.js`, `vendor/openizakaya/` | The stories (below): the module made from Izakaya di mezzanotte, the page's side, OpenIzakaya's story layer |
 | `vendor/openinn/` | The engine as WebAssembly, its 3D view (with `cast.js`: each guest their own model, colours and size, from the seed; `crew.js` and `walk.js`: the crew on shift at their stations, carrying trays, walking behind the counter; `game/look.inn` has the casts, palettes and the crew's posts, `models/guests/dress.json` the parts of each model) and three.js (`tools/vendor-openinn.sh`) |
 | `models/` | 3D models (`tools/models.py` builds `models/izakaya/` from the free packs, and the crew's aprons and tray in `models/guests/`) |
 | `sim/` | A Rust crate on the OpenInn checkout next to this repository: a bot plays seasons (`cargo run --release -- season 7 1 2 3`) and the tests |
@@ -40,6 +41,46 @@ python3 -m http.server 8797 --bind 127.0.0.1
 Nagori needs OpenInn's business lines (menus and prices, crew, stock as globals, cold storage,
 placement, `move`, forecasts, occasions, inspections of the place), now on OpenInn's `main`.
 `sh tools/vendor-openinn.sh ../openinn` builds and copies it.
+
+## The stories
+
+Nagori is the same bar as *Izakaya di mezzanotte*, and its regulars bring their stories: Ottavio,
+Midori, Bruno and Rosaria, with the arcs, notes, conversations and scenes Izakaya di mezzanotte
+wrote for them, on top of the management game. OpenInn runs the shop; the story layer of
+[OpenIzakaya](https://github.com/sirmmo/openizakaya) (`vendor/openizakaya/hosts/`, its OpenInn host)
+runs the stories on what the shop does.
+
+* **In play:** a regular's name floats over them. When two regulars (or a regular and a night-shift
+  worker, a student…) sit side by side for a while, an *Overheard* bubble appears over them: click
+  it to listen. Listening costs attention, three times a night, and the night pauses while you
+  read (or not: a switch). A regular whose story is ready that night has 話 over them: pause and
+  click them when it is quiet, or hear it at closing, before the report, or from the report the
+  next morning. The **Notebook** tab (Taccuino) keeps what you heard, joins two notes on one
+  subject into a question (asked from the guest card, when they sit down) or a gesture (a dish on
+  the house), and shows each regular's stage and stories. The guide line points at them.
+* **The calendar:** a Nagori week is a season of seven nights, Izakaya's twelve weeks are Nagori's
+  four (Izakaya week w is Nagori week ⌈w/3⌉): the season is the first week of the stories, endless
+  mode their year. Night 1 is Ottavio's first visit; on night 2 Midori and Ottavio meet, the first
+  conversation overheard.
+* **What reaches the shop** goes through OpenInn commands, so the economy stays OpenInn's: the
+  regulars whose story is ready come that night (`expect`: they pay and review like anyone else;
+  two who must meet come together, the first keeping a seat for the second), and a gesture is a
+  `treat` from the shop's own stock and kitchen. A kept bottle needs the kept-bottle shelf.
+  Listening, notes, questions and scenes stay in the story layer.
+* **Settings** (☰ → Options → Stories): every part has a switch, with the presets Full, Light (no
+  attention limit, no story at closing) and Off. They change at once, without starting over. With
+  the stories **off**, Nagori is exactly the game it was: the shop gets the same commands, and
+  `tests/golden.test.mjs` checks the bot's games against main's fingerprints.
+* **Saves** carry the story layer's own log (`stories: { settings, log }`) beside the shop's
+  commands; a year replays to the same shop and the same stories (`tests/stories.test.mjs`). Saves
+  from before the stories load as they were; their stories start with the next night.
+* **The module:** `stories/`, built by `node tools/stories.mjs` from `../izakaya-di-mezzanotte`
+  (what it adapts is at the top of the tool). `sh tools/vendor-openizakaya.sh ../openizakaya` copies
+  the layer. The page's side is `js/stories.js` (with `js/stories-core.js`, shared with the tests,
+  and `js/stories-i18n.js`); the neighbour rule is the look's `story-neighbours` line.
+* **The writing is © Marco Montanari, all rights reserved** (as in Izakaya di mezzanotte): every
+  file in `stories/` says so (`_licence`). It is not under the code's GPL and is not to be copied
+  out of Nagori and Izakaya di mezzanotte.
 
 ## Export to Foundry
 
@@ -102,20 +143,28 @@ icons. The store page (cover, preview, description) is filled in by hand in the 
 ## Tests
 
 ```sh
-docker run --rm -v $PWD:/w -w /w node:22-slim node --test tests/*.test.mjs    # 18 tests
+docker run --rm -v $PWD:/w -w /w node:22-bookworm node --test tests/*.test.mjs # 33 tests (git for staged.test)
 (cd sim && cargo test --release)                                               # bot seasons, endless, replays
 docker run --rm --network host -v $PWD:/w -v <node_modules with playwright>:/w/node_modules -w /w \
   mcr.microsoft.com/playwright:v1.58.0-noble node tests/play.mjs http://127.0.0.1:8797/ phone it shots
+# tests/play-stories.mjs (same arguments): the first two nights with the stories, screenshots
 ```
+
+`tests/stories.test.mjs` plays a year with the stories on (the bot, and a listener who does
+everything) and replays it from its save; `tests/golden.test.mjs` plays the bot's games with the
+stories off and compares them with main's (`tests/fixtures/golden-main.json`). The Rust sim does not
+know the stories: its output is the same as on main.
 
 ## Credits
 
 - 3D models by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0 (see `models/izakaya/CREDITS.md`).
 - Kenney (kenney.nl): Furniture Kit, Food Kit, Mini Characters, CC0.
 - GuttyKreum: The Japan Collection: Portraits and Icons (bought; packed, not in this repository).
-- three.js (MIT), openachievements (MIT/Apache-2.0), OpenInn and GlassBox (GPL-3.0-or-later).
+- three.js (MIT), openachievements (MIT/Apache-2.0), OpenInn, OpenIzakaya and GlassBox (GPL-3.0-or-later).
+- The stories: the writing of *Izakaya di mezzanotte* by Marco Montanari (all rights reserved).
 - Achievement badges drawn with DotGothic16 (SIL OFL 1.1).
 
 ## Licence
 
-Code: GPL-3.0-or-later. Models made for the game: CC0. Writing: © Marco Montanari.
+Code: GPL-3.0-or-later. Models made for the game: CC0. Writing (the interface's words, and the
+stories in `stories/`, from Izakaya di mezzanotte): © Marco Montanari, all rights reserved.

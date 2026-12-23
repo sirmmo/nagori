@@ -1,0 +1,82 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-bruno-student.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-bruno-student",
+ "overheard": true,
+ "pair": [
+  "bruno",
+  "student"
+ ],
+ "budget": 10,
+ "cast": [
+  "bruno",
+  "student"
+ ],
+ "teaser": {
+  "it": "“…quelli coi filtri, che abbassano tutto uguale…”",
+  "en": "“…the filtered kind, they turn everything down evenly…”"
+ },
+ "lines": [
+  {
+   "id": "brst-01",
+   "who": "student",
+   "it": "Scusi, lei è il fonico di quel locale in Bolognina? L’ho vista dietro il mixer, sabato.",
+   "en": "Sorry, are you the sound guy at that club in the Bolognina? I saw you behind the desk on Saturday."
+  },
+  {
+   "id": "brst-02",
+   "who": "bruno",
+   "it": "Dammi del tu, che sennò mi sento vecchio. Sì, sono io. Ti è piaciuto?",
+   "en": "Call me Bruno, or I’ll feel old. Yes, that’s me. Did you like it?"
+  },
+  {
+   "id": "brst-03",
+   "who": "student",
+   "it": "Una bomba. Io studio musica, voglio fare il fonico. Da dove si comincia?",
+   "en": "It was brilliant. I study music, I want to do sound. Where do you start?"
+  },
+  {
+   "id": "brst-04",
+   "who": "bruno",
+   "it": "Dai tappi. Prima lezione.",
+   "en": "Earplugs. Lesson one."
+  },
+  {
+   "id": "brst-05",
+   "who": "student",
+   "it": "Dai, sul serio.",
+   "en": "Come on, seriously."
+  },
+  {
+   "id": "brst-06",
+   "who": "bruno",
+   "it": "Sul serio. Su misura, coi filtri: abbassano tutto uguale, e la musica resta musica. Costano come tre sabati di birre.",
+   "en": "Seriously. Custom ones, with filters: they turn everything down evenly, and the music stays music. They cost about three Saturdays of beer."
+  },
+  {
+   "id": "brst-07",
+   "who": "student",
+   "it": "E tu li porti?",
+   "en": "And do you wear them?"
+  },
+  {
+   "id": "brst-08",
+   "who": "bruno",
+   "it": "Io? Trent’anni senza. Per questo te lo dico gratis.",
+   "en": "Me? Thirty years without. That’s why I’m telling you for free.",
+   "note": "b_earplugs"
+  },
+  {
+   "id": "brst-09",
+   "who": "narr",
+   "it": "Lo studente ride. Bruno no. Scrive un indirizzo su un tovagliolo e glielo spinge davanti.",
+   "en": "The student laughs. Bruno doesn’t. He writes an address on a napkin and pushes it across."
+  },
+  {
+   "id": "brst-10",
+   "who": "bruno",
+   "it": "Di’ che ti mando io. E fra trent’anni vieni qui a dirmi che avevo ragione. Ad alta voce, mi raccomando.",
+   "en": "Say I sent you. And in thirty years come here and tell me I was right. Loudly, mind."
+  }
+ ]
+}

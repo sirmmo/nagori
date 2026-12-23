@@ -1,0 +1,69 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/letter-w1.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "letter-w1",
+ "budget": 10,
+ "cast": [],
+ "title": {
+  "it": "Il nome",
+  "en": "The name"
+ },
+ "lines": [
+  {
+   "id": "ltr01-01",
+   "who": "narr",
+   "it": "Domenica. Sul banco, tra le ricevute della settimana, una busta azzurra con tre francobolli giapponesi e la calligrafia della nonna.",
+   "en": "Sunday. On the counter, among the week’s receipts, a pale blue envelope with three Japanese stamps and Grandma’s handwriting."
+  },
+  {
+   "id": "ltr01-02",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Cara Emi, la tua lettera è arrivata insieme ai primi sgombri d’autunno. Mi scrivi che l’hai chiamato Nagori.",
+   "en": "Dear Emi, your letter came with the first autumn mackerel. You write that you’ve called it Nagori."
+  },
+  {
+   "id": "ltr01-03",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Il nonno avrebbe riso: dare a un inizio il nome di una fine. Poi avrebbe detto che è il nome giusto.",
+   "en": "Grandpa would have laughed: giving a beginning the name of an ending. Then he’d have said it’s the right name."
+  },
+  {
+   "id": "ltr01-04",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Qui niente di nuovo. Le ginocchia annunciano la pioggia meglio della televisione, e sbagliano meno.",
+   "en": "Nothing new here. My knees forecast the rain better than the television, and they’re wrong less often."
+  },
+  {
+   "id": "ltr01-05",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Il signor Kubo ha novantun anni e ordina ancora il suo bicchiere come se fosse il primo. Ci mette mezz’ora a berlo.",
+   "en": "Mr Kubo is ninety-one and still orders his glass as if it were his first. He takes half an hour to drink it."
+  },
+  {
+   "id": "ltr01-06",
+   "who": "fumiko",
+   "style": "letter",
+   "if": "beat:ottavio-1",
+   "it": "Mi racconti di un ferroviere che voleva il vino bianco. La prima sera dagli quello che chiede. La seconda, quello che gli serve.",
+   "en": "You tell me about a railwayman who wanted white wine. The first night, give him what he asks for. The second, what he needs."
+  },
+  {
+   "id": "ltr01-07",
+   "who": "fumiko",
+   "style": "letter",
+   "it": "Scrivimi di chi torna. Di chi non torna, scrivimi lo stesso. La tua nonna, Fumiko.",
+   "en": "Write and tell me who comes back. Who doesn’t, tell me that too. Your grandmother, Fumiko."
+  },
+  {
+   "id": "ltr01-08",
+   "who": "emi",
+   "style": "thought",
+   "it": "Chi torna. Per ora: un ferroviere, una dottoranda, e la pioggia.",
+   "en": "Who comes back. So far: a railwayman, a PhD student, and the rain."
+  }
+ ]
+}

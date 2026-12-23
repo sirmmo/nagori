@@ -1,0 +1,36 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-6-door.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-6-door",
+ "beat": "ottavio-6",
+ "budget": 5,
+ "cast": [
+  "ottavio"
+ ],
+ "lines": [
+  {
+   "id": "o6d-01",
+   "who": "narr",
+   "it": "Zero e quaranta. Ottavio entra con la giacca delle ferrovie piegata sul braccio e un sacchetto di plastica: dentro, una tazza e un fischietto.",
+   "en": "Twenty to one. Ottavio comes in with his railway jacket folded over his arm and a plastic bag: inside, a mug and a whistle."
+  },
+  {
+   "id": "o6d-02",
+   "who": "ottavio",
+   "it": "Ultimo turno. L’ultimo per Porretta è partito alle zero e dodici, in orario. L’ho fatto partire io.",
+   "en": "Last shift. The last train to Porretta left at twelve past midnight, on time. I sent it off."
+  },
+  {
+   "id": "o6d-03",
+   "who": "ottavio",
+   "it": "Mi hanno regalato una torta e una targa. La torta l’abbiamo mangiata. La targa pesa.",
+   "en": "They gave me a cake and a plaque. We ate the cake. The plaque is heavy."
+  },
+  {
+   "id": "o6d-04",
+   "who": "emi",
+   "it": "[[irasshaimase|Irasshaimase]], Ottavio. Il tre è suo. Da stanotte, a tempo indeterminato.",
+   "en": "[[irasshaimase|Irasshaimase]], Ottavio. Three is yours. As of tonight, it’s a permanent post."
+  }
+ ]
+}

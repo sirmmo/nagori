@@ -1,0 +1,143 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/midori-1-talk.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "midori-1-talk",
+ "beat": "midori-1",
+ "budget": 24,
+ "cast": [
+  "midori"
+ ],
+ "lines": [
+  {
+   "id": "m1t-01",
+   "who": "narr",
+   "it": "Midori soffia sul [[daikon]] e chiude gli occhi al primo morso.",
+   "en": "Midori blows on the [[daikon]] and closes her eyes at the first bite."
+  },
+  {
+   "id": "m1t-02",
+   "who": "midori",
+   "if": "flag:midori_japanese",
+   "it": "Lei è giapponese? Il suo giapponese ha l’accento del mare.",
+   "en": "Are you Japanese? Your Japanese has a seaside accent."
+  },
+  {
+   "id": "m1t-03",
+   "who": "midori",
+   "if": "!flag:midori_japanese",
+   "it": "Questo oden è fatto come si deve. Chi gliel’ha insegnato?",
+   "en": "This oden is done properly. Who taught you?"
+  },
+  {
+   "id": "m1t-04",
+   "who": "emi",
+   "it": "Mia madre è di Wakasa, nella prefettura di Fukui. D’estate stavo nell’[[izakaya]] di mia nonna. Mio padre è di San Donato.",
+   "en": "My mother is from Wakasa, in Fukui prefecture. In summer I stayed at my grandmother’s [[izakaya]]. My father is from San Donato."
+  },
+  {
+   "id": "m1t-05",
+   "who": "midori",
+   "it": "Wakasa! Mia zia vive a Tsuruga. Ci andavo in treno da Kanazawa, due ore guardando il mare.",
+   "en": "Wakasa! My aunt lives in Tsuruga. I used to take the train there from Kanazawa, two hours watching the sea.",
+   "note": "m_aunt"
+  },
+  {
+   "id": "m1t-06",
+   "who": "emi",
+   "it": "Allora lei è di Kanazawa. Che ci fa a Bologna, alle undici e mezza, con tutti quei libri?",
+   "en": "So you’re from Kanazawa. What are you doing in Bologna at half eleven with all those books?"
+  },
+  {
+   "id": "m1t-07",
+   "who": "midori",
+   "it": "Un dottorato in musicologia. Studio le melodie di partenza delle stazioni giapponesi: gli [[hassha|hassha merodī]].",
+   "en": "A PhD in musicology. I study the departure melodies of Japanese stations: the [[hassha|hassha merodī]].",
+   "note": "m_melodies"
+  },
+  {
+   "id": "m1t-08",
+   "who": "midori",
+   "it": "Ogni stazione ha la sua. Sette secondi, poi le porte si chiudono. Tutta una vita di pendolari in sette secondi.",
+   "en": "Every station has its own. Seven seconds, then the doors close. A whole commuting life in seven seconds."
+  },
+  {
+   "id": "m1t-09",
+   "who": "emi",
+   "it": "E a casa? Ci torna spesso?",
+   "en": "And home? Do you go back often?"
+  },
+  {
+   "id": "m1t-10",
+   "who": "midori",
+   "it": "Sono tre anni che non torno. Prima la borsa di studio, poi… poi sono passati tre anni.",
+   "en": "I haven’t been back in three years. First the grant, then… then three years went by.",
+   "note": "m_kanazawa"
+  },
+  {
+   "id": "m1t-11",
+   "who": "midori",
+   "it": "Le notti fredde, a Tsuruga, la zia mi grigliava lo sgombro. Diceva che tiene caldo dalle ossa.",
+   "en": "On cold nights in Tsuruga, my aunt would grill mackerel for me. She said it warms you from the bones.",
+   "note": "m_saba"
+  },
+  {
+   "id": "m1t-12",
+   "who": "emi",
+   "style": "thought",
+   "it": "Lo sgombro. La nonna Fumiko diceva la stessa cosa.",
+   "en": "Mackerel. Grandma Fumiko used to say the same thing."
+  },
+  {
+   "id": "m1t-13",
+   "who": "midori",
+   "it": "Scusi. Parlo troppo. Di solito non parlo proprio.",
+   "en": "Sorry. I’m talking too much. Usually I don’t talk at all."
+  },
+  {
+   "id": "m1t-14",
+   "choice": [
+    {
+     "id": "m1t-c1",
+     "it": "“Qui si parla quanto si vuole. Anche niente.”",
+     "en": "“Here you talk as much as you like. Or not at all.”",
+     "tag": {
+      "it": "le piace il silenzio",
+      "en": "she likes silence"
+     },
+     "set": {
+      "mood": 1
+     },
+     "goto": "end"
+    },
+    {
+     "id": "m1t-c2",
+     "it": "“Mi racconti una melodia. Quella di Tsuruga.”",
+     "en": "“Tell me one of the melodies. Tsuruga’s.”",
+     "tag": {
+      "it": "la fa sorridere",
+      "en": "it makes her smile"
+     },
+     "set": {
+      "mood": 1,
+      "flag": {
+       "midori_hummed": true
+      }
+     },
+     "goto": "hum"
+    }
+   ]
+  },
+  {
+   "label": "hum"
+  },
+  {
+   "id": "m1t-15",
+   "who": "narr",
+   "it": "Midori canticchia sette note, piano, battendo il tempo con le bacchette sul bordo della ciotola. Poi ride, imbarazzata.",
+   "en": "Midori hums seven notes, softly, tapping time with her chopsticks on the rim of the bowl. Then she laughs, embarrassed."
+  },
+  {
+   "label": "end"
+  }
+ ]
+}

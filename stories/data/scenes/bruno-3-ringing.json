@@ -1,0 +1,233 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/bruno-3-ringing.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "bruno-3-ringing",
+ "beat": "bruno-3",
+ "budget": 28,
+ "cast": [
+  "bruno"
+ ],
+ "join": "hearing",
+ "lines": [
+  {
+   "id": "bru3-01",
+   "who": "narr",
+   "it": "Bruno gira la birra sul sottobicchiere, piano, come una manopola.",
+   "en": "Bruno turns his beer on its coaster, slowly, like a knob."
+  },
+  {
+   "id": "bru3-02",
+   "who": "emi",
+   "it": "Bruno. L’altra sera, con Midori. Le note alte.",
+   "en": "Bruno. The other night, with Midori. The high notes."
+  },
+  {
+   "id": "bru3-03",
+   "who": "bruno",
+   "it": "Cosa?",
+   "en": "What?"
+  },
+  {
+   "id": "bru3-04",
+   "who": "bruno",
+   "it": "…Scherzo. Questa l’ho sentita. Purtroppo.",
+   "en": "…Joking. That one I heard. Unfortunately."
+  },
+  {
+   "id": "bru3-05",
+   "who": "bruno",
+   "it": "È cominciato col fischio dopo i concerti. Ce l’hanno tutti, la mattina passa. Poi una mattina non è passato.",
+   "en": "It started with the whistle after gigs. Everyone gets it; it’s gone by morning. Then one morning it wasn’t."
+  },
+  {
+   "id": "bru3-06",
+   "who": "bruno",
+   "it": "Da tre anni ho un fischio fisso, qui. Una nota sola, acuta, che non smette mai. Nel silenzio è più forte.",
+   "en": "For three years I’ve had a constant whistle, here. One note, high, that never stops. In silence it’s louder.",
+   "note": "b_tinnitus"
+  },
+  {
+   "id": "bru3-07",
+   "who": "bruno",
+   "it": "Per questo vengo qui: la tua pentola borbotta e me lo copre. Anche per il pollo, va be’.",
+   "en": "That’s why I come here: your pot mutters and covers it. And for the chicken, all right."
+  },
+  {
+   "id": "bru3-08",
+   "who": "bruno",
+   "it": "Il medico di base mi ha mandato dall’otorino. L’audiometria me l’hanno fissata due volte. Due volte non ci sono andato.",
+   "en": "My GP sent me to an ear specialist. They’ve booked me a hearing test twice. Twice I didn’t go."
+  },
+  {
+   "id": "bru3-09",
+   "who": "bruno",
+   "it": "Perché so cosa mi dicono. Apparecchi acustici. A quarantacinque anni. Come mio nonno, che li spegneva quando parlava la nonna.",
+   "en": "Because I know what they’ll say. Hearing aids. At forty-five. Like my grandad, who switched his off whenever Grandma talked."
+  },
+  {
+   "id": "bru3-10",
+   "who": "bruno",
+   "it": "E un fonico che non sente gli acuti cos’è? Un cuoco senza naso. Gli acuti ormai li guardo sul meter: li vedo, non li sento.",
+   "en": "And what’s a sound engineer who can’t hear the highs? A cook with no nose. I watch the highs on the meter now: I see them, I don’t hear them."
+  },
+  {
+   "id": "bru3-11",
+   "who": "bruno",
+   "if": "flag:bruno_volume=face",
+   "it": "Tu mi parli sempre guardandomi in faccia. Te ne sei accorta prima tu che io.",
+   "en": "You always face me when you talk. You noticed before I did."
+  },
+  {
+   "id": "bru3-12",
+   "who": "bruno",
+   "if": "flag:bruno_volume=pad",
+   "it": "Il foglietto della prima sera ce l’ho ancora nel portafoglio. «[[karaage|Karaage]] = pollo fritto.» Il mio primo sottotitolo.",
+   "en": "The slip from the first night is still in my wallet. “[[karaage|Karaage]] = fried chicken.” My first subtitle."
+  },
+  {
+   "id": "bru3-13",
+   "who": "bruno",
+   "if": "flag:bruno_volume=loud",
+   "it": "Tu sei l’unica che non mi chiede di abbassare la voce. Alzi la tua.",
+   "en": "You’re the only one who never asks me to keep my voice down. You raise yours."
+  },
+  {
+   "id": "bru3-14",
+   "who": "emi",
+   "style": "thought",
+   "it": "Parla forte perché la sua voce, almeno, la sente ancora.",
+   "en": "He talks loud because his own voice, at least, he can still hear."
+  },
+  {
+   "id": "bru3-15",
+   "choice": [
+    {
+     "id": "bru3-c1",
+     "it": "“Prenota adesso. Davanti a me.”",
+     "en": "“Book it now. In front of me.”",
+     "tag": {
+      "it": "prenota il test",
+      "en": "he books the test"
+     },
+     "set": {
+      "flag": {
+       "bruno_test": "booked"
+      }
+     },
+     "goto": "now"
+    },
+    {
+     "id": "bru3-c2",
+     "it": "Raccontagli dell’apparecchio della nonna Fumiko.",
+     "en": "Tell him about Grandma Fumiko’s hearing aid.",
+     "tag": {
+      "it": "ci ride sopra, e prenota",
+      "en": "he laughs, and books it"
+     },
+     "set": {
+      "flag": {
+       "bruno_test": "booked"
+      },
+      "mood": 1
+     },
+     "goto": "fumiko"
+    },
+    {
+     "id": "bru3-c3",
+     "it": "Non dire niente. Lascia borbottare la pentola.",
+     "en": "Say nothing. Let the pot mutter.",
+     "tag": {
+      "it": "deciderà lui, coi suoi tempi",
+      "en": "he’ll decide in his own time"
+     },
+     "set": {
+      "flag": {
+       "bruno_test": "later"
+      }
+     },
+     "goto": "quiet"
+    }
+   ]
+  },
+  {
+   "label": "now"
+  },
+  {
+   "id": "bru3-16",
+   "who": "narr",
+   "it": "Bruno tira fuori il telefono. Alle due di notte il centro prenotazioni è chiuso: mette una sveglia alle otto e la chiama «ORECCHIE».",
+   "en": "Bruno takes out his phone. At two in the morning the booking line is closed: he sets an alarm for eight and names it “EARS”."
+  },
+  {
+   "id": "bru3-17",
+   "who": "bruno",
+   "it": "La prossima volta me lo chiedi. Davanti a tutti, ad alta voce: così lo sento.",
+   "en": "Next time, you ask me. In front of everyone, out loud: that way I’ll hear it."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "fumiko"
+  },
+  {
+   "id": "bru3-18",
+   "who": "emi",
+   "it": "La nonna Fumiko porta l’apparecchio da dieci anni. Dice che adesso sente solo le ordinazioni. Il resto lo spegne.",
+   "en": "Grandma Fumiko has worn a hearing aid for ten years. She says now she only hears the orders. The rest she switches off."
+  },
+  {
+   "id": "bru3-19",
+   "who": "bruno",
+   "it": "Una donna saggia. Va bene: prenoto. Ma lo faccio per tua nonna, non per me.",
+   "en": "A wise woman. All right: I’ll book it. But I’m doing it for your grandmother, not for me."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "quiet"
+  },
+  {
+   "id": "bru3-20",
+   "who": "narr",
+   "it": "Emi solleva il coperchio. Il vapore sale, il brodo borbotta più forte. Bruno chiude gli occhi.",
+   "en": "Emi lifts the lid. The steam rises, the broth mutters louder. Bruno closes his eyes."
+  },
+  {
+   "id": "bru3-21",
+   "who": "bruno",
+   "it": "Grazie. Lo so cosa devo fare. Dopo l’estate: d’estate ci sono le piazze, si lavora troppo.",
+   "en": "Thanks. I know what I have to do. After the summer: in summer there are the open-air shows, too much work."
+  },
+  {
+   "id": "bru3-22",
+   "who": "emi",
+   "style": "thought",
+   "it": "Dopo l’estate. Fuori è inverno. Tutti hanno un’estate, davanti.",
+   "en": "After the summer. Outside it’s winter. Everyone has a summer ahead of them."
+  },
+  {
+   "label": "end"
+  },
+  {
+   "id": "bru3-23",
+   "who": "bruno",
+   "it": "Senti, la birra non si tiene. Mi tieni una bottiglia di [[shochu]]? Da bere [[oyuwari]], con l’acqua calda, come i vecchi.",
+   "en": "Listen, beer won’t keep. Will you keep me a bottle of [[shochu]]? To drink [[oyuwari]], with hot water, like the old boys."
+  },
+  {
+   "id": "bru3-24",
+   "who": "bruno",
+   "it": "E sul cartellino scrivi il nome. Grande. Le orecchie vanno, ma gli occhi per ora tengono.",
+   "en": "And write my name on the tag. Big. The ears are going, but the eyes are holding up for now."
+  },
+  {
+   "id": "bru3-25",
+   "who": "emi",
+   "style": "thought",
+   "it": "Bruno Galletti. Lo scrivo grande, col pennarello rosso.",
+   "en": "Bruno Galletti. I write it big, in red marker."
+  }
+ ]
+}

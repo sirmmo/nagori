@@ -1,0 +1,70 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/conv-rosaria-rider.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "conv-rosaria-rider",
+ "overheard": true,
+ "pair": [
+  "rosaria",
+  "rider"
+ ],
+ "budget": 9,
+ "cast": [
+  "rosaria",
+  "rider"
+ ],
+ "teaser": {
+  "it": "“…con le chiavi in una scatoletta col codice…”",
+  "en": "“…with the keys in a little box with a code…”"
+ },
+ "lines": [
+  {
+   "id": "rosar-01",
+   "who": "rosaria",
+   "it": "Tu che giri tutta la notte: li conosci, quegli appartamenti per turisti? Con le chiavi in una scatoletta col codice?",
+   "en": "You’re out all night: do you know those holiday flats? With the keys in a little box with a code?"
+  },
+  {
+   "id": "rosar-02",
+   "who": "rider",
+   "it": "Ci consegno tutte le sere. Pizza alle due, sushi alle tre. Mai la stessa faccia due volte.",
+   "en": "I deliver to them every night. Pizza at two, sushi at three. Never the same face twice."
+  },
+  {
+   "id": "rosar-03",
+   "who": "rosaria",
+   "it": "E com’è, la gente?",
+   "en": "And what are the people like?"
+  },
+  {
+   "id": "rosar-04",
+   "who": "rider",
+   "it": "Stanca. Contenta. Si perdono sotto i portici e li chiamo io per dirgli dov’è il portone. Mia cugina lì fa le pulizie, il sabato.",
+   "en": "Tired. Happy. They get lost under the porticoes and I ring to tell them where the door is. My cousin cleans those flats on Saturdays."
+  },
+  {
+   "id": "rosar-05",
+   "who": "rosaria",
+   "it": "Quindi non sono mostri.",
+   "en": "So they’re not monsters."
+  },
+  {
+   "id": "rosar-06",
+   "who": "rider",
+   "it": "Sono clienti. Lasciano cinque stelle e ripartono. Nessuno sa come mi chiamo.",
+   "en": "They’re customers. They leave five stars and move on. Nobody knows my name."
+  },
+  {
+   "id": "rosar-07",
+   "who": "rosaria",
+   "it": "Ecco. Il guaio non sono le valigie. È che nessuno resta abbastanza da sapere come ti chiami.",
+   "en": "There. The trouble isn’t the suitcases. It’s that nobody stays long enough to learn your name.",
+   "note": "r_stay"
+  },
+  {
+   "id": "rosar-08",
+   "who": "narr",
+   "it": "Il rider annuisce con la bocca piena. Fuori, sotto il portico, passa una valigia sola, rumorosa come un tram.",
+   "en": "The rider nods, his mouth full. Outside, under the portico, a lone suitcase rolls by, loud as a tram."
+  }
+ ]
+}

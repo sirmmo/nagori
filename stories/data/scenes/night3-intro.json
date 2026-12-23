@@ -1,0 +1,46 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/night3-intro.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "night3-intro",
+ "budget": 9,
+ "cast": [
+  "emi"
+ ],
+ "lines": [
+  {
+   "id": "n3i-01",
+   "who": "narr",
+   "it": "Venerdì. Piove forte, sei gradi. Sul tagliere ci sono gli sgombri dell’Adriatico, presi stamattina al mercato.",
+   "en": "Friday. Heavy rain, six degrees. On the board lie this morning’s Adriatic mackerel, bought at the market."
+  },
+  {
+   "id": "n3i-02",
+   "who": "emi",
+   "style": "thought",
+   "it": "Ogni volta che salo uno sgombro sento le mani della nonna.",
+   "en": "Every time I salt a mackerel I feel Grandma’s hands."
+  },
+  {
+   "id": "n3i-03",
+   "who": "fumiko",
+   "style": "memory",
+   "it": "“Sale, crusca di riso, e un anno di pazienza. La [[heshiko]] non si fa: si aspetta.”",
+   "en": "“Salt, rice bran, and a year of patience. You don’t make [[heshiko]]: you wait for it.”",
+   "note": "e_heshiko"
+  },
+  {
+   "id": "n3i-04",
+   "who": "emi",
+   "style": "thought",
+   "it": "Da Wakasa lo sgombro salato andava a piedi fino a Kyoto: il [[sabakaido|Saba Kaidō]], la strada dello sgombro.",
+   "en": "From Wakasa, salted mackerel went to Kyoto on foot: the [[sabakaido|Saba Kaidō]], the mackerel road."
+  },
+  {
+   "id": "n3i-05",
+   "who": "emi",
+   "style": "thought",
+   "it": "Da Cesenatico a via del Pratello è più corta.",
+   "en": "From Cesenatico to Via del Pratello it’s a shorter road."
+  }
+ ]
+}

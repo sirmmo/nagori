@@ -1,0 +1,39 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/ottavio-4-bill.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "ottavio-4-bill",
+ "beat": "ottavio-4",
+ "budget": 5,
+ "cast": [
+  "ottavio"
+ ],
+ "lines": [
+  {
+   "id": "o4b-01",
+   "who": "ottavio",
+   "if": "flag:ottavio_board=tea",
+   "it": "Il tè marrone. Non lo dica a nessuno, ma la prossima volta lo prendo prima.",
+   "en": "The brown tea. Don’t tell anyone, but next time I’ll have it first."
+  },
+  {
+   "id": "o4b-02",
+   "who": "ottavio",
+   "if": "flag:ottavio_board=slow",
+   "it": "Grazie per la marcia a vista. Arrivo a casa in orario.",
+   "en": "Thanks for the caution signal. I’ll get home on time."
+  },
+  {
+   "id": "o4b-03",
+   "who": "ottavio",
+   "if": "flag:ottavio_board=tease",
+   "it": "Un gatto. Domani lo dico al ragazzo. Non capirà.",
+   "en": "A cat. I’ll tell the lad tomorrow. He won’t get it."
+  },
+  {
+   "id": "o4b-04",
+   "who": "narr",
+   "it": "Si rimette la giacca. Sulla porta si ferma e la liscia con la mano, due volte, come per scusarsi con lei.",
+   "en": "He puts his jacket back on. At the door he stops and smooths it with his hand, twice, as if apologising to it."
+  }
+ ]
+}

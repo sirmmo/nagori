@@ -1,0 +1,518 @@
+{
+ "_about": "Rosaria: a regular of Nagori's (Izakaya di mezzanotte's rosaria.json, the week windows on Nagori's calendar).",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "rosaria",
+ "person": {
+  "kind": "regular",
+  "sprite": "FemaleElder",
+  "recolor": [
+   [
+    "#c0344b",
+    "#8a6a4a"
+   ],
+   [
+    "#942741",
+    "#6a4e36"
+   ],
+   [
+    "#5a1531",
+    "#3e2c1e"
+   ]
+  ],
+  "portrait": {
+   "kind": "image",
+   "name": "portrait/rosaria",
+   "sprite": "FemaleElder",
+   "recolor": [
+    [
+     "#c92246",
+     "#8a6a4a"
+    ],
+    [
+     "#501b28",
+     "#3e2c1e"
+    ]
+   ]
+  },
+  "standin": {
+   "skin": "#ecc9a8",
+   "hair": "#d8d4cf",
+   "coat": "#5b4a6b",
+   "band": "#3f7a52"
+  },
+  "name": {
+   "it": "Rosaria",
+   "en": "Rosaria"
+  },
+  "full": {
+   "it": "Rosaria Bertelli",
+   "en": "Rosaria Bertelli"
+  },
+  "role": {
+   "it": "segretaria scolastica in pensione, sorella di Gino, 70 anni",
+   "en": "retired school secretary, Gino’s sister, 70"
+  },
+  "topics": [
+   "sleep",
+   "family",
+   "city",
+   "food",
+   "retirement"
+  ],
+  "traits": [],
+  "seat": 1,
+  "patience": 3,
+  "drink": "amazake",
+  "likes": {
+   "items": [
+    "oden",
+    "agedashi",
+    "ochazuke"
+   ],
+   "tags": [
+    "warming",
+    "comfort"
+   ],
+   "temp": "nurukan"
+  },
+  "dislikes": {
+   "items": [
+    "hiyayakko"
+   ],
+   "tags": [
+    "cooling"
+   ]
+  },
+  "likesText": {
+   "it": "i brodi, le cose calde, la sedia verde",
+   "en": "broths, hot food, the green chair"
+  },
+  "dislikesText": {
+   "it": "le cose fredde, a quest’ora",
+   "en": "cold food, at this hour"
+  },
+  "barks": {
+   "hello": [
+    {
+     "id": "b-ro-hello1",
+     "it": "Buonasera. Si fa per dire: sono le due.",
+     "en": "Good evening. So to speak: it’s two o’clock."
+    },
+    {
+     "id": "b-ro-hello2",
+     "it": "Eccomi. Il soffitto, stanotte, era particolarmente noioso.",
+     "en": "Here I am. The ceiling was especially dull tonight."
+    },
+    {
+     "id": "b-ro-hello3",
+     "it": "Il solito posto, il solito spiffero, la solita me.",
+     "en": "Same seat, same draught, same old me."
+    },
+    {
+     "id": "b-ro-hello4",
+     "it": "Passavo davanti al portone e la luce era accesa. Non ho resistito.",
+     "en": "I was passing the door and the light was on. I couldn’t resist."
+    }
+   ],
+   "good": [
+    {
+     "id": "b-ro-good1",
+     "it": "Questo lo approverebbe anche mia madre. Con fatica.",
+     "en": "Even my mother would approve of this. Grudgingly."
+    },
+    {
+     "id": "b-ro-good2",
+     "it": "Buono. Scalda fin giù, come si deve.",
+     "en": "Good. Warms you all the way down, as it should."
+    },
+    {
+     "id": "b-ro-good3",
+     "it": "Gino non ci sarebbe arrivato. Domenica glielo dico.",
+     "en": "Gino would never have managed this. I’ll tell him on Sunday."
+    }
+   ],
+   "ok": [
+    {
+     "id": "b-ro-ok1",
+     "it": "Si mangia. Alla mia età è già un complimento.",
+     "en": "It’s edible. At my age that’s a compliment."
+    },
+    {
+     "id": "b-ro-ok2",
+     "it": "Va bene. Non mi cambia la notte, ma va bene.",
+     "en": "Fine. It won’t change my night, but it’s fine."
+    }
+   ],
+   "bad": [
+    {
+     "id": "b-ro-bad1",
+     "it": "Mah. Questo lo segno a matita, non a penna.",
+     "en": "Hm. I’ll note this one in pencil, not ink."
+    }
+   ],
+   "wait": [
+    {
+     "id": "b-ro-wait1",
+     "it": "Ho tutta la notte, cara. Non tutta la vita.",
+     "en": "I’ve got all night, dear. Not all my life."
+    },
+    {
+     "id": "b-ro-wait2",
+     "it": "Ai miei tempi, a quest’ora, il brodo era già in tavola.",
+     "en": "In my day the broth was on the table by now."
+    }
+   ],
+   "temp": [
+    {
+     "id": "b-ro-temp1",
+     "it": "Tiepido. Come il latte che mi scaldava la mamma.",
+     "en": "Lukewarm. Like the milk Mum used to warm for me."
+    }
+   ],
+   "tempoff": [
+    {
+     "id": "b-ro-temp2",
+     "it": "Troppo caldo. Mi vuole sveglia anche domani?",
+     "en": "Too hot. Do you want me up tomorrow night as well?"
+    }
+   ],
+   "dislike": [
+    {
+     "id": "b-ro-dis1",
+     "it": "Roba fredda alle due di notte. Neanche in agosto.",
+     "en": "Cold food at two in the morning. Not even in August."
+    }
+   ],
+   "cold": [
+    {
+     "id": "b-ro-cold1",
+     "it": "Si è raffreddato mentre parlavo. Colpa mia, lo so: parlo.",
+     "en": "It went cold while I was talking. My fault, I know: I talk."
+    }
+   ],
+   "soldout": [
+    {
+     "id": "b-ro-sold1",
+     "it": "Finito? Anche da Gino finiva tutto. Mi dia quello che c’è: qualcosa c’è sempre.",
+     "en": "All gone? Things ran out at Gino’s too. Give me what there is: there’s always something."
+    }
+   ]
+  }
+ },
+ "subjects": {
+  "building": {
+   "it": "il palazzo",
+   "en": "the building"
+  },
+  "broth": {
+   "it": "il brodo",
+   "en": "broth"
+  }
+ },
+ "notes": [
+  {
+   "id": "r_chair",
+   "about": "rosaria",
+   "subject": "osteria",
+   "it": "Rosaria cerca la sedia verde dove Gino metteva chi aveva freddo.",
+   "en": "Rosaria asks after the green chair where Gino sat people who were cold."
+  },
+  {
+   "id": "r_broth",
+   "about": "rosaria",
+   "subject": "broth",
+   "it": "Alle due di notte Gino faceva i tortellini in brodo per chi usciva dal turno.",
+   "en": "At two in the morning Gino made tortellini in brodo for people coming off shift."
+  },
+  {
+   "id": "r_sleep",
+   "about": "rosaria",
+   "subject": "sleep",
+   "it": "Rosaria dorme male da quando è morto il marito: “il letto è troppo grande”.",
+   "en": "Rosaria has slept badly since her husband died: “the bed’s too big”."
+  },
+  {
+   "id": "r_owner",
+   "about": "rosaria",
+   "subject": "building",
+   "it": "Rosaria e Gino hanno ereditato dal padre i muri di Nagori.",
+   "en": "Rosaria and Gino inherited Nagori’s building from their father."
+  },
+  {
+   "id": "r_sell",
+   "about": "rosaria",
+   "subject": "building",
+   "it": "Gino vuole vendere il palazzo a una società che fa appartamenti per turisti.",
+   "en": "Gino wants to sell the building to a company that makes holiday flats."
+  },
+  {
+   "id": "r_nap",
+   "about": "rosaria",
+   "subject": "sleep",
+   "it": "A lume di candela, Rosaria ha dormito venti minuti al banco.",
+   "en": "By candlelight, Rosaria slept for twenty minutes at the counter."
+  },
+  {
+   "id": "r_tortellini",
+   "about": "rosaria",
+   "subject": "broth",
+   "it": "Nessuno fa più a Rosaria i tortellini in brodo di Gino.",
+   "en": "Nobody makes Rosaria Gino’s tortellini in brodo any more."
+  },
+  {
+   "id": "r_stay",
+   "about": "rosaria",
+   "subject": "building",
+   "it": "Per Rosaria il guaio non sono i turisti: è che nessuno resta.",
+   "en": "For Rosaria the trouble isn’t the tourists: it’s that nobody stays."
+  }
+ ],
+ "joins": [
+  {
+   "id": "building",
+   "notes": [
+    "r_owner",
+    "r_sell"
+   ],
+   "kind": "question",
+   "who": "rosaria",
+   "stage": "kaomishiri",
+   "scene": "rosaria-3-building",
+   "it": "Chiedi a Rosaria del palazzo.",
+   "en": "Ask Rosaria about the building.",
+   "short": {
+    "it": "Chiedile del palazzo",
+    "en": "Ask about the building"
+   }
+  },
+  {
+   "id": "tortellini",
+   "notes": [
+    "r_broth",
+    "r_tortellini"
+   ],
+   "kind": "gesture",
+   "who": "rosaria",
+   "item": "tortellini_dashi",
+   "scene": "rosaria-5-broth",
+   "it": "Servi a Rosaria i tortellini, in un brodo tuo.",
+   "en": "Serve Rosaria tortellini, in a broth of your own.",
+   "short": {
+    "it": "Falle i tortellini",
+    "en": "Make her tortellini"
+   }
+  }
+ ],
+ "glossary": {},
+ "arc": {
+  "days": [
+   "wed",
+   "sat"
+  ],
+  "from": 1,
+  "at": [
+   110,
+   150
+  ],
+  "beats": [
+   {
+    "n": 1,
+    "id": "rosaria-1",
+    "title": {
+     "it": "La sedia verde",
+     "en": "The green chair"
+    },
+    "summary": {
+     "it": "Alle due di notte chiede un brodo e la sedia di Gino. È sua sorella.",
+     "en": "At two in the morning she asks for a broth and Gino’s chair. She’s his sister."
+    },
+    "weeks": [
+     1,
+     1
+    ],
+    "needs": [
+     "night:>=4"
+    ],
+    "visit": {
+     "greet": "rosaria-1-door",
+     "order": "rosaria-1-order",
+     "served": "rosaria-1-served",
+     "bill": "rosaria-1-bill",
+     "wants": [
+      "oden"
+     ]
+    },
+    "main": "rosaria-1-order"
+   },
+   {
+    "n": 2,
+    "id": "rosaria-2",
+    "title": {
+     "it": "Vecchi clienti",
+     "en": "Old regulars"
+    },
+    "summary": {
+     "it": "Lei e Ottavio si riconoscono da Gino. E Gino vuole vendere.",
+     "en": "She and Ottavio know each other from Gino’s. And Gino wants to sell."
+    },
+    "weeks": [
+     1,
+     2
+    ],
+    "needs": [],
+    "with": "ottavio",
+    "visit": {
+     "conversation": "conv-rosaria-ottavio"
+    },
+    "main": "conv-rosaria-ottavio"
+   },
+   {
+    "n": 3,
+    "id": "rosaria-3",
+    "title": {
+     "it": "Il palazzo",
+     "en": "The building"
+    },
+    "summary": {
+     "it": "Metà dei muri di Nagori è sua. L’altra metà Gino la vuole vendere.",
+     "en": "Half of Nagori’s walls are hers. Gino wants to sell the other half."
+    },
+    "weeks": [
+     2,
+     3
+    ],
+    "needs": [
+     "join:building"
+    ],
+    "visit": {
+     "question": "building"
+    },
+    "main": "rosaria-3-building"
+   },
+   {
+    "n": 4,
+    "id": "rosaria-4",
+    "title": {
+     "it": "Al buio",
+     "en": "In the dark"
+    },
+    "summary": {
+     "it": "A lume di candela racconta l’osteria del ’73, e si addormenta al banco.",
+     "en": "By candlelight she tells of the osteria in ’73, and falls asleep at the counter."
+    },
+    "weeks": [
+     2,
+     3
+    ],
+    "needs": [],
+    "events": [
+     "blackout"
+    ],
+    "visit": {
+     "served": "rosaria-4-dark",
+     "wants": [
+      "oden"
+     ]
+    },
+    "main": "rosaria-4-dark"
+   },
+   {
+    "n": 5,
+    "id": "rosaria-5",
+    "title": {
+     "it": "Il brodo",
+     "en": "The broth"
+    },
+    "summary": {
+     "it": "Tortellini nel brodo sbagliato, e una telefonata a Gino alle due di notte.",
+     "en": "Tortellini in the wrong broth, and a call to Gino at two in the morning."
+    },
+    "weeks": [
+     3,
+     4
+    ],
+    "needs": [
+     "join:tortellini"
+    ],
+    "visit": {
+     "gesture": "tortellini"
+    },
+    "main": "rosaria-5-broth"
+   },
+   {
+    "n": 6,
+    "id": "rosaria-6",
+    "title": {
+     "it": "Il contratto",
+     "en": "The lease"
+    },
+    "summary": {
+     "it": "Luglio: cosa ne sarà dei muri di Nagori.",
+     "en": "July: what becomes of Nagori’s walls."
+    },
+    "weeks": [
+     4,
+     4
+    ],
+    "needs": [],
+    "visit": {
+     "served": "rosaria-6-lease"
+    },
+    "main": "rosaria-6-lease"
+   }
+  ],
+  "resolved": [
+   "used:tortellini",
+   "beat:rosaria-4"
+  ]
+ },
+ "conversations": [
+  {
+   "id": "conv-rosaria-nurse",
+   "weeks": [
+    1,
+    3
+   ],
+   "needs": []
+  },
+  {
+   "id": "conv-rosaria-student",
+   "weeks": [
+    2,
+    4
+   ],
+   "needs": []
+  },
+  {
+   "id": "conv-rosaria-rider",
+   "weeks": [
+    2,
+    4
+   ],
+   "needs": [
+    "note:r_sell"
+   ]
+  }
+ ],
+ "postcards": {
+  "resolved": {
+   "it": "Cara Emi, le scrivo dal letto, alle dieci di sera, e mi vergogno un po’: tra poco dormo. Gino dice che sei anni più sei sono tanti; gli ho detto che li conto io, come sempre. Sabato vengo lo stesso, per vizio. Rosaria Bertelli (con due elle).",
+   "en": "Dear Emi, I’m writing from bed at ten in the evening, and I’m a little ashamed: I’ll be asleep soon. Gino says six years plus six is a long time; I told him I’ll do the counting, as always. I’ll still come on Saturday, out of habit. Rosaria Bertelli (two l’s)."
+  },
+  "open": {
+   "it": "Cara Emi, Gino ancora non decide: dice che a Cesenatico il tempo passa più piano, e la prende come una scusa. Io intanto ho comprato un materasso nuovo, quello della radio. Mercoledì alle due sono lì, al posto uno: mi tenga il brodo caldo e la sedia ferma. R. B.",
+   "en": "Dear Emi, Gino still hasn’t decided: he says time passes slower in Cesenatico, and takes it as an excuse. Meanwhile I’ve bought a new mattress, the one off the radio. Wednesday at two I’ll be there, seat one: keep the broth hot and the chair still. R. B."
+  },
+  "drifted": {
+   "it": "Cara signora del brodo giapponese, sono a Cesenatico da Gino, per l’estate. Qui il mare fa un rumore che mi addormenta come una bambina, e a settant’anni mi vergogno un po’ a dirlo. Mio fratello la saluta. Rosaria Bertelli.",
+   "en": "Dear lady of the Japanese broth, I’m at Gino’s in Cesenatico for the summer. The sea here makes a noise that sends me off like a child, and at seventy I’m a little ashamed to say so. My brother sends his regards. Rosaria Bertelli."
+  }
+ },
+ "bottle": {
+  "item": "pignoletto",
+  "label": {
+   "it": "Rosaria Bertelli — Pignoletto. Un dito, il sabato.",
+   "en": "Rosaria Bertelli — Pignoletto. One finger, on Saturdays."
+  }
+ }
+}

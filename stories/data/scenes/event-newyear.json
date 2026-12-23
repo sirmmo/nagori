@@ -1,0 +1,56 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/event-newyear.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "event-newyear",
+ "budget": 7,
+ "cast": [
+  "emi"
+ ],
+ "lines": [
+  {
+   "id": "ev-ny-01",
+   "who": "narr",
+   "it": "San Silvestro. Zero gradi, cielo pulito. Sul Pratello scoppiano i primi botti, in anticipo come sempre.",
+   "en": "New Year’s Eve. Zero degrees, a clear sky. The first bangers go off over the Pratello, early as always."
+  },
+  {
+   "id": "ev-ny-02",
+   "who": "narr",
+   "it": "In piazza, a mezzanotte, bruceranno il Vecchione, il fantoccio dell’anno che se ne va. Qui si fa più piano.",
+   "en": "In the square at midnight they’ll burn the Vecchione, the big puppet of the year that’s leaving. Here, things are quieter."
+  },
+  {
+   "id": "ev-ny-03",
+   "who": "emi",
+   "it": "Stanotte si chiude alle tre come sempre. Ma a mezzanotte c’è la [[toshikoshisoba|toshikoshi soba]]. Per tutti.",
+   "en": "Tonight we close at three as usual. But at midnight there’s [[toshikoshisoba|toshikoshi soba]]. For everyone."
+  },
+  {
+   "id": "ev-ny-04",
+   "who": "emi",
+   "style": "thought",
+   "it": "Spaghetti di grano saraceno, lunghi e facili da spezzare. Si spezzano per lasciarsi dietro l’anno, con quello che pesa.",
+   "en": "Buckwheat noodles, long and easy to bite through. You bite through them to leave the year behind, and whatever weighs on you."
+  },
+  {
+   "id": "ev-ny-05",
+   "who": "emi",
+   "style": "thought",
+   "it": "Gli italiani mangiano le lenticchie, per i soldi. Uno prende, l’altro lascia. Io sto nel mezzo.",
+   "en": "Italians eat lentils, for money. One takes, the other lets go. I’m somewhere in between."
+  },
+  {
+   "id": "ev-ny-06",
+   "who": "emi",
+   "style": "thought",
+   "it": "A mezzanotte qui, a Wakasa saranno le otto del mattino. La nonna starà già aprendo l’[[osechi]].",
+   "en": "At midnight here it’ll be eight in the morning in Wakasa. Grandma will already be opening the [[osechi]]."
+  },
+  {
+   "id": "ev-ny-07",
+   "who": "narr",
+   "it": "Il brodo per la soba fuma accanto all’oden. Emi conta le ciotole: dodici. Ne lava altre quattro, per sicurezza.",
+   "en": "The soba broth steams beside the oden. Emi counts the bowls: twelve. She washes four more, just in case."
+  }
+ ]
+}

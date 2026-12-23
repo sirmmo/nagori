@@ -1,0 +1,188 @@
+{
+ "_about": "A scene of Izakaya di mezzanotte (data/scenes/rosaria-3-building.json), unchanged.",
+ "_licence": "Writing © Marco Montanari, all rights reserved. From Izakaya di mezzanotte (data/), adapted for Nagori by tools/stories.mjs. Not under the code's GPL; not to be copied out of Nagori and Izakaya di mezzanotte.",
+ "id": "rosaria-3-building",
+ "beat": "rosaria-3",
+ "budget": 22,
+ "cast": [
+  "rosaria"
+ ],
+ "join": "building",
+ "lines": [
+  {
+   "id": "ros3-01",
+   "who": "narr",
+   "if": "upgrade:heater",
+   "it": "La stufetta nuova soffia sul posto uno. Rosaria allunga le caviglie verso il caldo, come un gatto che non lo ammetterebbe mai.",
+   "en": "The new heater breathes on seat one. Rosaria stretches her ankles towards the warmth, like a cat that would never admit it."
+  },
+  {
+   "id": "ros3-02",
+   "who": "narr",
+   "if": "!upgrade:heater",
+   "it": "Dalla porta entra uno spiffero che sa di portico bagnato. Rosaria si tiene il cappotto sulle spalle.",
+   "en": "A draught comes in at the door, smelling of wet portico. Rosaria keeps her coat round her shoulders."
+  },
+  {
+   "id": "ros3-03",
+   "who": "emi",
+   "it": "Rosaria, il palazzo. L’altra sera… ho sentito. Non volevo.",
+   "en": "Rosaria, the building. The other night… I heard. I didn’t mean to."
+  },
+  {
+   "id": "ros3-04",
+   "who": "rosaria",
+   "it": "In un locale di otto posti non si origlia: si ascolta. Trentotto anni in segreteria, so come funzionano i corridoi.",
+   "en": "In an eight-seat bar you don’t eavesdrop: you listen. Thirty-eight years in a school office, I know how corridors work."
+  },
+  {
+   "id": "ros3-05",
+   "who": "rosaria",
+   "it": "Il babbo comprò i muri nel cinquantotto, coi debiti. Sotto c’era già l’osteria. Sopra, tre appartamenti: in uno ci sono nata.",
+   "en": "Our father bought the building in fifty-eight, on debt. The osteria was already downstairs. Upstairs, three flats: I was born in one."
+  },
+  {
+   "id": "ros3-06",
+   "who": "rosaria",
+   "it": "Gino a Cesenatico fa l’umarell, mani dietro la schiena davanti ai cantieri. Da noi si chiamano così, i pensionati che sorvegliano i lavori.",
+   "en": "In Cesenatico Gino’s an umarell, hands behind his back at building sites. That’s our word here for retired men who supervise roadworks."
+  },
+  {
+   "id": "ros3-07",
+   "who": "rosaria",
+   "it": "Quelli gli offrono una cifra che io non scrivo nemmeno. E il suo contratto scade a luglio. Lo so: l’ho battuto io a macchina.",
+   "en": "They’re offering him a figure I won’t even write down. And your lease ends in July. I know: I typed it."
+  },
+  {
+   "id": "ros3-08",
+   "who": "emi",
+   "style": "thought",
+   "it": "Luglio. Lo so anch’io. Me lo ricordo ogni sera, quando alzo la serranda.",
+   "en": "July. I know too. I remember it every evening, when I roll up the shutter."
+  },
+  {
+   "id": "ros3-09",
+   "choice": [
+    {
+     "id": "ros3-c1",
+     "it": "“Parlerebbe a Gino, per Nagori?”",
+     "en": "“Would you speak to Gino, for Nagori?”",
+     "tag": {
+      "it": "sa cosa vuoi",
+      "en": "she knows what you want"
+     },
+     "set": {
+      "flag": {
+       "rosaria_ask": "asked"
+      }
+     },
+     "goto": "asked"
+    },
+    {
+     "id": "ros3-c2",
+     "it": "“Non le chiedo niente. Il brodo glielo faccio lo stesso.”",
+     "en": "“I’m not asking you for anything. You’ll get your broth either way.”",
+     "tag": {
+      "it": "si fida di più",
+      "en": "she trusts you more"
+     },
+     "set": {
+      "flag": {
+       "rosaria_ask": "nothing"
+      },
+      "mood": 1
+     },
+     "goto": "nothing"
+    },
+    {
+     "id": "ros3-c3",
+     "it": "“E Gino, come sta? Davvero.”",
+     "en": "“And how is Gino? Really.”",
+     "tag": {
+      "it": "parla di suo fratello",
+      "en": "she talks about her brother"
+     },
+     "set": {
+      "flag": {
+       "rosaria_ask": "gino"
+      }
+     },
+     "goto": "gino"
+    }
+   ]
+  },
+  {
+   "label": "asked"
+  },
+  {
+   "id": "ros3-10",
+   "who": "rosaria",
+   "it": "Diretta. Mi piace. A Gino no, ma a me sì.",
+   "en": "Direct. I like that. Gino won’t, but I do."
+  },
+  {
+   "id": "ros3-11",
+   "who": "rosaria",
+   "it": "Non le prometto niente. Le prometto che ci penso: alla mia età è già un impegno.",
+   "en": "I promise you nothing. I promise I’ll think about it: at my age that’s a commitment."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "nothing"
+  },
+  {
+   "id": "ros3-12",
+   "who": "rosaria",
+   "it": "In settant’anni mi hanno chiesto tutti qualcosa. Il babbo, Gino, i genitori, i presidi.",
+   "en": "In seventy years everyone’s asked me for something. Our father, Gino, parents, headmasters."
+  },
+  {
+   "id": "ros3-13",
+   "who": "rosaria",
+   "it": "Lei o è furba o è buona. Alla mia età la differenza non si vede più. Però si sente.",
+   "en": "You’re either clever or kind. At my age you can’t see the difference any more. But you can feel it."
+  },
+  {
+   "goto": "end"
+  },
+  {
+   "label": "gino"
+  },
+  {
+   "id": "ros3-14",
+   "who": "rosaria",
+   "it": "Gino mi telefona la domenica alle undici, all’ora della messa a cui non va. Parliamo del tempo. Da sessant’anni, del tempo.",
+   "en": "Gino rings me on Sundays at eleven, during the Mass he doesn’t go to. We talk about the weather. Sixty years of weather."
+  },
+  {
+   "id": "ros3-15",
+   "who": "rosaria",
+   "it": "Lui era quello allegro, io quella coi conti. Adesso lui è stanco, e i conti ce li ho ancora io.",
+   "en": "He was the cheerful one, I was the one with the books. Now he’s tired, and I’ve still got the books."
+  },
+  {
+   "label": "end"
+  },
+  {
+   "id": "ros3-16",
+   "who": "rosaria",
+   "it": "Se sullo scaffale c’è posto, mi tenga una bottiglia. Pignoletto, come quello di Gino. Col nome: Bertelli, con due elle.",
+   "en": "If there’s room on the shelf, keep a bottle for me. Pignoletto, like Gino’s. With my name: Bertelli, two l’s."
+  },
+  {
+   "id": "ros3-17",
+   "who": "rosaria",
+   "it": "Un dito, il sabato. Non sono una che beve. Sono una che resta.",
+   "en": "One finger, on Saturdays. I’m not one for drinking. I’m one for staying."
+  },
+  {
+   "id": "ros3-18",
+   "who": "emi",
+   "style": "thought",
+   "it": "Bertelli, con due elle. Scrivo il cartellino col pennarello buono.",
+   "en": "Bertelli, two l’s. I write the tag with the good marker."
+  }
+ ]
+}
