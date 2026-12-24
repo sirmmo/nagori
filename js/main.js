@@ -64,7 +64,11 @@ function catalogName(kind, id) {
   const list = { room: catalog?.rooms, unit: catalog?.units, service: catalog?.services, guest: catalog?.guests }[kind];
   return list?.find((x) => x.id === id)?.name || id;
 }
-const euro = (v) => `€${(Math.round(v * 100) / 100).toLocaleString(getLang() === 'en' ? 'en-GB' : 'it-IT', { minimumFractionDigits: Math.abs(v % 1) > 0.001 ? 2 : 0, maximumFractionDigits: 2 })}`;
+// Money in each language's own way: "€1,590" in English, "1.590 €" in Italian (as the text strings write it).
+const euro = (v) => {
+  const n = (Math.round(v * 100) / 100).toLocaleString(getLang() === 'en' ? 'en-GB' : 'it-IT', { minimumFractionDigits: Math.abs(v % 1) > 0.001 ? 2 : 0, maximumFractionDigits: 2 });
+  return getLang() === 'en' ? `€${n}` : `${n} €`;
+};
 const num = (v, d = 1) => (Math.round(v * 10 ** d) / 10 ** d).toLocaleString(getLang() === 'en' ? 'en-GB' : 'it-IT');
 const sign = (v, d = 1) => `${v > 0 ? '+' : ''}${num(v, d)}`;
 
@@ -222,7 +226,7 @@ function save() {
 function localize(err) {
   const en = getLang() === 'en';
   const m = /^not enough (\w+): ([\d.]+) needed/.exec(err);
-  if (m) return en ? `Not enough money: €${m[2]} needed.` : `Non bastano i soldi: servono €${m[2]}.`;
+  if (m) return en ? `Not enough money: €${m[2]} needed.` : `Non bastano i soldi: servono ${m[2]} €.`;
   const b = /^an? (.+) belongs in: (.+)$/.exec(err);
   if (b) return en ? `That goes in: ${b[2]}.` : `Va messo in: ${b[2]}.`;
   const table = {
@@ -1001,9 +1005,11 @@ function placementLines(r) {
     const where = u ? plain(N('unit', u.unit)) : plain(N('room', S.cells.find((c) => c.x === x && c.y === y && c.z === z)?.room || ''));
     const near = u?.combos?.filter((c) => (catalog.combos.find((d) => d.id === c)?.mood || 0) < 0).map((c) => plain(N('combo', c))) || [];
     const cause = Object.entries(s.causes).sort((a, b) => b[1] - a[1])[0]?.[0];
-    const because = [cause ? t(`causes.${cause}`) : null, ...near.map((n) => n.toLowerCase())].filter(Boolean).join(', ') || '—';
+    const because = [cause ? t(`causes.${cause}`) : null, ...near.map((n) => n.toLowerCase())].filter(Boolean).join(', ');
     const lost = Math.max(0, Math.round(avg * s.n - s.spent));
-    return `<li>${esc(t(lost > 0 ? 'seatLine' : 'seatLine0', where, near.length ? near.join(', ') : roomHere(x, y, z), s.n, because, lost))}</li>`;
+    // With no cause to name, the line says only how many and what was lost (no "because of —").
+    const key = (lost > 0 ? 'seatLine' : 'seatLine0') + (because ? '' : 'N');
+    return `<li>${esc(t(key, where, near.length ? near.join(', ') : roomHere(x, y, z), s.n, because, lost))}</li>`;
   });
   const best = Object.entries(r.seats).sort((a, b) => b[1] - a[1])[0];
   let bestLine = '';
