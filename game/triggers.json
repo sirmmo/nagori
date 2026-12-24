@@ -11,7 +11,7 @@
     "CLEAN_ASL": { "on": "inspection", "where": { "fine": 0 } },
     "FULL_HOUSE": { "when": { "guests": ">= 20" } },
     "REGULARS": { "when": { "global.Regulars": ">= 5" } },
-    "OTTAVIO": { "on": "leave", "where": { "kind": "ottavio", "mood": ">= 0.5" } },
+    "OTTAVIO": { "on": "leave", "where": { "kind": "ottavio", "mood": ">= 0.5", "spent": "> 0", "turned": "!= true", "why": "!= shown the door" } },
     "TATAMI": { "when": { "units.zataku": ">= 1", "combos.shoesoff": ">= 1" } },
     "STREET": { "when": { "units.noren": ">= 1", "units.lantern": ">= 1" } },
     "TEA": { "night": {}, "tonight": { "served.hojicha": ">= 10" } },

@@ -89,6 +89,8 @@ export class Achievements {
     this.carry = new Map(); // fractions of whole-number stats not yet added
     this.best = new Map(); // `best` values last sent
     this.done = new Set(); // achievements already unlocked
+    this.pending = []; // unlocked while `hold()` said the page was busy: toasted by flush()
+    this.hold = null; // the page's: () => true while a toast would cover something to read
     this.night = null; // the evening being watched: { ok, served, arrived, ... }
     this.open = new Set(catalog.phases.filter((p) => p.open).map((p) => p.id));
     oa.ready?.then(() => {
@@ -261,6 +263,14 @@ export class Achievements {
   unlock(id) {
     if (this.done.has(id)) return;
     this.done.add(id);
+    // While the page is showing something to read (a report, a scene), the toast waits for it.
+    if (this.hold?.()) { this.pending.push(id); return; }
     this.oa.unlock(id);
+  }
+
+  /** Unlocks what waited while the page was busy (see `hold`), once it is not. */
+  flush() {
+    if (!this.pending.length || this.hold?.()) return;
+    for (const id of this.pending.splice(0)) this.oa.unlock(id);
   }
 }

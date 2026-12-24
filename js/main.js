@@ -108,6 +108,8 @@ async function boot() {
   // The stories (stories/, on OpenIzakaya): their settings and their log come with the save.
   try { await stories.init(storyCtx, { seed, saved: commands ? saved?.stories : { settings: saved?.stories?.settings } }); } catch (e) { console.warn('stories:', e); }
   try { achievements = await startAchievements(catalog.look || {}, catalog); } catch (e) { console.warn('achievements:', e); }
+  // An achievement's toast does not cover the report or a story being read: it waits for them.
+  if (achievements) achievements.hold = () => !$('modal').hidden || !($('story')?.hidden ?? true);
   setupHud();
   // On a phone the preview lives at the top of the panel, out of the way of the scene.
   if (matchMedia('(max-width: 760px)').matches) $('panel').insertBefore($('preview'), $('panelBody'));
@@ -656,6 +658,7 @@ function renderStats() {
 
 function render(before) {
   if (!S) return;
+  achievements?.flush();
   $('shopName').textContent = S.name;
   const shop = S.shop;
   const season = t(`seasonName.${shop?.season}`);
@@ -1542,6 +1545,7 @@ function modal(html) {
 
 function closeModal() {
   $('modal').hidden = true;
+  achievements?.flush();
   if (guideStep === 'welcome') { guideStep = 'buy'; render(); }
 }
 
